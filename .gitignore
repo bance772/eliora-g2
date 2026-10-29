@@ -1,0 +1,16 @@
+# Données brutes : contiennent les noms des auteurs (données personnelles)
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/LISEZMOI.md
+
+# Fichiers temporaires
+*.tmp
+~$*
+.DS_Store
+Thumbs.db
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# Projets OpenRefine (on versionne l'historique exporté en JSON, pas le projet)
+*.openrefine.tar.gz
