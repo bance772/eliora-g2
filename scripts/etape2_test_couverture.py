@@ -210,7 +210,7 @@ def main():
         lignes_md.append(f"| {nom} | {e} | {ep} | {er} |")
 
     lignes_md += ["", "## Couverture exacte par langue du mot-clé", ""]
-    langues = [l for l in ("fr", "en", "latin", "sigle", "indetermine") if l in set(detail["langue"])]
+    langues = [l for l in ("fr", "en", "latin", "toponyme", "sigle", "indetermine") if l in set(detail["langue"])]
     lignes_md.append("| Ressource | " + " | ".join(f"{l} (n={(detail['langue'] == l).sum()})" for l in langues) + " |")
     lignes_md.append("|---|" + "---|" * len(langues))
     for nom in ressources:

@@ -16,8 +16,8 @@ cette couverture varie-t-elle selon le domaine et la langue ?
 
 | Étape | Livrable | Emplacement | État |
 |---|---|---|---|
-| 1. Analyser le corpus | corpus nettoyé, statistiques, questions de compétence | `data/clean/`, `ontology/doc/questions_competence.md` | script prêt, corpus attendu |
-| 2. Choisir les ressources | tableau comparatif et justification | `thesaurus/ressources/` | fiches prêtes, test de couverture à lancer |
+| 1. Analyser le corpus | corpus nettoyé, statistiques, questions de compétence | `data/`, `ontology/doc/questions_competence.md` | fait : 291 publications collectées sur ProGRES |
+| 2. Choisir les ressources | tableau comparatif et justification | `thesaurus/ressources/` | fait : AGROVOC, NALT, NCBI Taxonomy |
 | 3. Ontologie d'application | OWL, schéma, réutilisations et ajouts | `ontology/` | version 0.1 |
 | 4. Thésaurus SKOS (VocBench) | export Turtle | `thesaurus/` | à faire |
 | 5. Alignements | alignements, couverture, kappa | `thesaurus/alignements/` | à faire |
@@ -35,7 +35,7 @@ data/
   correspondances/ tables de correspondance (types ProGRES -> COAR, disciplines...)
 ontology/
   eliora-g2.ttl    ontologie d'application
-  modules/         modules extraits d'ENVO et de NCBI Taxonomy (ROBOT)
+  modules/         module extrait de NCBI Taxonomy (ROBOT)
   exemples/        exemple fictif pour tester l'ontologie dans Protégé
   doc/             questions de compétence, modèle conceptuel, documentation WIDOCO
 thesaurus/
@@ -63,7 +63,7 @@ python scripts/etape1_analyse_corpus.py data/raw/corpus_G2.csv
 # Étape 2 : test de couverture sur 30 mots-clés du top 100
 python scripts/etape2_test_couverture.py data/clean/stats/top100_motcles.csv
 
-# Étape 3 : extraction des modules ENVO et NCBI Taxonomy
+# Étape 3 : extraction du module NCBI Taxonomy
 powershell -ExecutionPolicy Bypass -File scripts\etape3_extraire_modules.ps1
 ```
 
@@ -79,8 +79,7 @@ powershell -ExecutionPolicy Bypass -File scripts\etape3_extraire_modules.ps1
 | Ressource | Usage | Licence |
 |---|---|---|
 | AGROVOC (FAO) | thésaurus pivot, alignements | CC BY 4.0 |
-| GEMET (AEE) | alignements, versant environnement | conditions de réutilisation de l'AEE (à confirmer) |
-| ENVO | module des milieux | CC0 1.0 |
+| NALT (USDA) | alignements, complément anglophone | CC BY 4.0 |
 | NCBI Taxonomy | module des organismes | CC0 1.0 |
 | FaBiO (SPAR) | publications et types | CC BY 4.0 |
 | Dublin Core Terms | métadonnées générales | CC BY 4.0 |

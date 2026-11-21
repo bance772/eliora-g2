@@ -9,8 +9,8 @@ Fichier OWL : `ontology/eliora-g2.ttl` · exemple de test : `ontology/exemples/e
 2. Modèle conceptuel imposé par l'énoncé : publication, auteur, laboratoire, discipline,
    sujet, lieu, langue.
 3. Pour chaque notion, recherche d'une classe ou d'une propriété existante dans le socle commun.
-4. Import (`owl:imports`) des ontologies légères ; extraction de modules (ROBOT) pour les
-   grosses ontologies de domaine.
+4. Import (`owl:imports`) des ontologies légères ; extraction d'un module (ROBOT) pour la
+   grosse ontologie de domaine retenue à l'étape 2 (NCBI Taxonomy).
 5. Création dans l'espace `progres:` uniquement de ce qu'aucune ressource ne fournit,
    avec justification (section 4).
 6. Vérification de la cohérence avec le raisonneur HermiT dans Protégé.
@@ -25,7 +25,7 @@ flowchart LR
     UNIV["Université<br/>org:FormalOrganization"]
     DISC["Discipline<br/>skos:Concept<br/>(schéma OECD FORD)"]
     MC["Mot-clé / sujet<br/>skos:Concept<br/>(schéma des mots-clés G2)"]
-    EXT["Concept externe<br/>AGROVOC · GEMET<br/>ENVO · NCBITaxon"]
+    EXT["Concept externe<br/>AGROVOC · NALT<br/>NCBITaxon"]
     LIEU["Terrain d'étude<br/>dcterms:Location<br/>(GeoNames)"]
     LANG["Langue<br/>dcterms:LinguisticSystem<br/>(Lexvo)"]
     REV["Revue<br/>fabio:Journal"]
@@ -64,8 +64,8 @@ ou redessiner le schéma avec l'onglet OntoGraf de Protégé.*
 | Laboratoire, UFR, université | `org:OrganizationalUnit`, `org:FormalOrganization`, `org:unitOf`, `org:memberOf` | W3C ORG | import | W3C Document License |
 | Mots-clés, thésaurus, alignements | `skos:Concept`, `skos:ConceptScheme`, `skos:exactMatch`… | SKOS | import | W3C Document License |
 | Provenance | `prov:Entity`, `prov:Agent`, `prov:wasAttributedTo`, `prov:generatedAtTime` | PROV-O | import | W3C Document License |
-| Milieux | classes ENVO citées dans le corpus | ENVO | module extrait (ROBOT, BOT) | CC0 1.0 |
 | Organismes | taxons cités dans le corpus | NCBI Taxonomy (taxslim) | module extrait (ROBOT, MIREOT) | CC0 1.0 |
+| Sujets agricoles | concepts AGROVOC et NALT | AGROVOC, NALT | référence par URI (alignements SKOS) | CC BY 4.0 |
 | Lieux | entités GeoNames | GeoNames | référence par URI | CC BY 4.0 |
 | Langues | `http://lexvo.org/id/iso639-3/fra`… | Lexvo | référence par URI | CC BY-SA 3.0 |
 
@@ -77,7 +77,7 @@ ou redessiner le schéma avec l'onglet OntoGraf de Protégé.*
 |---|---|---|
 | `progres:Alignement` | classe (⊑ `prov:Entity`) | Une correspondance SKOS est un simple triplet : elle ne peut porter ni son auteur, ni sa date, ni sa méthode, ni son score. Or l'étape 5 exige de mesurer la précision de l'approche automatique et l'accord inter-annotateurs. |
 | `progres:aPourMotCle` | propriété d'objet | Relie l'alignement au mot-clé aligné. |
-| `progres:aPourConceptCible` | propriété d'objet | Relie l'alignement au concept externe. Pas de domaine de valeurs imposé, car la cible est soit un `skos:Concept`, soit une classe OWL (punning, autorisé en OWL 2 DL). |
+| `progres:aPourConceptCible` | propriété d'objet | Relie l'alignement au concept externe. Pas de domaine de valeurs imposé, car la cible est soit un `skos:Concept`, soit une classe OWL de NCBI Taxonomy (punning, autorisé en OWL 2 DL). |
 | `progres:typeCorrespondance` | propriété de données | Valeurs : exactMatch, closeMatch, broadMatch, narrowMatch. |
 | `progres:methodeAlignement` | propriété de données | Valeurs : automatique, manuelle. Sert au calcul de la précision. |
 | `progres:scoreConfiance` | propriété de données | Score de l'annotateur automatique. |
@@ -105,7 +105,8 @@ par langue (QC8), et permet d'aligner chaque mot-clé avec les propriétés SKOS
 
 ## 6. Itération 2 (prévue)
 
-- Intégrer les modules ENVO et NCBITaxon extraits par `scripts/etape3_extraire_modules.ps1`.
+- Intégrer le module NCBITaxon extrait par `scripts/etape3_extraire_modules.ps1`
+  (ENVO n'a pas été retenue à l'étape 2 : voir `thesaurus/ressources/tableau_comparatif.md`).
 - Rattacher les cinq types ProGRES aux types COAR et aux sous-classes FaBiO
   (table de correspondance dans `data/correspondances/`).
 - Relier les publications aux ODD et ajuster selon les questions de compétence révisées.

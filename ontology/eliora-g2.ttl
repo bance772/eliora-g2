@@ -53,7 +53,7 @@
                   "ELIORA application ontology - Agriculture and environment (G2)"@en ;
     dcterms:description """Ontologie d'application décrivant les publications ProGRES de
 l'Université Joseph KI-ZERBO dans le domaine agriculture et environnement, leurs sujets
-alignés sur des référentiels internationaux (AGROVOC, GEMET, ENVO, NCBI Taxonomy) et la
+alignés sur des référentiels internationaux (AGROVOC, NALT, NCBI Taxonomy) et la
 provenance de ces alignements. Construite par réutilisation (FaBiO, Dublin Core, FOAF,
 W3C ORG, SKOS, PROV-O)."""@fr ;
     dcterms:creator "Groupe G2 ÉLIORA, Master 2 ILSII, Université Joseph KI-ZERBO" ;
@@ -64,7 +64,7 @@ W3C ORG, SKOS, PROV-O)."""@fr ;
     dcterms:language <http://lexvo.org/id/iso639-3/fra> , <http://lexvo.org/id/iso639-3/eng> ;
     vann:preferredNamespacePrefix "g2" ;
     vann:preferredNamespaceUri "https://eliora.ujkz.bf/ontology/g2#" ;
-    rdfs:comment "Itération 1 : structure des publications et provenance des alignements. Les modules extraits d'ENVO et de NCBI Taxonomy (ROBOT) sont dans ontology/modules/."@fr .
+    rdfs:comment "Itération 1 : structure des publications et provenance des alignements. Le module extrait de NCBI Taxonomy (ROBOT) est dans ontology/modules/."@fr .
 
 # -----------------------------------------------------------------------------
 #  Ajouts justifiés (espace de noms progres:)
@@ -94,8 +94,8 @@ progres:aPourConceptCible
     a owl:ObjectProperty , owl:FunctionalProperty ;
     rdfs:domain progres:Alignement ;
     rdfs:label "a pour concept cible"@fr , "has target concept"@en ;
-    skos:definition "Relie un alignement au concept du référentiel externe (AGROVOC, GEMET, ENVO, NCBI Taxonomy...) proposé ou validé."@fr ;
-    rdfs:comment "Pas de rdfs:range : la cible peut être un skos:Concept (AGROVOC, GEMET) ou une classe OWL (ENVO, NCBITaxon) utilisée en punning, autorisé en OWL 2 DL."@fr .
+    skos:definition "Relie un alignement au concept du référentiel externe (AGROVOC, NALT, NCBI Taxonomy...) proposé ou validé."@fr ;
+    rdfs:comment "Pas de rdfs:range : la cible peut être un skos:Concept (AGROVOC, NALT) ou une classe OWL (NCBITaxon) utilisée en punning, autorisé en OWL 2 DL."@fr .
 
 progres:typeCorrespondance
     a owl:DatatypeProperty , owl:FunctionalProperty ;

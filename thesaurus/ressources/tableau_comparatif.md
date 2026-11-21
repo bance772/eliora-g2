@@ -28,35 +28,82 @@ du top 100 du corpus (`scripts/etape2_test_couverture.py`).
 au moment de la rédaction finale : l'énoncé exige de vérifier la licence, la langue disponible
 et la date de dernière mise à jour avant de retenir une ressource.*
 
-## 3. Test de couverture (30 mots-clés du top 100)
+## 3. Test de couverture
 
-*À remplir avec `thesaurus/ressources/test_couverture_resume.md`, produit par
-`scripts/etape2_test_couverture.py`.*
+Deux échantillons de 30 mots-clés ont été testés avec `scripts/etape2_test_couverture.py`
+(21/11/2026) :
 
-| Ressource | Couverture exacte | Exacte + partielle | Mots-clés fr couverts | Mots-clés en couverts |
+- **T1** : les 30 mots-clés les plus fréquents du corpus (`test_couverture_resume_top30.md`) ;
+- **T2** : 30 mots-clés tirés au hasard dans le top 100, graine 42 (`test_couverture_resume.md`).
+
+Le second échantillon corrige le biais du premier, dominé par l'agriculture et l'entomologie.
+
+*Exact* : un concept porte ce libellé (préféré ou alternatif). *Partiel* : seul un libellé
+commençant par ce mot-clé existe, le plus souvent un pluriel (« cowpea » → « cowpeas »).
+
+### 3.1 Taux de couverture
+
+| Ressource | T1 exact | T1 exact + partiel | T2 exact | T2 exact + partiel |
 |---|---|---|---|---|
-| AGROVOC | … | … | … | … |
-| NALT | … | … | … | … |
-| GEMET | … | … | … | … |
-| ENVO | … | … | … | … |
-| NCBI Taxonomy | … | … | … | … |
-| Crop Ontology | … | … | … | … |
-| Plant Ontology | … | … | … | … |
+| **AGROVOC** | **63 %** | **83 %** | **60 %** | **70 %** |
+| NALT | 60 % | 73 % | 53 % | 57 % |
+| NCBI Taxonomy | 20 % | 27 % | 20 % | 27 % |
+| GEMET | 10 % | 17 % | 20 % | 23 % |
+| ENVO | 7 % | 10 % | 7 % | 10 % |
+| Plant Ontology | 0 % | 0 % | 0 % | 0 % |
+| Crop Ontology | non testée (clé AgroPortal requise) | | | |
 
-## 4. Choix provisoire et justification
+### 3.2 Couverture exacte selon la langue du mot-clé (T2)
 
-L'énoncé demande d'en retenir 2 à 4. Le choix ci-dessous repose sur les fiches ;
-il devra être **confirmé, ou corrigé, par le test de couverture**.
+| Ressource | français (n = 8) | anglais (n = 14) | latin (n = 2) |
+|---|---|---|---|
+| AGROVOC | **50 %** | 64 % | 100 % |
+| NALT | **0 %** | **79 %** | 100 % |
+| GEMET | 12 % | 36 % | 0 % |
+| NCBI Taxonomy | 12 % | 14 % | 100 % |
+| ENVO | 12 % | 7 % | 0 % |
+
+### 3.3 Apport propre de chaque ressource (mots-clés trouvés exactement, absents d'AGROVOC en exact)
+
+| Ressource | T1 | T2 |
+|---|---|---|
+| NALT | antibacterial activity, antioxidant, essential oil, cowpea | c/n ratio, antioxidant, incidence, peanut |
+| NCBI Taxonomy | - | akanthomyces lecanii, heliocheilus albipunctella |
+| GEMET | - | - |
+| ENVO | - | - |
+
+### 3.4 Mots-clés trouvés dans aucune ressource
+
+- T1 : biodemographic parameters, cercosporioses, ouagadougou, anopheles gambiae s.l
+- T2 : meteorological drought, glycine max l, activités larvicides, afrique de l'ouest,
+  admixture, plants host species
+
+Trois causes apparaissent : des **notions locales ou spécialisées** (cercosporioses, activités
+larvicides), des **toponymes** (Ouagadougou, à traiter par GeoNames) et des **défauts de saisie**
+(« glycine max **l** », « anopheles gambiae **s.l** » : l'autorité ou la mention *sensu lato*
+empêche la correspondance exacte avec *Glycine max* et *Anopheles gambiae*).
+
+## 4. Choix des ressources et justification
+
+L'énoncé demande d'en retenir 2 à 4. Le choix repose sur les fiches (section 2) **et** sur le
+test (section 3). Trois ressources sont retenues.
 
 | Ressource | Décision | Justification |
 |---|---|---|
-| **AGROVOC** | Retenue (ressource pivot) | Seul thésaurus agricole de référence disponible en français et en anglais ; licence ouverte ; mises à jour mensuelles ; déjà aligné sur NALT et GEMET, ce qui donne des correspondances indirectes. Sa hiérarchie `skos:broader` sert la QC2. |
-| **GEMET** | Retenue | Couvre le versant environnement (désertification, dégradation des terres, changement climatique) moins détaillé dans AGROVOC ; disponible en français. |
-| **ENVO** | Retenue (module extrait) | Décrit les milieux (savane, zone humide, forêt galerie) avec une hiérarchie de classes exploitable par la QC5. Licence CC0. Module à extraire avec ROBOT (méthode SLME), comme le demande l'énoncé pour les grosses ontologies. |
-| **NCBI Taxonomy** | Retenue (module extrait) | Identifie sans ambiguïté les cultures, ravageurs et pathogènes (Sorghum bicolor, Striga hermonthica, Helicoverpa armigera…) ; sa hiérarchie taxonomique sert la QC3. Licence CC0. Module MIREOT limité aux taxons cités dans le corpus. |
-| NALT | Non retenu, utilisé indirectement | Pas de version française : faible couverture attendue d'un corpus en partie francophone. Il reste accessible via les alignements AGROVOC → NALT. |
-| Crop Ontology | Non retenue (à réexaminer) | Décrit surtout des caractères phénotypiques et des méthodes de mesure, peu présents dans des mots-clés bibliographiques. À réexaminer si le test révèle de nombreux caractères (rendement, précocité…). |
-| Plant Ontology | Non retenue | Décrit l'anatomie et le développement de la plante, un niveau de détail rarement atteint par les mots-clés du corpus. |
+| **AGROVOC** | **Retenue, ressource pivot** | Meilleure couverture sur les deux échantillons (60-63 % exact, jusqu'à 83 % avec les correspondances partielles) ; seule ressource qui couvre correctement les mots-clés **français** (50 %) ; licence CC BY 4.0 ; mise à jour mensuelle ; hiérarchie `skos:broader` exploitable par la QC2. |
+| **NCBI Taxonomy** | **Retenue, module extrait (ROBOT, MIREOT)** | Trouve tous les noms d'organismes testés (100 % des mots-clés latins), dont certains absents d'AGROVOC (*Akanthomyces lecanii*, *Heliocheilus albipunctella*) ; hiérarchie taxonomique exploitable par la QC3 ; licence CC0. |
+| **NALT** | **Retenue, complément anglophone** | Deuxième couverture globale (53-60 % exact) et meilleure couverture des mots-clés **anglais** (79 %) ; apporte des termes absents d'AGROVOC en correspondance exacte (antioxidant, essential oil, c/n ratio…) ; licence CC BY 4.0. Il ne couvre **aucun** mot-clé français : ce contraste avec AGROVOC est un résultat à exploiter pour la question de recherche (variation selon la langue). |
+| GEMET | Non retenue | 10-20 % de couverture et **aucun apport propre** : tous les mots-clés qu'elle trouve sont déjà couverts par AGROVOC. |
+| ENVO | Non retenue | 7 % de couverture, aucun apport propre ; les mots-clés de milieux sont rares dans le corpus. La hiérarchie des milieux sera prise dans AGROVOC. |
+| Plant Ontology | Non retenue | 0 % : son niveau de détail (anatomie, développement) n'est pas celui des mots-clés. |
+| Crop Ontology | Non retenue | Décrit des caractères phénotypiques et des méthodes de mesure, très peu présents dans les mots-clés ; les cultures elles-mêmes sont couvertes par AGROVOC et NCBI Taxonomy. |
+
+**Couverture combinée des trois ressources retenues :** 77 % (T1) et 80 % (T2) de
+correspondances exactes, 87 % et 80 % en comptant les correspondances partielles.
+
+**Limites du test :** recherche automatique par libellé exact, donc sous-estimation (pluriels,
+variantes) ; échantillons de 30 mots-clés. L'étape 5 mesurera la couverture sur l'ensemble des
+mots-clés avec validation manuelle.
 
 ## 5. Ressources du socle commun
 
