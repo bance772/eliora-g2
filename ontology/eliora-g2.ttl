@@ -1,0 +1,140 @@
+@prefix :        <https://eliora.ujkz.bf/ontology/g2#> .
+@prefix progres: <https://eliora.ujkz.bf/ontology/progres#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix vann:    <http://purl.org/vocab/vann/> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix foaf:    <http://xmlns.com/foaf/0.1/> .
+@prefix org:     <http://www.w3.org/ns/org#> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix fabio:   <http://purl.org/spar/fabio/> .
+
+# =============================================================================
+#  ÉLIORA - Ontologie d'application du groupe G2 (Agriculture et environnement)
+#  Version 0.1 - étape 3 du mini-projet (itération 1)
+#
+#  Principe de l'énoncé : on ne crée une classe ou une propriété (espace de
+#  noms progres:) que si aucune ressource reconnue ne la fournit.
+#  Toute la structure des publications vient donc des ontologies importées ;
+#  seules les classes et propriétés liées à la provenance des alignements
+#  sont ajoutées (voir ontology/doc/modele_conceptuel.md, section 4).
+#
+#  Correspondance entre le modèle conceptuel et les ressources réutilisées :
+#    Publication ............ fabio:Expression (et ses sous-classes FaBiO)
+#    Titre, résumé .......... dcterms:title, dcterms:abstract
+#    Année .................. fabio:hasPublicationYear
+#    Revue .................. dcterms:isPartOf -> fabio:Journal
+#    DOI, type .............. prism:doi, rdf:type (sous-classe FaBiO, normalisée via COAR)
+#    Auteur (anonymisé) ..... dcterms:creator -> foaf:Person (dcterms:identifier)
+#    Laboratoire, UFR ....... org:OrganizationalUnit ; Université : org:FormalOrganization
+#    Rattachement ........... org:memberOf, org:unitOf
+#    Discipline ............. fabio:hasDiscipline -> skos:Concept (schéma OECD FORD)
+#    Sujet / mot-clé ........ dcterms:subject -> skos:Concept (thésaurus G2, AGROVOC...)
+#    Lieu (terrain d'étude) . dcterms:spatial -> dcterms:Location (GeoNames)
+#    Langue ................. dcterms:language -> dcterms:LinguisticSystem (Lexvo)
+#    Alignement ............. skos:exactMatch, closeMatch, broadMatch, narrowMatch
+#    Provenance ............. prov:wasAttributedTo, prov:generatedAtTime
+# =============================================================================
+
+<https://eliora.ujkz.bf/ontology/g2>
+    a owl:Ontology ;
+    owl:versionIRI <https://eliora.ujkz.bf/ontology/g2/0.1> ;
+    owl:versionInfo "0.1" ;
+    owl:imports <http://purl.org/spar/fabio> ,
+                <http://purl.org/dc/terms/> ,
+                <http://xmlns.com/foaf/0.1/> ,
+                <http://www.w3.org/ns/org#> ,
+                <http://www.w3.org/2004/02/skos/core> ,
+                <http://www.w3.org/ns/prov-o> ;
+    dcterms:title "Ontologie d'application ÉLIORA - Agriculture et environnement (G2)"@fr ,
+                  "ELIORA application ontology - Agriculture and environment (G2)"@en ;
+    dcterms:description """Ontologie d'application décrivant les publications ProGRES de
+l'Université Joseph KI-ZERBO dans le domaine agriculture et environnement, leurs sujets
+alignés sur des référentiels internationaux (AGROVOC, GEMET, ENVO, NCBI Taxonomy) et la
+provenance de ces alignements. Construite par réutilisation (FaBiO, Dublin Core, FOAF,
+W3C ORG, SKOS, PROV-O)."""@fr ;
+    dcterms:creator "Groupe G2 ÉLIORA, Master 2 ILSII, Université Joseph KI-ZERBO" ;
+    dcterms:contributor "Dr Wend-Panga Régis Cédric (encadrement)" ;
+    dcterms:created "2026-11-21"^^xsd:date ;
+    dcterms:modified "2026-11-21"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:language <http://lexvo.org/id/iso639-3/fra> , <http://lexvo.org/id/iso639-3/eng> ;
+    vann:preferredNamespacePrefix "g2" ;
+    vann:preferredNamespaceUri "https://eliora.ujkz.bf/ontology/g2#" ;
+    rdfs:comment "Itération 1 : structure des publications et provenance des alignements. Les modules extraits d'ENVO et de NCBI Taxonomy (ROBOT) sont dans ontology/modules/."@fr .
+
+# -----------------------------------------------------------------------------
+#  Ajouts justifiés (espace de noms progres:)
+#  Motif : une correspondance SKOS (skos:exactMatch...) est un simple triplet ;
+#  elle ne peut pas porter, à elle seule, qui l'a validée, quand, par quelle
+#  méthode et avec quel score. Or l'étape 5 exige de mesurer la précision de
+#  l'approche automatique et l'accord inter-annotateurs, et le socle commun
+#  prévoit PROV-O pour « qui a aligné quoi, quand ». On décrit donc chaque
+#  alignement comme une entité PROV.
+# -----------------------------------------------------------------------------
+
+progres:Alignement
+    a owl:Class ;
+    rdfs:subClassOf prov:Entity ;
+    rdfs:label "Alignement"@fr , "Alignment"@en ;
+    skos:definition "Correspondance entre un mot-clé ProGRES et un concept d'un référentiel externe, décrite avec sa provenance (auteur, date, méthode, score)."@fr ;
+    rdfs:comment "Ajout justifié : aucune ressource du socle commun ne décrit une correspondance SKOS avec sa provenance. SSSOM a été examiné ; il est retenu comme format d'échange possible des alignements, pas comme modèle de l'ontologie."@fr .
+
+progres:aPourMotCle
+    a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:domain progres:Alignement ;
+    rdfs:range skos:Concept ;
+    rdfs:label "a pour mot-clé"@fr , "has keyword"@en ;
+    skos:definition "Relie un alignement au mot-clé ProGRES (concept du schéma des mots-clés) qu'il aligne."@fr .
+
+progres:aPourConceptCible
+    a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:domain progres:Alignement ;
+    rdfs:label "a pour concept cible"@fr , "has target concept"@en ;
+    skos:definition "Relie un alignement au concept du référentiel externe (AGROVOC, GEMET, ENVO, NCBI Taxonomy...) proposé ou validé."@fr ;
+    rdfs:comment "Pas de rdfs:range : la cible peut être un skos:Concept (AGROVOC, GEMET) ou une classe OWL (ENVO, NCBITaxon) utilisée en punning, autorisé en OWL 2 DL."@fr .
+
+progres:typeCorrespondance
+    a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:domain progres:Alignement ;
+    rdfs:range [ a rdfs:Datatype ;
+                 owl:oneOf ( "exactMatch" "closeMatch" "broadMatch" "narrowMatch" ) ] ;
+    rdfs:label "type de correspondance"@fr , "mapping type"@en ;
+    skos:definition "Propriété SKOS de correspondance retenue pour l'alignement."@fr .
+
+progres:methodeAlignement
+    a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:domain progres:Alignement ;
+    rdfs:range [ a rdfs:Datatype ;
+                 owl:oneOf ( "automatique" "manuelle" ) ] ;
+    rdfs:label "méthode d'alignement"@fr , "alignment method"@en ;
+    skos:definition "Indique si l'alignement provient de l'annotateur automatique ou d'une validation manuelle."@fr .
+
+progres:scoreConfiance
+    a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:domain progres:Alignement ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "score de confiance"@fr , "confidence score"@en ;
+    skos:definition "Score (entre 0 et 1) attribué par l'outil automatique ; absent pour un alignement manuel."@fr .
+
+progres:statutValidation
+    a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:domain progres:Alignement ;
+    rdfs:range [ a rdfs:Datatype ;
+                 owl:oneOf ( "propose" "valide" "rejete" ) ] ;
+    rdfs:label "statut de validation"@fr , "validation status"@en ;
+    skos:definition "Étape du circuit de validation : proposé, validé ou rejeté."@fr .
+
+# -----------------------------------------------------------------------------
+#  Axiomes d'application sur les classes réutilisées
+#  (contraintes de modélisation ; les contrôles de données se font en SHACL, étape 7)
+# -----------------------------------------------------------------------------
+
+progres:Alignement
+    rdfs:subClassOf
+        [ a owl:Restriction ; owl:onProperty progres:aPourMotCle ; owl:cardinality 1 ] ,
+        [ a owl:Restriction ; owl:onProperty progres:aPourConceptCible ; owl:cardinality 1 ] ,
+        [ a owl:Restriction ; owl:onProperty prov:wasAttributedTo ; owl:someValuesFrom prov:Agent ] .

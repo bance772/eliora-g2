@@ -1,0 +1,978 @@
+mot_cle,frequence,langue
+burkina faso,79,toponyme
+aedes aegypti,6,latin
+cowpea,6,en
+insecticide resistance,6,en
+west africa,6,toponyme
+yield,6,en
+diversity,5,en
+essential oil,5,en
+sahel,5,toponyme
+agriculture,4,fr
+agroecology,4,en
+arachide,4,fr
+bemisia tabaci,4,latin
+biodemographic parameters,4,en
+cercosporioses,4,fr
+food security,4,en
+local knowledge,4,en
+ouagadougou,4,toponyme
+pcr,4,sigle
+resistance,4,en
+anopheles gambiae s.l,3,latin
+antibacterial activity,3,en
+antioxidant,3,en
+arachis hypogaea,3,latin
+begomovirus,3,en
+biological control,3,en
+cattle,3,en
+climate change,3,en
+drip irrigation,3,en
+lutte biologique,3,fr
+malaria,3,fr
+peanut,3,en
+production,3,fr
+productivity,3,en
+spermophagus niger,3,en
+sustainability,3,en
+tomato,3,en
+vector control,3,en
+abundance,2,en
+activités larvicides,2,fr
+admixture,2,fr
+aedes mosquitoes,2,latin
+afrique de l'ouest,2,toponyme
+agroforestry parklands,2,en
+akanthomyces lecanii,2,indetermine
+alternative hosts,2,en
+anopheles arabiensis,2,latin
+arachis hypogaea l,2,latin
+biodiversity,2,en
+biogenic structures,2,en
+biology,2,en
+biopesticides,2,fr
+breeding,2,en
+c/n ratio,2,indetermine
+cercosporidum personatum,2,en
+chemical composition,2,en
+climate variability,2,en
+climate zones,2,en
+combustion,2,fr
+conservation,2,fr
+damage,2,en
+dengue,2,fr
+disease,2,en
+diversité,2,fr
+ephestia cautella,2,fr
+essential oils,2,en
+ethnobotanique,2,fr
+extraits organiques,2,fr
+fungi,2,en
+gardening,2,en
+glycine max l,2,fr
+greywater reuse,2,en
+heliocheilus albipunctella,2,fr
+hibiscus cannabinus,2,latin
+host plants,2,en
+hydrological modelling,2,en
+identification,2,fr
+incidence,2,en
+insecticide,2,en
+kdr mutations,2,indetermine
+land use,2,en
+leucas martinicensis,2,fr
+malnutrition,2,fr
+meteorological drought,2,en
+molecular diagnosis,2,en
+mushrooms,2,en
+nanopore sequencing,2,en
+nitrogen availability,2,en
+niébé,2,fr
+onion,2,en
+organic carbon,2,en
+performance,2,en
+pest,2,en
+physicochemical quality,2,en
+piliostigma reticulatum,2,latin
+plant extract,2,en
+plants host species,2,en
+population structure,2,fr
+quality,2,en
+rainfall variability,2,en
+rendements,2,fr
+rural area,2,en
+sahelian region,2,en
+semences,2,fr
+semi-arid climate,2,en
+shea kernel,2,en
+snp,2,sigle
+soil,2,en
+soil restoration,2,en
+soil temperature,2,en
+sorghum,2,latin
+species diversity,2,en
+storage,2,en
+striga hermonthica,2,latin
+sub-saharan africa,2,toponyme
+subsurface modeling,2,en
+surface runoff,2,en
+sweetpotato,2,indetermine
+tetranychus evansi,2,en
+togo,2,toponyme
+toxicity,2,en
+traditional medicine,2,en
+virus,2,fr
+water balance,2,en
+west african sahel,2,en
+zio river,2,en
+100 seed weight,1,en
+1078,1,sigle
+10947,1,sigle
+129,1,sigle
+16s rrna sequences,1,en
+49,1,sigle
+a lcohol content,1,en
+a-amylase,1,en
+abandon,1,fr
+abelmoschus esculentus,1,latin
+acceptability,1,en
+activités humaines,1,fr
+acute toxicity,1,en
+adaptation,1,fr
+adn circulaire,1,fr
+adulticidal,1,en
+aedes-borne diseases,1,en
+africa,1,toponyme
+africa hackberry,1,en
+african mahogany,1,en
+agarase,1,en
+age,1,fr
+agricultural area,1,en
+agricultural productivity,1,en
+agricultural reuse,1,fr
+agro-ecological,1,en
+agro-morphological traits,1,en
+agroecological practices,1,en
+agroforestry,1,en
+agroforestry parkland,1,en
+agronomic performance,1,en
+agronomic value,1,indetermine
+agropastoral pratices,1,fr
+agrosystème,1,fr
+agrotis ipsilon,1,fr
+aic,1,sigle
+air quality pollutants dust concentration and passive diffusion,1,en
+allium cepa l,1,latin
+allium cepal,1,latin
+alternaria porri,1,latin
+alternia solani biofungicides colletotrichum sp. plant extracts tomato,1,en
+amendements ligneux,1,fr
+amino acids,1,en
+anaerobic digestion,1,en
+annona senegalensis,1,latin
+anomaly detection,1,en
+anopheles,1,latin
+anopheles coluzzi,1,latin
+anopheles gambiae,1,latin
+anopheles gambiae complex,1,latin
+anthropization,1,en
+anthropogenic pressurebontioliconservationlandsatprotected areanature-based solutionsburkina faso,1,en
+anthropogenic pressures,1,en
+anti-inflammatory,1,en
+anti-inflammatory activities,1,en
+antifungal activity,1,en
+antigastra catalaunalis,1,fr
+antimicrobial activity,1,en
+antimicrobials,1,en
+antimigratory,1,en
+antioxidant activities,1,en
+antiproliferative,1,en
+ants,1,fr
+aphelenchoides besseyi,1,fr
+applied ecology,1,en
+aqueous neem seed extract,1,fr
+aquifer recharge,1,en
+arachis hypogaea l. yield,1,latin
+arbovirus,1,fr
+arboviruses (dengue,1,fr
+arid lands,1,en
+arid region,1,en
+aridity gradient,1,en
+arima model,1,en
+artificial intelligence,1,en
+as-pcr,1,indetermine
+assisted natural regeneration,1,en
+associated pathologies,1,en
+association céréales-légumineuses,1,fr
+attitude,1,fr
+augmentative release,1,en
+aurantiomarginatinae / brunneodermatinae / mamillatinae / sous-section oleiferinae subsect. nov. / russula fissurata sp. nov. / russula oculata sp. nov. / russula sankarae sp. nov. / russula turpis sp. nov. / russula oleifera / russulaceae,1,en
+available habitat,1,en
+b-amylase,1,en
+b-dna,1,en
+b-glucanase,1,en
+bacillus species,1,latin
+bacterial,1,en
+bacteriocin-producing bacillus spp,1,en
+bacteriocins,1,fr
+bambara groundnut,1,en
+bas-fonds,1,fr
+bats,1,fr
+beekeeping,1,en
+bees products,1,en
+bemisia tabaci . insecticide resistance . detoxificant enzymes . burkina faso,1,latin
+bemisia tabaci med,1,latin
+benin,1,toponyme
+bic,1,sigle
+bikalga,1,fr
+bioactive compounds,1,en
+bioassays,1,en
+biodegradation,1,en
+biodiversité,1,fr
+biofertilizer,1,en
+bioindicateur,1,fr
+bioinsecticide,1,en
+biological agriculture,1,en
+biological index,1,en
+biological parameters,1,en
+biomass component,1,en
+biotic and abiotic variables,1,en
+bivalves,1,en
+black soldier,1,en
+black soldier fly,1,en
+bois raméaux fragmentés,1,fr
+bolets,1,fr
+boswellia dalzielii hutch,1,en
+botanical composition,1,en
+boudtenga,1,en
+bovine manure,1,indetermine
+boving dung,1,en
+brca,1,sigle
+breast cancer,1,en
+breeding lines,1,en
+broiler chickens,1,en
+bulinus truncatus,1,en
+burkina faso. 1,1,fr
+cabbage,1,en
+cancer,1,indetermine
+candidate gene,1,en
+capsicum chinense,1,latin
+carapa procera dc,1,en
+carbon emissions,1,fr
+carbon storage,1,en
+carbone organique des sols,1,fr
+caryedon furcatus,1,en
+caryedon serratus,1,en
+cashew,1,en
+cashew nut shel,1,en
+cassava virus diagnosis,1,en
+cell cycle,1,indetermine
+cellular fatty acids,1,en
+ceratotheca sesamoides,1,en
+cercospora canescens,1,latin
+cercospora kikuchii,1,latin
+cercosporasesami,1,indetermine
+cercosporiose,1,indetermine
+cercosporiose tardive,1,fr
+cercosporiosis,1,en
+cereal,1,en
+cfcs and sf6,1,en
+cg-ms,1,en
+champignons,1,fr
+changement d'utilisation de terres,1,fr
+characterization,1,en
+chikungunya,1,fr
+children,1,en
+chromosomal inversion,1,fr
+chrysopogon zizanioides -andropogon gayanus - phytoremediation - pollution,1,fr
+circular dna viruses,1,en
+clarias gariepinus,1,fr
+cleome gynandra l,1,en
+climate data,1,en
+climate projections,1,en
+climatic zone,1,en
+climatic zones,1,indetermine
+clogging,1,en
+colocasia esculenta,1,fr
+colostrum,1,en
+combination,1,en
+combining ability,1,en
+combustible waste,1,fr
+comestibles,1,fr
+comparative counts,1,en
+competition,1,en
+complementarity,1,en
+composition,1,fr
+composition floristique,1,fr
+compost,1,indetermine
+concentrations,1,fr
+conservation des sols,1,fr
+continuous decline,1,en
+convection,1,fr
+cos,1,sigle
+couleur des téguments,1,fr
+covid-19,1,en
+cowpea aphid borne mosaic virus,1,en
+cowpea seed,1,en
+criblage phytochimique,1,fr
+crop performane,1,en
+crop productivity,1,en
+crop yield,1,en
+crop-livestock system,1,en
+cropping system,1,en
+cross-pathogenicity,1,en
+culinary process,1,en
+cultural control,1,en
+culture continue,1,fr
+culture mixte sorgho-niébé,1,fr
+cymbopogon nardus,1,latin
+cymbopogon schoenanthus,1,latin
+cyp 450,1,en
+cyp 450 2b6,1,en
+cyperus esculentus l,1,en
+cytotoxic,1,en
+dam safety,1,en
+dam water management,1,en
+date de semis,1,fr
+debarking,1,en
+decomposition,1,fr
+deep drainage,1,en
+deep learning,1,en
+defoliation,1,fr
+degradation,1,fr
+delia antiqua,1,fr
+dendrometric parameters,1,en
+dengue virus type 2,1,fr
+density,1,en
+development,1,en
+development time,1,en
+diagnosis,1,en
+diesel engine,1,en
+diet,1,en
+diets,1,en
+digestate,1,en
+discordance,1,fr
+disease incidence,1,en
+disease surveillance,1,en
+disease surveys,1,en
+disposal technology and management,1,en
+diurnal variability,1,en
+diversity attributes ·,1,en
+diversité des espèces,1,fr
+diversité végétale,1,fr
+dna-a,1,en
+dna-b,1,en
+dna–dna hybridization,1,en
+dolo,1,indetermine
+dose assessment,1,en
+drop,1,en
+drosophila sp,1,indetermine
+drought index,1,en
+dry season,1,en
+drylands,1,en
+dual fuel,1,en
+dynamic lulc input,1,en
+dynamics,1,en
+dynamique agraire,1,fr
+dégradation,1,fr
+early breastfeeding,1,en
+earthworms,1,en
+ecological changes,1,en
+ecological management,1,en
+ecologie des paysages,1,fr
+ecosystem services,1,en
+edible insect,1,en
+elagage,1,fr
+emergence rate,1,en
+emission factors,1,en
+endogenous knowledge,1,en
+endogenous practices,1,en
+ennemi agricole,1,fr
+ennemis naturels,1,fr
+enquête ethnomycologique,1,fr
+enrichment,1,en
+enseignants,1,fr
+entomofauna,1,indetermine
+entomology,1,en
+entomotherapy,1,en
+environmental research,1,en
+environmental stress,1,en
+enzyme activity,1,en
+epidemiology,1,en
+erreurs,1,fr
+espèces spontanées,1,fr
+ethnic group,1,en
+evaluation,1,fr
+evaporation,1,en
+excess lifetime cancer,1,en
+exhumed corpses,1,fr
+experimental hut trials,1,en
+experimental infection,1,en
+exploitations familiales,1,fr
+extreme precipitation indices,1,en
+f1534c,1,sigle
+facteur de condition,1,fr
+fada n'gourma,1,toponyme
+faidherbia albida,1,latin
+fallow,1,en
+farmer perception,1,en
+farmers' perceptions,1,en
+fat replacer,1,en
+fatty acids,1,en
+faux sésame,1,fr
+feeding behavior,1,en
+feeding practices,1,en
+ferro cyanide,1,indetermine
+fertilization,1,en
+fertilizer trees,1,en
+field performance,1,en
+filtrat de culture,1,fr
+filtrate,1,en
+fish feed,1,en
+fixation symbiotique,1,fr
+flight ability,1,en
+foam-template method,1,en
+foliar diseases,1,en
+foliar nematode,1,en
+folk medicine,1,en
+fongicides,1,fr
+foods waste,1,en
+forage values,1,en
+forage yield,1,en
+forensic entomology,1,en
+forest landscape restoration,1,en
+forests,1,en
+formulations,1,fr
+forêt classée,1,fr
+frankincense tree,1,en
+frequency of watering,1,en
+fruit,1,fr
+fruit production,1,fr
+fst,1,en
+fungicide,1,en
+fungicides,1,en
+fusarium genus,1,latin
+fusarium species,1,latin
+fusarium spp,1,latin
+gallery forest,1,en
+gas chromatography,1,en
+gastropods,1,en
+gc-ms,1,en
+geminiviridae,1,en
+geminivirus,1,en
+gene flow,1,en
+general combining ability,1,en
+genetic variability,1,en
+genotype,1,en
+genotypes,1,en
+geometric corrections,1,en
+germination,1,fr
+gestion durable,1,fr
+gestion environnement,1,fr
+global expansion and migration,1,en
+gourga forest,1,en
+greywater,1,en
+greywater treatment,1,en
+groundwater,1,en
+grounwater,1,en
+groupes ethniques,1,fr
+groupes sanguins abo/rhd,1,fr
+growth,1,en
+growth performance,1,en
+growth traits,1,en
+gsg6-p1,1,en
+guinea,1,en
+gwas,1,sigle
+général population,1,fr
+habitat,1,fr
+habrobracon hebetor,1,fr
+haies mortes,1,fr
+hbc,1,sigle
+hbv,1,sigle
+heterosis,1,en
+hibiscus asper,1,latin
+hibiscus sabdarifa,1,latin
+high rate algal pond,1,en
+high-performance liquid chromatography,1,en
+higher heating value,1,en
+hirschmanniella,1,en
+hiv,1,sigle
+honey,1,en
+hot spot,1,en
+hplc analysis,1,en
+hpv,1,sigle
+huile de neem,1,fr
+huile fixe,1,fr
+human activities,1,en
+human igg ab,1,en
+human-plant interaction,1,en
+hybrid performance,1,en
+hybrids,1,en
+hydropower,1,en
+hydrus,1,sigle
+hydrus (2d/3d,1,fr
+hydrus 1d,1,fr
+hyperparasite,1,indetermine
+ichtyofaune,1,fr
+identitovigilance,1,fr
+igna subterranea,1,en
+imbibition,1,en
+immature stages,1,fr
+impact,1,en
+inbreeding,1,en
+indicateur biologique,1,fr
+indicators,1,en
+indice,1,fr
+indices paysagers,1,fr
+indirect injection,1,fr
+infantile anemia,1,fr
+innovation,1,fr
+insect hormone,1,en
+insect pests,1,en
+insect · entomology · africa · climate change · one health,1,en
+insect-derived products,1,en
+insecte nuisible,1,fr
+insecte utile,1,fr
+insecticide treated nets,1,en
+insecticide-treated nets,1,en
+insects,1,en
+insécurité foncière,1,fr
+integrated pest management (ipm,1,en
+intensification agroécologique,1,fr
+intercropping,1,en
+interferometric synthetic aperture radar (insar,1,en
+invasive species,1,en
+inventaire,1,fr
+inventory,1,en
+inversion genotyping,1,en
+irrigation,1,en
+irrigation parameter,1,en
+irrigation reuse,1,fr
+isolat,1,en
+isolate,1,en
+jachère,1,fr
+jatropha curcas,1,latin
+jatropha curcas kernel,1,latin
+kalama screw,1,en
+kdr mutation,1,fr
+kernel density,1,en
+kinetics,1,en
+kokorowé,1,fr
+kombissiri,1,fr
+kou,1,fr
+laboratoires,1,fr
+lac fitri,1,fr
+lake nyos - cameroon,1,en
+lamp (loop-mediated isothermal amplification,1,en
+land change modelling,1,en
+land cover,1,en
+land degradation,1,en
+land equivalent ratio,1,en
+land ownership,1,en
+land tenure,1,en
+land use/land cover,1,en
+land use/land cover change,1,en
+lannea microcarpa,1,fr
+larvae meal,1,en
+larvicidal,1,en
+larvicides,1,en
+late leaf spot,1,en
+leaf spot,1,en
+lettuce,1,indetermine
+life history traits,1,en
+lines,1,indetermine
+lippia multiflora,1,latin
+litter,1,en
+litter bags,1,en
+litter trap,1,en
+livestock feeding,1,en
+lixisols,1,en
+local ancestry deviation,1,en
+local beer,1,en
+local varieties,1,en
+lom pangar dam,1,indetermine
+long-lasting insecticidal nets,1,en
+long-term monitoring,1,en
+lpg,1,sigle
+lulc dynamics,1,en
+lutte intégrée,1,fr
+machine learning,1,en
+macrofaune,1,fr
+macroinvertebrates,1,en
+macromycètes,1,fr
+maize yield,1,en
+major compound,1,en
+maladies foliaires,1,fr
+malaria vector,1,en
+maldi-tof-ms,1,en
+mango,1,indetermine
+manifestations symptomatiques,1,fr
+market gardeners,1,en
+market gardening,1,en
+maruca vitrata,1,latin
+mass breeding,1,en
+massili,1,fr
+mastrevirus,1,fr
+matière organique,1,fr
+maturity,1,en
+medicinal plants,1,en
+megalurothrips sjostedti,1,latin
+mercury,1,en
+mesh size,1,en
+methylation,1,en
+microbial communities,1,en
+microbila quality,1,en
+microbiological quality,1,en
+microorganism,1,fr
+millet,1,fr
+mine,1,fr
+mining,1,en
+minion,1,en
+mixture,1,en
+mode d'extraction,1,fr
+modelling,1,en
+modularité,1,fr
+moisissures,1,fr
+molecular characterization,1,en
+molecular identification,1,en
+molecular karyotyping,1,en
+molluscs,1,fr
+monitoring human exposure,1,en
+monoterpenes,1,fr
+moringa,1,latin
+moringa oleifera,1,latin
+morphological identification,1,indetermine
+morphological trait,1,fr
+morphological traits,1,en
+morphopédologie,1,fr
+moteurs de changement,1,fr
+mothers,1,en
+multilayer perception,1,en
+multiple linear regression (mlr,1,en
+multiplex rt‒pcr,1,indetermine
+mung bean,1,en
+mutations,1,fr
+mycothérapie,1,fr
+mycotoxines,1,fr
+méningite,1,fr
+nakanbé,1,fr
+nasso,1,fr
+natural enemies,1,en
+nature reserves,1,en
+nature-based solution,1,en
+necrophagous insects,1,en
+nestedness,1,en
+niangoloko,1,fr
+nighttime sap flux  physiological response  sap flux  shea tree  vapor pressure deficit,1,en
+nodulation,1,fr
+nodules,1,fr
+nom local,1,en
+non timber forest products,1,en
+nondestructive method,1,en
+nterm–34-kda,1,indetermine
+nutrient,1,indetermine
+nutrients,1,en
+nutritional compounds,1,en
+nématodes parasites,1,fr
+occupation des terres,1,fr
+occurrence,1,en
+ocimum canum,1,latin
+ocimum gratissimum,1,latin
+okra,1,fr
+oleogel,1,en
+onion (allium cepa l,1,en
+onion breeding,1,en
+open corpses,1,fr
+optimization model,1,en
+orange-fleshed sweet potato,1,en
+organophosphates,1,fr
+oryza,1,latin
+ouagadougou (burkina faso,1,fr
+oviposition,1,fr
+oxidative stability,1,en
+oxygen stable isotopes,1,en
+palm wine borassus akeassii diversity saccharomyces cerevisiae microsatellite typing flow cytometry,1,en
+parasitoïdes,1,fr
+parcs agroforestiers,1,fr
+parkia biglobos,1,latin
+participatory research · agroecology · contextualization of knowledge · sub-saharan africa · smallholder farming,1,en
+participatory surveillance,1,en
+pastoralism,1,indetermine
+pathogen,1,en
+pathogen strain,1,en
+pathogenic fungi,1,en
+pathogenicity,1,en
+pathogens,1,en
+pattern-process paradigm,1,en
+peanut rust disease,1,en
+pearl millet,1,en
+pepyvmlv,1,en
+perception,1,en
+pest control,1,en
+pest management,1,en
+pesticidal plants,1,en
+pesticides,1,indetermine
+pests,1,en
+phenolic content,1,en
+phenolics,1,en
+physico-chimie,1,fr
+physicochemical variables,1,en
+physiocaochemical quality,1,en
+phytochemical,1,en
+phytochemical screening,1,en
+phytochemistry,1,en
+phytotoxicity,1,en
+pig,1,en
+plant available nutrients,1,en
+plant extracts,1,en
+plastic cups,1,en
+poissons séchés/fumés,1,fr
+pollinating insects,1,en
+pollination chamber,1,en
+pollution,1,fr
+polymorphism,1,fr
+polyphasic taxonomy,1,en
+porosité du sol,1,fr
+porridge,1,en
+post-harvest loss,1,en
+potassium cyano argenate,1,en
+power analysis,1,en
+practice,1,en
+pratiques culturales,1,fr
+pratiques préventives,1,fr
+pre-chamber screw,1,en
+prediction-model,1,en
+preferred accessions,1,en
+prescribed fires,1,en
+pression pollutions,1,fr
+prevalence,1,en
+private forest,1,en
+private land,1,en
+probability density function,1,en
+production cost,1,en
+productivité,1,fr
+produits forestiers non ligneux,1,fr
+projets,1,fr
+protected area,1,en
+proteins,1,en
+pruning,1,en
+publications,1,fr
+puccinia arachidis,1,fr
+purple blotch,1,en
+pyod,1,indetermine
+pyrethroid–pyrrole,1,en
+q1 genotype,1,indetermine
+q3 genotype,1,indetermine
+rainfall forecast,1,en
+rainfall intensity,1,en
+rainy season onset and cessation,1,en
+rainyseason,1,en
+rangelands governance,1,en
+rats,1,fr
+reclassification,1,fr
+relation longueur-poids,1,fr
+remote sensing,1,en
+rendement,1,fr
+repellent,1,indetermine
+représentations sociales,1,fr
+resistance mechanism,1,en
+restauration,1,fr
+restrictive irrigation,1,en
+rice ecology,1,en
+riskijero ekiti,1,fr
+riz,1,en
+rock outcrop,1,en
+root system,1,en
+roselle seeds,1,en
+runoff potential,1,en
+russula,1,fr
+rust,1,en
+réactifs antisérum,1,fr
+régénération,1,fr
+réo,1,fr
+réservoir,1,fr
+réservoir de samandeni,1,fr
+sahelian climate,1,en
+sahelian paradox,1,fr
+saisonnalité hydrologique,1,fr
+salivary peptides,1,en
+samandeni reservoir,1,fr
+sandy soil low water content phase change non-equilibrium film flow hydraulic conductivity,1,en
+sarcocephalus latifolius,1,en
+sarotherodon galilaeus,1,en
+sars-cov-2 antibodies,1,en
+satellite remote sensing,1,en
+satellites,1,fr
+savane soudanienne,1,fr
+scarabaeidae,1,en
+schistosomiase urinaire,1,fr
+scs-cn model,1,en
+sdgs,1,en
+seaweeds,1,en
+secteur sud-soudanien,1,fr
+sediments granulometry,1,en
+seed cake,1,en
+seed oi,1,en
+seed oil,1,en
+seeds food,1,en
+selection signature,1,en
+semi-arid area,1,en
+senna obtusifolia,1,fr
+sensibilité,1,fr
+sensitivity,1,en
+sensory quality,1,en
+sentinel 1–2 parkland,1,en
+sequencing,1,en
+seroprevalence,1,fr
+shallow groundwater recharge,1,en
+shap analysis,1,en
+shea tree,1,en
+shea tree population,1,en
+sickle cell disease,1,en
+sickness,1,en
+sickness. definitions,1,en
+slaughterhouse by-products,1,en
+smartphone,1,indetermine
+snps,1,fr
+socio demographic,1,en
+soil parameters,1,en
+soil spatial heterogeneity,1,en
+soil type,1,en
+soil types,1,en
+soils layers,1,en
+sol non-saturé,1,fr
+solid-state fermentation,1,fr
+sols,1,fr
+sols de bas-fond,1,fr
+solute and water management,1,en
+sorgho,1,fr
+sorghu m bicolor,1,en
+sorghum midge,1,latin
+sorghum variety,1,latin
+soumbala,1,fr
+sources azotées,1,fr
+sourou,1,fr
+soybean,1,en
+spatial analysis,1,en
+specific combining ability,1,en
+specific primers,1,en
+spei,1,sigle
+spermophagusniger,1,en
+spodoptera frugiperda,1,latin
+spotlight data,1,en
+spread,1,en
+spsmv-1,1,en
+ssp scenarios,1,en
+stable isotopes (δ18o and δd,1,en
+stabling,1,en
+starch,1,en
+stenotrophomonas pictorum comb. nov,1,indetermine
+sterculia setigera,1,indetermine
+stock,1,en
+stock status,1,en
+stone rows,1,en
+stone-rows,1,en
+structural attributes,1,en
+subachronic toxicity,1,en
+subsistence agriculture,1,fr
+sud soudaniens,1,fr
+sudano sahelian,1,en
+sunlight attenuation,1,en
+support vector machine,1,en
+surface feature,1,en
+survival,1,en
+sus scrofa domesticus · cadaver decomposition · cadaver-associated insects · seasonal diversity · climatic variations · trophic groups,1,latin
+sustainable development,1,en
+sustainable development goals,1,en
+sustainable land management,1,en
+sustainable management,1,en
+swat,1,sigle
+swat model,1,en
+symptoms,1,en
+syngas,1,en
+système de culture,1,fr
+séquestration de carbone,1,fr
+sésame,1,fr
+t.evansi,1,en
+tamarindus indica,1,latin
+taro,1,indetermine
+tchad,1,fr
+température,1,fr
+teneur en eau,1,fr
+termite nests,1,en
+termites,1,fr
+tetra-primer arms-pcr,1,en
+texas,1,en
+thrips,1,en
+thérapeutiques,1,fr
+tolerance,1,en
+tomate,1,indetermine
+tomato red spider mite,1,en
+tomato varieties,1,en
+topographie,1,fr
+torreya grandis nut protein,1,en
+tougou watershed,1,en
+trait preference breeding,1,en
+traitements,1,fr
+tree planting,1,en
+triacylglycerols,1,en
+triterpènes,1,fr
+trypanosoma brucei,1,indetermine
+trypanosome prevalence,1,en
+trypanosome resistance,1,en
+tsetse fly,1,en
+tuber yield,1,en
+two-level model (tlm,1,en
+tylenchorhynchus,1,fr
+typologie agraire,1,fr
+uniformity coefficient,1,en
+urban,1,en
+urban ecosystems,1,en
+urban malaria,1,indetermine
+urbanarea,1,en
+v1016i,1,sigle
+variabilité,1,fr
+varietal selection,1,en
+variétés,1,fr
+variétés résistantes,1,fr
+vegetable crop protection,1,en
+vegetable crops,1,en
+vegetable farming,1,en
+vegetables,1,en
+vegetation height,1,en
+vegetation types,1,en
+vegetative growth,1,en
+vigna unguiculata,1,latin
+vigna unguiculata (l,1,latin
+viral diseases,1,en
+virus epidemiology,1,en
+virus-derived dna (vdna,1,en
+vitellaria paradoxa,1,latin
+vitex doniana sweet,1,en
+w national park,1,en
+warehouse,1,en
+waste stabilization pond,1,en
+water application,1,en
+water deficit,1,en
+water dynamics,1,en
+water harvesting techniques,1,en
+water resource,1,en
+water scarcity,1,en
+water source partitioning,1,en
+water stress,1,en
+water west africa,1,en
+wood ash,1,en
+xanthomonas citri pv. vignicola,1,latin
+xanthomonas citris pv. mangiferaeindicae,1,latin
+yamtenga,1,fr
+yeast glucan,1,en
+yield loss,1,en
+zamne,1,en
+zaï,1,fr
+zea mays,1,latin
+zika,1,en
+zone semi-aride,1,indetermine
+zooplancton,1,fr
+écologie rizicole,1,fr
+élèves,1,fr
+évolution temporelle,1,fr

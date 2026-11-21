@@ -14,3 +14,7 @@ __pycache__/
 
 # Projets OpenRefine (on versionne l'historique exporté en JSON, pas le projet)
 *.openrefine.tar.gz
+
+data/prive/
+debug/
+ontology/modules/sources/

@@ -1,0 +1,42 @@
+# Questions de compétence - Groupe G2 (Agriculture et environnement)
+
+*Livrable 1 (partie 3) - ÉLIORA, Master 2 ILSII.*
+
+Les questions de compétence fixent ce que le graphe final doit savoir répondre.
+Elles guident la conception de l'ontologie (étape 3) et chacune donnera
+une requête SPARQL à l'étape 6 (`graph/sparql/QCxx.rq`).
+
+Disciplines ProGRES couvertes : Sciences biologiques, Agriculture, Entomologie,
+Phytopathologie, Environnement.
+
+| N° | Question de compétence | Concepts mobilisés | Ressource externe sollicitée |
+|---|---|---|---|
+| QC1 | Combien de publications du domaine ont été produites par année et par discipline ProGRES ? | Publication, Année, Discipline | Schéma des disciplines (OECD FORD, groupe transversal) |
+| QC2 | Quelles publications traitent d'une **culture céréalière** (sorgho, mil, maïs, riz…) **ou de l'une de ses variétés**, par année ? | Publication, Sujet | **Hiérarchie AGROVOC** (`skos:broader` transitif depuis « céréale ») |
+| QC3 | Quelles publications portent sur un **ravageur** ou un **agent pathogène** d'une culture, et sur quelle culture ? | Publication, Sujet (organisme) | **NCBI Taxonomy** (rang taxonomique : Insecta, Fungi…) et AGROVOC |
+| QC4 | Quelles publications étudient des **pratiques de conservation des eaux et des sols** (zaï, demi-lune, cordons pierreux…) ? | Publication, Sujet local | Thésaurus G2 (concepts burkinabè absents des référentiels) |
+| QC5 | Quelles publications portent sur un **type de milieu** (savane, zone humide, forêt galerie…) **ou l'un de ses sous-types** ? | Publication, Milieu | **Hiérarchie ENVO** (`rdfs:subClassOf` transitif) |
+| QC6 | Quels **terrains d'étude** (régions, provinces, communes du Burkina Faso) apparaissent dans les publications, et combien de fois ? | Publication, Lieu | GeoNames |
+| QC7 | Quels laboratoires ou UFR de l'UJKZ publient le plus sur un sujet donné, par exemple la fertilité des sols ? | Publication, Auteur (anonymisé), Laboratoire | W3C ORG, FOAF |
+| QC8 | Quelle **part des mots-clés** du domaine est alignée sur AGROVOC, GEMET ou ENVO, par langue du mot-clé (français / anglais) ? | Mot-clé, Alignement, Langue | AGROVOC, GEMET, ENVO, Lexvo |
+| QC9 | Quels mots-clés **ne sont couverts par aucun référentiel international**, et quels concepts du thésaurus G2 les représentent ? | Mot-clé, Concept local | Thésaurus G2, AGROVOC |
+| QC10 | À quels **Objectifs de développement durable** (ODD 2, 13, 15…) se rattachent les publications du domaine ? | Publication, ODD | Vocabulaire ODD des Nations unies |
+
+## Correspondance avec la question de recherche commune
+
+Les questions **QC8** et **QC9** répondent directement à la question de recherche du projet :
+*« Dans quelle mesure les vocabulaires et ontologies internationaux couvrent-ils la production
+scientifique d'une université sahélienne, et comment cette couverture varie-t-elle selon le
+domaine et la langue ? »*
+
+## Questions exploitant la hiérarchie d'un référentiel externe
+
+L'énoncé demande au moins deux requêtes de ce type (étape 6) : **QC2** (AGROVOC),
+**QC3** (NCBI Taxonomy) et **QC5** (ENVO).
+
+## À ajuster après l'analyse du corpus
+
+Ces questions sont une première version. Une fois le top 100 des mots-clés calculé
+(`data/clean/stats/top100_motcles.csv`), il faudra vérifier que chaque question
+s'appuie sur des mots-clés réellement présents dans le corpus, et en remplacer une
+si un thème est absent (par exemple l'élevage ou la foresterie).

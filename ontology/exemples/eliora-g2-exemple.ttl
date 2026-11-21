@@ -1,0 +1,88 @@
+@prefix :        <https://eliora.ujkz.bf/data/g2/> .
+@prefix progres: <https://eliora.ujkz.bf/ontology/progres#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix foaf:    <http://xmlns.com/foaf/0.1/> .
+@prefix org:     <http://www.w3.org/ns/org#> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix fabio:   <http://purl.org/spar/fabio/> .
+@prefix prism:   <http://prismstandard.org/namespaces/basic/2.0/> .
+
+# =============================================================================
+#  EXEMPLE FICTIF servant à tester l'ontologie dans Protégé (raisonneur HermiT).
+#  Ce n'est PAS une publication ProGRES : titre, identifiants et DOI sont inventés.
+#  Les URI AGROVOC citées ci-dessous sont à vérifier sur agrovoc.fao.org.
+# =============================================================================
+
+<https://eliora.ujkz.bf/data/g2/exemple>
+    a owl:Ontology ;
+    owl:imports <https://eliora.ujkz.bf/ontology/g2> ;
+    rdfs:comment "Exemple fictif d'instanciation de l'ontologie G2."@fr .
+
+# --- Organisations (W3C ORG) ---
+:UJKZ a org:FormalOrganization ;
+    skos:prefLabel "Université Joseph KI-ZERBO"@fr .
+
+:UFR-SVT a org:OrganizationalUnit ;
+    skos:prefLabel "UFR Sciences de la Vie et de la Terre (exemple)"@fr ;
+    org:unitOf :UJKZ .
+
+:LAB-EXEMPLE a org:OrganizationalUnit ;
+    skos:prefLabel "Laboratoire fictif d'agronomie"@fr ;
+    org:unitOf :UFR-SVT .
+
+# --- Auteur anonymisé (FOAF) : aucun nom, seulement l'identifiant fourni ---
+:AUT-0001 a foaf:Person ;
+    dcterms:identifier "AUT-0001" ;
+    org:memberOf :LAB-EXEMPLE .
+
+# --- Schéma des mots-clés ProGRES (SKOS) ---
+:schema-motscles-g2 a skos:ConceptScheme ;
+    skos:prefLabel "Mots-clés ProGRES - G2"@fr .
+
+:mc-sorgho a skos:Concept ;
+    skos:inScheme :schema-motscles-g2 ;
+    skos:prefLabel "sorgho"@fr .
+
+:mc-zai a skos:Concept ;
+    skos:inScheme :schema-motscles-g2 ;
+    skos:prefLabel "zaï"@fr .
+
+# --- Publication (FaBiO + Dublin Core) ---
+:pub-G2-000 a fabio:JournalArticle ;
+    dcterms:identifier "G2-000" ;
+    dcterms:title "Titre fictif : effet du zaï sur le rendement du sorgho"@fr ;
+    dcterms:abstract "Résumé fictif servant uniquement à tester l'ontologie."@fr ;
+    fabio:hasPublicationYear "2023"^^xsd:gYear ;
+    dcterms:creator :AUT-0001 ;
+    dcterms:subject :mc-sorgho , :mc-zai ;
+    dcterms:language <http://lexvo.org/id/iso639-3/fra> ;
+    dcterms:spatial :lieu-burkina ;
+    dcterms:isPartOf :revue-exemple ;
+    prism:doi "10.0000/exemple.000" .
+
+:revue-exemple a fabio:Journal ;
+    dcterms:title "Revue fictive d'agronomie"@fr .
+
+:lieu-burkina a dcterms:Location ;
+    rdfs:label "Burkina Faso"@fr ;
+    owl:sameAs <https://sws.geonames.org/2361809/> .
+
+# --- Alignement avec sa provenance (PROV-O + ajouts progres:) ---
+:annotateur-1 a prov:Agent , foaf:Person ;
+    dcterms:identifier "ETU-G2-1" .
+
+:align-0001 a progres:Alignement ;
+    progres:aPourMotCle :mc-sorgho ;
+    progres:aPourConceptCible <http://aims.fao.org/aos/agrovoc/c_435824c5> ;
+    progres:typeCorrespondance "exactMatch" ;
+    progres:methodeAlignement "manuelle" ;
+    progres:statutValidation "valide" ;
+    prov:wasAttributedTo :annotateur-1 ;
+    prov:generatedAtTime "2026-11-21T10:00:00Z"^^xsd:dateTime .
+
+# Le triplet SKOS correspondant, utilisé directement par les requêtes SPARQL :
+:mc-sorgho skos:exactMatch <http://aims.fao.org/aos/agrovoc/c_435824c5> .

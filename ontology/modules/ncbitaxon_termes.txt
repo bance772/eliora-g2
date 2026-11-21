@@ -1,0 +1,18 @@
+# Taxons cités dans le corpus G2 : un IRI par ligne (les lignes en # sont ignorées).
+# Liste de départ : cultures principales du Burkina Faso.
+# Vérifier chaque identifiant sur https://www.ebi.ac.uk/ols4/ontologies/ncbitaxon
+# puis compléter avec les ravageurs et pathogènes trouvés à l'étape 5.
+# Sorghum bicolor (sorgho)
+http://purl.obolibrary.org/obo/NCBITaxon_4558
+# Zea mays (maïs)
+http://purl.obolibrary.org/obo/NCBITaxon_4577
+# Oryza sativa (riz)
+http://purl.obolibrary.org/obo/NCBITaxon_4530
+# Vigna unguiculata (niébé)
+http://purl.obolibrary.org/obo/NCBITaxon_3917
+# Arachis hypogaea (arachide)
+http://purl.obolibrary.org/obo/NCBITaxon_3818
+# Sesamum indicum (sésame)
+http://purl.obolibrary.org/obo/NCBITaxon_4182
+# Helicoverpa armigera (chenille du cotonnier)
+http://purl.obolibrary.org/obo/NCBITaxon_29058
