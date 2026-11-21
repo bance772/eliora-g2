@@ -1,0 +1,31 @@
+mot_cle,langue,frequence,AGROVOC,AGROVOC_uri,NALT,NALT_uri,GEMET,GEMET_uri,ENVO,ENVO_uri,PO,PO_uri,NCBITaxon,NCBITaxon_uri
+meteorological drought,en,2,absent,,absent,,absent,,absent,,absent,,absent,
+c/n ratio,indetermine,2,absent,,exact,https://lod.nal.usda.gov/nalt/20709,absent,,absent,,absent,,absent,
+glycine max l,fr,2,absent,,absent,,absent,,absent,,absent,,absent,
+alternative hosts,en,2,exact,http://aims.fao.org/aos/agrovoc/c_33457,exact,https://lod.nal.usda.gov/nalt/7145,absent,,absent,,absent,,absent,
+akanthomyces lecanii,indetermine,2,absent,,absent,,absent,,absent,,absent,,exact,http://purl.obolibrary.org/obo/NCBITaxon_2714763
+activités larvicides,fr,2,absent,,absent,,absent,,absent,,absent,,absent,
+antioxidant,en,3,partiel,http://aims.fao.org/aos/agrovoc/c_55f3df22,exact,https://lod.nal.usda.gov/nalt/206,absent,,absent,,absent,,absent,
+land use,en,2,exact,http://aims.fao.org/aos/agrovoc/c_4182,exact,https://lod.nal.usda.gov/nalt/1581,exact,http://www.eionet.europa.eu/gemet/concept/4678,partiel,http://purl.obolibrary.org/obo/ENVO_01001431,absent,,absent,
+agroecology,en,4,exact,http://aims.fao.org/aos/agrovoc/c_92381,exact,https://lod.nal.usda.gov/nalt/5505,absent,,absent,,absent,,absent,
+burkina faso,toponyme,79,exact,http://aims.fao.org/aos/agrovoc/c_8081,exact,https://lod.nal.usda.gov/nalt/18886,absent,,absent,,absent,,partiel,http://purl.obolibrary.org/obo/NCBITaxon_1518574
+pcr,sigle,4,exact,http://aims.fao.org/aos/agrovoc/c_34079,partiel,https://lod.nal.usda.gov/nalt/8124,absent,,absent,,absent,,absent,
+malaria,fr,3,exact,http://aims.fao.org/aos/agrovoc/c_34312,absent,,absent,,absent,,absent,,absent,
+hibiscus cannabinus,latin,2,exact,http://aims.fao.org/aos/agrovoc/c_3595,exact,https://lod.nal.usda.gov/nalt/20074,absent,,absent,,absent,,exact,http://purl.obolibrary.org/obo/NCBITaxon_229543
+productivity,en,3,exact,http://aims.fao.org/aos/agrovoc/c_6210,absent,,exact,http://www.eionet.europa.eu/gemet/concept/6670,absent,,absent,,absent,
+organic carbon,en,2,exact,http://aims.fao.org/aos/agrovoc/c_2f82b0a2,exact,https://lod.nal.usda.gov/nalt/302968,exact,http://www.eionet.europa.eu/gemet/concept/5892,absent,,absent,,absent,
+west africa,toponyme,6,exact,http://aims.fao.org/aos/agrovoc/c_8355,exact,https://lod.nal.usda.gov/nalt/4838,absent,,absent,,absent,,partiel,http://purl.obolibrary.org/obo/NCBITaxon_1046573
+identification,fr,2,exact,http://aims.fao.org/aos/agrovoc/c_3791,absent,,absent,,absent,,absent,,absent,
+incidence,en,2,partiel,http://aims.fao.org/aos/agrovoc/c_918b2c84,exact,https://lod.nal.usda.gov/nalt/34034,absent,,exact,http://purl.obolibrary.org/obo/PATO_0000057,absent,,absent,
+bemisia tabaci,latin,4,exact,http://aims.fao.org/aos/agrovoc/c_30755,exact,https://lod.nal.usda.gov/nalt/16560,absent,,absent,,absent,,exact,http://purl.obolibrary.org/obo/NCBITaxon_7038
+peanut,en,3,partiel,http://aims.fao.org/aos/agrovoc/c_5640,exact,https://lod.nal.usda.gov/nalt/11693,absent,,absent,,absent,,exact,http://purl.obolibrary.org/obo/NCBITaxon_3818
+chemical composition,en,2,exact,http://aims.fao.org/aos/agrovoc/c_1794,exact,https://lod.nal.usda.gov/nalt/12908,exact,http://www.eionet.europa.eu/gemet/concept/1299,absent,,absent,,absent,
+niébé,fr,2,exact,http://aims.fao.org/aos/agrovoc/c_1938,absent,,absent,,absent,,absent,,absent,
+cattle,en,3,exact,http://aims.fao.org/aos/agrovoc/c_1391,exact,https://lod.nal.usda.gov/nalt/16304,exact,http://www.eionet.europa.eu/gemet/concept/1225,absent,,absent,,exact,http://purl.obolibrary.org/obo/NCBITaxon_9903
+afrique de l'ouest,toponyme,2,absent,,absent,,absent,,absent,,absent,,absent,
+gardening,en,2,exact,http://aims.fao.org/aos/agrovoc/c_3195,exact,https://lod.nal.usda.gov/nalt/28709,partiel,http://www.eionet.europa.eu/gemet/concept/11178,absent,,absent,,absent,
+food security,en,4,exact,http://aims.fao.org/aos/agrovoc/c_10967,exact,https://lod.nal.usda.gov/nalt/5302,absent,,absent,,absent,,absent,
+admixture,fr,2,absent,,absent,,absent,,absent,,absent,,absent,
+plants host species,en,2,absent,,absent,,absent,,absent,,absent,,absent,
+agriculture,fr,4,exact,http://aims.fao.org/aos/agrovoc/c_203,absent,,exact,http://www.eionet.europa.eu/gemet/concept/232,exact,http://purl.obolibrary.org/obo/ENVO_01001442,absent,,absent,
+heliocheilus albipunctella,fr,2,absent,,absent,,absent,,absent,,absent,,exact,http://purl.obolibrary.org/obo/NCBITaxon_38051

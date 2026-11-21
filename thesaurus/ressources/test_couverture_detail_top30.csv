@@ -1,0 +1,31 @@
+mot_cle,langue,frequence,AGROVOC,AGROVOC_uri,NALT,NALT_uri,GEMET,GEMET_uri,ENVO,ENVO_uri,PO,PO_uri,NCBITaxon,NCBITaxon_uri
+burkina faso,toponyme,79,exact,http://aims.fao.org/aos/agrovoc/c_8081,exact,https://lod.nal.usda.gov/nalt/18886,absent,,absent,,absent,,partiel,http://purl.obolibrary.org/obo/NCBITaxon_1518574
+aedes aegypti,latin,6,exact,http://aims.fao.org/aos/agrovoc/c_30482,exact,https://lod.nal.usda.gov/nalt/4449,absent,,absent,,absent,,exact,http://purl.obolibrary.org/obo/NCBITaxon_7159
+cowpea,en,6,partiel,http://aims.fao.org/aos/agrovoc/c_32851,exact,https://lod.nal.usda.gov/nalt/16208,absent,,partiel,http://purl.obolibrary.org/obo/FOODON_00001200,absent,,exact,http://purl.obolibrary.org/obo/NCBITaxon_3917
+insecticide resistance,en,6,exact,http://aims.fao.org/aos/agrovoc/c_11794,exact,https://lod.nal.usda.gov/nalt/47427,absent,,absent,,absent,,absent,
+west africa,toponyme,6,exact,http://aims.fao.org/aos/agrovoc/c_8355,exact,https://lod.nal.usda.gov/nalt/4838,absent,,absent,,absent,,partiel,http://purl.obolibrary.org/obo/NCBITaxon_1046573
+yield,en,6,partiel,http://aims.fao.org/aos/agrovoc/c_24419,partiel,https://lod.nal.usda.gov/nalt/28873,partiel,http://www.eionet.europa.eu/gemet/concept/1220,absent,,absent,,absent,
+diversity,en,5,partiel,http://aims.fao.org/aos/agrovoc/c_00ba8c53,partiel,https://lod.nal.usda.gov/nalt/30673,partiel,http://www.eionet.europa.eu/gemet/concept/827,absent,,absent,,absent,
+essential oil,en,5,partiel,http://aims.fao.org/aos/agrovoc/c_2668,exact,https://lod.nal.usda.gov/nalt/6885,absent,,absent,,absent,,absent,
+sahel,toponyme,5,exact,http://aims.fao.org/aos/agrovoc/c_6734,exact,https://lod.nal.usda.gov/nalt/20512,absent,,absent,,absent,,absent,
+agriculture,fr,4,exact,http://aims.fao.org/aos/agrovoc/c_203,absent,,exact,http://www.eionet.europa.eu/gemet/concept/232,exact,http://purl.obolibrary.org/obo/ENVO_01001442,absent,,absent,
+agroecology,en,4,exact,http://aims.fao.org/aos/agrovoc/c_92381,exact,https://lod.nal.usda.gov/nalt/5505,absent,,absent,,absent,,absent,
+arachide,fr,4,exact,http://aims.fao.org/aos/agrovoc/c_11368,absent,,absent,,absent,,absent,,absent,
+bemisia tabaci,latin,4,exact,http://aims.fao.org/aos/agrovoc/c_30755,exact,https://lod.nal.usda.gov/nalt/16560,absent,,absent,,absent,,exact,http://purl.obolibrary.org/obo/NCBITaxon_7038
+biodemographic parameters,en,4,absent,,absent,,absent,,absent,,absent,,absent,
+cercosporioses,fr,4,absent,,absent,,absent,,absent,,absent,,absent,
+food security,en,4,exact,http://aims.fao.org/aos/agrovoc/c_10967,exact,https://lod.nal.usda.gov/nalt/5302,absent,,absent,,absent,,absent,
+local knowledge,en,4,exact,http://aims.fao.org/aos/agrovoc/c_2bd4073a,absent,,absent,,absent,,absent,,absent,
+ouagadougou,toponyme,4,absent,,absent,,absent,,absent,,absent,,absent,
+pcr,sigle,4,exact,http://aims.fao.org/aos/agrovoc/c_34079,partiel,https://lod.nal.usda.gov/nalt/8124,absent,,absent,,absent,,absent,
+resistance,en,4,partiel,http://aims.fao.org/aos/agrovoc/c_4e7b8fe3,partiel,https://lod.nal.usda.gov/nalt/16472,absent,,absent,,absent,,absent,
+anopheles gambiae s.l,latin,3,absent,,absent,,absent,,absent,,absent,,absent,
+antibacterial activity,en,3,absent,,exact,https://lod.nal.usda.gov/nalt/10177,absent,,absent,,absent,,absent,
+antioxidant,en,3,partiel,http://aims.fao.org/aos/agrovoc/c_55f3df22,exact,https://lod.nal.usda.gov/nalt/206,absent,,absent,,absent,,absent,
+arachis hypogaea,latin,3,exact,http://aims.fao.org/aos/agrovoc/c_572,exact,https://lod.nal.usda.gov/nalt/11689,absent,,absent,,absent,,exact,http://purl.obolibrary.org/obo/NCBITaxon_3818
+begomovirus,en,3,exact,http://aims.fao.org/aos/agrovoc/c_61d49fca,exact,https://lod.nal.usda.gov/nalt/1864,absent,,absent,,absent,,exact,http://purl.obolibrary.org/obo/NCBITaxon_10814
+biological control,en,3,exact,http://aims.fao.org/aos/agrovoc/c_918,exact,https://lod.nal.usda.gov/nalt/13836,absent,,absent,,absent,,absent,
+cattle,en,3,exact,http://aims.fao.org/aos/agrovoc/c_1391,exact,https://lod.nal.usda.gov/nalt/16304,exact,http://www.eionet.europa.eu/gemet/concept/1225,absent,,absent,,exact,http://purl.obolibrary.org/obo/NCBITaxon_9903
+climate change,en,3,exact,http://aims.fao.org/aos/agrovoc/c_1666,exact,https://lod.nal.usda.gov/nalt/26872,exact,http://www.eionet.europa.eu/gemet/concept/1471,exact,http://purl.obolibrary.org/obo/ENVO_01000629,absent,,absent,
+drip irrigation,en,3,exact,http://aims.fao.org/aos/agrovoc/c_7909,exact,https://lod.nal.usda.gov/nalt/21989,absent,,absent,,absent,,absent,
+lutte biologique,fr,3,exact,http://aims.fao.org/aos/agrovoc/c_918,absent,,absent,,absent,,absent,,absent,

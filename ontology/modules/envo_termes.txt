@@ -1,8 +1,0 @@
-# Classes ENVO correspondant aux milieux cités dans le corpus G2 : un IRI par ligne.
-# Les lignes commençant par # sont ignorées.
-#
-# À remplir à partir du test de couverture (colonne ENVO_uri de
-# thesaurus/ressources/test_couverture_detail.csv), par exemple pour :
-#   savane, zone humide, forêt galerie, bas-fond, sol, cours d'eau, parc agroforestier.
-# Format attendu :
-# http://purl.obolibrary.org/obo/ENVO_xxxxxxxx
