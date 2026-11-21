@@ -103,6 +103,24 @@ par langue (QC8), et permet d'aligner chaque mot-clé avec les propriétés SKOS
    insatisfiable.
 4. Noter dans le rapport toute incohérence rencontrée et sa correction.
 
+## 5 bis. Vérification et correction (itération 1 → 2)
+
+- **Cohérence** : ontologie et 6 imports chargés dans Protégé (361 classes), raisonneur
+  HermiT 1.4.3 : ontologie cohérente, aucune classe insatisfiable (hiérarchie inférée sans
+  `owl:Nothing`). Captures : `validation_hermit_menu.png`, `validation_hermit_inferred.png`.
+- **Défaut constaté sur l'exemple** : à l'ouverture de `eliora-g2-exemple.ttl`, les valeurs
+  de `progres:aPourMotCle`, `progres:aPourConceptCible`, `prov:wasAttributedTo`… apparaissaient
+  comme **annotations** et non comme assertions de propriétés : le raisonneur ne pouvait donc
+  pas contrôler les restrictions de cardinalité de `progres:Alignement`.
+- **Correction** : déclaration explicite du type de chaque propriété utilisée
+  (`owl:ObjectProperty` / `owl:DatatypeProperty`) en tête du fichier d'exemple. La même règle
+  s'appliquera au graphe RDF de l'étape 6.
+- **Choix assumé pour Dublin Core** : les propriétés `dcterms:` (title, creator, subject…)
+  restent des propriétés d'annotation, comme dans la pratique courante (ontologies OBO) ; elles
+  servent aussi à annoter l'en-tête de l'ontologie, ce qui interdit d'en faire des propriétés
+  d'objet en OWL 2 DL. Elles sont exploitées par SPARQL (étape 6) et contrôlées par SHACL
+  (étape 7), pas par le raisonneur.
+
 ## 6. Itération 2 (prévue)
 
 - Intégrer le module NCBITaxon extrait par `scripts/etape3_extraire_modules.ps1`

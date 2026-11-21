@@ -22,6 +22,23 @@
     owl:imports <https://eliora.ujkz.bf/ontology/g2> ;
     rdfs:comment "Exemple fictif d'instanciation de l'ontologie G2."@fr .
 
+# --- Déclarations des propriétés utilisées dans ce fichier ---
+# Sans elles, Protégé (OWL API) classe ces propriétés comme annotations à la
+# lecture de ce fichier : le raisonneur les ignorerait. Correction de l'itération 2.
+progres:aPourMotCle        a owl:ObjectProperty .
+progres:aPourConceptCible  a owl:ObjectProperty .
+progres:typeCorrespondance a owl:DatatypeProperty .
+progres:methodeAlignement  a owl:DatatypeProperty .
+progres:statutValidation   a owl:DatatypeProperty .
+progres:scoreConfiance     a owl:DatatypeProperty .
+prov:wasAttributedTo       a owl:ObjectProperty .
+prov:generatedAtTime       a owl:DatatypeProperty .
+org:unitOf                 a owl:ObjectProperty .
+org:memberOf               a owl:ObjectProperty .
+fabio:hasPublicationYear   a owl:DatatypeProperty .
+skos:inScheme              a owl:ObjectProperty .
+skos:exactMatch            a owl:ObjectProperty .
+
 # --- Organisations (W3C ORG) ---
 :UJKZ a org:FormalOrganization ;
     skos:prefLabel "Université Joseph KI-ZERBO"@fr .
