@@ -1,0 +1,245 @@
+@prefix :        <https://eliora.ujkz.bf/vocab/agriculture-environnement/> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+
+# =============================================================================
+#  Thésaurus ÉLIORA - Groupe G2 (Agriculture et environnement) - version 0.1
+#  Étape 4 : notions propres à la recherche burkinabè absentes des référentiels
+#  internationaux (AGROVOC, NALT, NCBI Taxonomy), repérées dans les 977 mots-clés
+#  du corpus ProGRES G2 (data/clean/stats/frequences_motcles.csv).
+#
+#  À importer dans VocBench (projet SKOS) pour le circuit de validation :
+#  un étudiant propose, un autre valide. Tous les concepts sont au statut
+#  « proposé » (skos:editorialNote).
+#
+#  Libellés en langues nationales : à compléter par le groupe (mooré = @mos,
+#  dioula = @dyu, fulfulde = @ff) ou via Wikidata.
+# =============================================================================
+
+:schema
+    a skos:ConceptScheme ;
+    skos:prefLabel "Thésaurus ÉLIORA G2 - notions locales en agriculture et environnement"@fr ,
+                   "ELIORA G2 thesaurus - local notions in agriculture and environment"@en ;
+    dcterms:description "Concepts de la recherche agricole et environnementale burkinabè absents des référentiels internationaux, extraits du corpus ProGRES (UJKZ)."@fr ;
+    dcterms:creator "Groupe G2 ÉLIORA, Master 2 ILSII, Université Joseph KI-ZERBO" ;
+    dcterms:created "2026-11-21"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    skos:hasTopConcept :pratique-ces , :aliment-traditionnel , :milieu-sahelo-soudanien ,
+                       :cercosporiose , :plante-alimentaire-locale , :phenomene-hydroclimatique-sahelien .
+
+# -----------------------------------------------------------------------------
+# 1. Pratiques de conservation des eaux et des sols (CES/DRS)
+# -----------------------------------------------------------------------------
+
+:pratique-ces
+    a skos:Concept ; skos:inScheme :schema ; skos:topConceptOf :schema ;
+    skos:prefLabel "pratique de conservation des eaux et des sols"@fr ,
+                   "soil and water conservation practice"@en ;
+    skos:altLabel "CES/DRS"@fr ;
+    skos:definition "Technique paysanne ou aménagement visant à limiter le ruissellement, à infiltrer l'eau de pluie et à restaurer la fertilité des sols dégradés."@fr ;
+    skos:editorialNote "statut : proposé" .
+
+:zai
+    a skos:Concept ; skos:inScheme :schema ; skos:broader :pratique-ces ;
+    skos:prefLabel "zaï"@fr , "zaï planting pits"@en ;
+    skos:altLabel "zai"@fr , "tassa"@fr ;
+    skos:definition "Technique de réhabilitation des sols encroûtés consistant à creuser, en saison sèche, de petites cuvettes où l'on concentre fumure organique et eau de pluie avant le semis."@fr ;
+    skos:scopeNote "Mots-clés du corpus : zaï."@fr ;
+    skos:editorialNote "statut : proposé ; terme d'origine mooré, libellé @mos à confirmer" .
+
+:cordon-pierreux
+    a skos:Concept ; skos:inScheme :schema ; skos:broader :pratique-ces ;
+    skos:prefLabel "cordon pierreux"@fr , "stone row"@en ;
+    skos:altLabel "diguette en pierres"@fr , "stone bund"@en ;
+    skos:definition "Alignement de pierres disposé selon les courbes de niveau pour freiner le ruissellement et piéger les sédiments."@fr ;
+    skos:scopeNote "Mots-clés du corpus : stone rows, stone-rows."@fr ;
+    skos:editorialNote "statut : proposé ; vérifier un éventuel closeMatch AGROVOC (stone bunds)" .
+
+:haie-morte
+    a skos:Concept ; skos:inScheme :schema ; skos:broader :pratique-ces ;
+    skos:prefLabel "haie morte"@fr , "dead hedge"@en ;
+    skos:definition "Clôture ou barrière de branchages secs installée autour ou en travers d'une parcelle pour la protéger du bétail et freiner le vent et le ruissellement."@fr ;
+    skos:scopeNote "Mots-clés du corpus : haies mortes."@fr ;
+    skos:editorialNote "statut : proposé" .
+
+:bois-rameal-fragmente
+    a skos:Concept ; skos:inScheme :schema ; skos:broader :pratique-ces ;
+    skos:prefLabel "bois raméal fragmenté"@fr , "ramial chipped wood"@en ;
+    skos:altLabel "BRF"@fr , "amendement ligneux"@fr ;
+    skos:definition "Amendement organique constitué de jeunes rameaux broyés, épandu pour restaurer la matière organique et l'activité biologique des sols."@fr ;
+    skos:scopeNote "Mots-clés du corpus : bois raméaux fragmentés, amendements ligneux."@fr ;
+    skos:editorialNote "statut : proposé" .
+
+:regeneration-naturelle-assistee
+    a skos:Concept ; skos:inScheme :schema ; skos:broader :pratique-ces ;
+    skos:prefLabel "régénération naturelle assistée"@fr , "assisted natural regeneration"@en ;
+    skos:altLabel "RNA"@fr , "farmer-managed natural regeneration"@en ;
+    skos:definition "Pratique consistant à protéger et à tailler les rejets et jeunes pousses d'arbres spontanés dans les champs pour reconstituer le couvert ligneux."@fr ;
+    skos:scopeNote "Mots-clés du corpus : assisted natural regeneration, régénération."@fr ;
+    skos:editorialNote "statut : proposé ; vérifier un broadMatch AGROVOC (natural regeneration)" .
+
+# -----------------------------------------------------------------------------
+# 2. Aliments et boissons traditionnels
+# -----------------------------------------------------------------------------
+
+:aliment-traditionnel
+    a skos:Concept ; skos:inScheme :schema ; skos:topConceptOf :schema ;
+    skos:prefLabel "aliment ou boisson traditionnel du Burkina Faso"@fr ,
+                   "traditional food or beverage of Burkina Faso"@en ;
+    skos:definition "Produit alimentaire obtenu par une transformation traditionnelle de ressources végétales locales."@fr ;
+    skos:editorialNote "statut : proposé" .
+
+:soumbala
+    a skos:Concept ; skos:inScheme :schema ; skos:broader :aliment-traditionnel ;
+    skos:prefLabel "soumbala"@fr , "soumbala (fermented néré seed condiment)"@en ;
+    skos:altLabel "sumbala"@fr ;
+    skos:definition "Condiment obtenu par fermentation des graines de néré (Parkia biglobosa)."@fr ;
+    skos:scopeNote "Mots-clés du corpus : soumbala ; lié à parkia biglobos."@fr ;
+    skos:editorialNote "statut : proposé ; terme d'origine mandingue, libellé @dyu à confirmer" .
+
+:bikalga
+    a skos:Concept ; skos:inScheme :schema ; skos:broader :aliment-traditionnel ;
+    skos:prefLabel "bikalga"@fr , "bikalga (fermented roselle seed condiment)"@en ;
+    skos:definition "Condiment obtenu par fermentation des graines d'oseille de Guinée (Hibiscus sabdariffa)."@fr ;
+    skos:scopeNote "Mots-clés du corpus : bikalga ; lié à hibiscus sabdarifa, roselle seeds."@fr ;
+    skos:editorialNote "statut : proposé ; terme d'origine mooré, libellé @mos à confirmer" .
+
+:dolo
+    a skos:Concept ; skos:inScheme :schema ; skos:broader :aliment-traditionnel ;
+    skos:prefLabel "dolo"@fr , "dolo (sorghum beer)"@en ;
+    skos:altLabel "bière de sorgho"@fr , "local beer"@en ;
+    skos:definition "Bière traditionnelle obtenue par maltage et fermentation du sorgho, le plus souvent du sorgho rouge."@fr ;
+    skos:scopeNote "Mots-clés du corpus : dolo, local beer."@fr ;
+    skos:editorialNote "statut : proposé" .
+
+:zamne
+    a skos:Concept ; skos:inScheme :schema ; skos:broader :aliment-traditionnel ;
+    skos:prefLabel "zamnè"@fr , "zamnè (Senegalia macrostachya seeds)"@en ;
+    skos:altLabel "zamne"@fr ;
+    skos:definition "Graines de Senegalia macrostachya, bouillies puis consommées comme légume, notamment lors des fêtes."@fr ;
+    skos:scopeNote "Mots-clés du corpus : zamne."@fr ;
+    skos:editorialNote "statut : proposé ; terme d'origine mooré, libellé @mos à confirmer" .
+
+# -----------------------------------------------------------------------------
+# 3. Milieux et zones agroécologiques
+# -----------------------------------------------------------------------------
+
+:milieu-sahelo-soudanien
+    a skos:Concept ; skos:inScheme :schema ; skos:topConceptOf :schema ;
+    skos:prefLabel "milieu ou zone agroécologique sahélo-soudanien"@fr ,
+                   "Sahelo-Sudanian environment or agro-ecological zone"@en ;
+    skos:definition "Type de milieu, de paysage ou de zone climatique et phytogéographique caractéristique du Burkina Faso."@fr ;
+    skos:editorialNote "statut : proposé" .
+
+:bas-fond
+    a skos:Concept ; skos:inScheme :schema ; skos:broader :milieu-sahelo-soudanien ;
+    skos:prefLabel "bas-fond"@fr , "inland valley lowland"@en ;
+    skos:altLabel "sol de bas-fond"@fr ;
+    skos:definition "Partie basse et plane d'une vallée, temporairement inondée en saison des pluies, aménagée pour la riziculture ou le maraîchage."@fr ;
+    skos:scopeNote "Mots-clés du corpus : bas-fonds, sols de bas-fond."@fr ;
+    skos:editorialNote "statut : proposé ; vérifier un closeMatch AGROVOC (inland valleys)" .
+
+:parc-agroforestier
+    a skos:Concept ; skos:inScheme :schema ; skos:broader :milieu-sahelo-soudanien ;
+    skos:prefLabel "parc agroforestier"@fr , "agroforestry parkland"@en ;
+    skos:definition "Paysage agraire où des arbres utiles (karité, néré, Faidherbia albida...) sont conservés de façon sélective dans les champs cultivés."@fr ;
+    skos:scopeNote "Mots-clés du corpus : parcs agroforestiers, agroforestry parkland(s), sentinel 1-2 parkland."@fr ;
+    skos:editorialNote "statut : proposé" .
+
+:foret-classee
+    a skos:Concept ; skos:inScheme :schema ; skos:broader :milieu-sahelo-soudanien ;
+    skos:prefLabel "forêt classée"@fr , "classified forest"@en ;
+    skos:definition "Forêt du domaine de l'État soumise, par un acte de classement, à un régime de protection qui restreint les droits d'usage."@fr ;
+    skos:scopeNote "Mots-clés du corpus : forêt classée."@fr ;
+    skos:editorialNote "statut : proposé" .
+
+:zone-soudano-sahelienne
+    a skos:Concept ; skos:inScheme :schema ; skos:broader :milieu-sahelo-soudanien ;
+    skos:prefLabel "zone soudano-sahélienne"@fr , "Sudano-Sahelian zone"@en ;
+    skos:altLabel "sudano sahelian"@en ;
+    skos:definition "Zone de transition climatique et phytogéographique entre le domaine sahélien au nord et le domaine soudanien au sud."@fr ;
+    skos:scopeNote "Mots-clés du corpus : sudano sahelian."@fr ;
+    skos:editorialNote "statut : proposé" .
+
+:secteur-sud-soudanien
+    a skos:Concept ; skos:inScheme :schema ; skos:broader :milieu-sahelo-soudanien ;
+    skos:prefLabel "secteur sud-soudanien"@fr , "South-Sudanian sector"@en ;
+    skos:altLabel "zone sud-soudanienne"@fr ;
+    skos:definition "Subdivision phytogéographique la plus humide du Burkina Faso, au sud-ouest du pays."@fr ;
+    skos:scopeNote "Mots-clés du corpus : secteur sud-soudanien, sud soudaniens."@fr ;
+    skos:editorialNote "statut : proposé" .
+
+:savane-soudanienne
+    a skos:Concept ; skos:inScheme :schema ; skos:broader :milieu-sahelo-soudanien ;
+    skos:prefLabel "savane soudanienne"@fr , "Sudanian savanna"@en ;
+    skos:definition "Formation végétale herbacée à arbres et arbustes dispersés du domaine soudanien."@fr ;
+    skos:scopeNote "Mots-clés du corpus : savane soudanienne."@fr ;
+    skos:editorialNote "statut : proposé" .
+
+# -----------------------------------------------------------------------------
+# 4. Cercosporioses (maladies foliaires fréquentes dans le corpus)
+# -----------------------------------------------------------------------------
+
+:cercosporiose
+    a skos:Concept ; skos:inScheme :schema ; skos:topConceptOf :schema ;
+    skos:prefLabel "cercosporiose"@fr , "Cercospora leaf spot"@en ;
+    skos:altLabel "cercosporioses"@fr , "cercosporiosis"@en ;
+    skos:definition "Maladie foliaire causée par des champignons du genre Cercospora et genres apparentés, se manifestant par des taches sur les feuilles."@fr ;
+    skos:scopeNote "Mots-clés du corpus : cercosporioses (4 publications), cercosporiose, cercosporiosis, leaf spot. Mot-clé fréquent absent d'AGROVOC, de NALT et de NCBI Taxonomy au test de l'étape 2."@fr ;
+    skos:editorialNote "statut : proposé" .
+
+:cercosporiose-arachide
+    a skos:Concept ; skos:inScheme :schema ; skos:broader :cercosporiose ;
+    skos:prefLabel "cercosporiose de l'arachide"@fr , "groundnut leaf spot"@en ;
+    skos:definition "Cercosporiose de l'arachide (Arachis hypogaea), regroupant la cercosporiose précoce et la cercosporiose tardive."@fr ;
+    skos:editorialNote "statut : proposé" .
+
+:cercosporiose-tardive
+    a skos:Concept ; skos:inScheme :schema ; skos:broader :cercosporiose-arachide ;
+    skos:prefLabel "cercosporiose tardive"@fr , "late leaf spot"@en ;
+    skos:definition "Forme tardive de la cercosporiose de l'arachide, causée par Nothopassalora personata (syn. Cercosporidium personatum)."@fr ;
+    skos:scopeNote "Mots-clés du corpus : cercosporiose tardive, late leaf spot, cercosporidum personatum."@fr ;
+    skos:editorialNote "statut : proposé" .
+
+:cercosporiose-sesame
+    a skos:Concept ; skos:inScheme :schema ; skos:broader :cercosporiose ;
+    skos:prefLabel "cercosporiose du sésame"@fr , "sesame Cercospora leaf spot"@en ;
+    skos:definition "Cercosporiose du sésame (Sesamum indicum), causée par Cercospora sesami."@fr ;
+    skos:scopeNote "Mots-clés du corpus : cercosporasesami."@fr ;
+    skos:editorialNote "statut : proposé" .
+
+# -----------------------------------------------------------------------------
+# 5. Plantes alimentaires locales (désignations vernaculaires)
+# -----------------------------------------------------------------------------
+
+:plante-alimentaire-locale
+    a skos:Concept ; skos:inScheme :schema ; skos:topConceptOf :schema ;
+    skos:prefLabel "plante alimentaire locale"@fr , "local food plant"@en ;
+    skos:definition "Espèce végétale spontanée ou cultivée consommée localement, désignée par un nom vernaculaire."@fr ;
+    skos:editorialNote "statut : proposé" .
+
+:faux-sesame
+    a skos:Concept ; skos:inScheme :schema ; skos:broader :plante-alimentaire-locale ;
+    skos:prefLabel "faux sésame"@fr , "false sesame"@en ;
+    skos:definition "Ceratotheca sesamoides, plante herbacée dont les feuilles sont consommées comme légume-feuille."@fr ;
+    skos:scopeNote "Mots-clés du corpus : faux sésame, ceratotheca sesamoides. Le taxon est couvert par NCBI Taxonomy ; seule la désignation vernaculaire est locale."@fr ;
+    skos:editorialNote "statut : proposé ; exactMatch NCBITaxon à ajouter à l'étape 5" .
+
+# -----------------------------------------------------------------------------
+# 6. Phénomènes hydroclimatiques sahéliens
+# -----------------------------------------------------------------------------
+
+:phenomene-hydroclimatique-sahelien
+    a skos:Concept ; skos:inScheme :schema ; skos:topConceptOf :schema ;
+    skos:prefLabel "phénomène hydroclimatique sahélien"@fr , "Sahelian hydroclimatic phenomenon"@en ;
+    skos:definition "Phénomène hydrologique ou climatique décrit spécifiquement pour la zone sahélienne."@fr ;
+    skos:editorialNote "statut : proposé" .
+
+:paradoxe-sahelien
+    a skos:Concept ; skos:inScheme :schema ; skos:broader :phenomene-hydroclimatique-sahelien ;
+    skos:prefLabel "paradoxe sahélien"@fr , "Sahelian paradox"@en ;
+    skos:altLabel "paradoxe hydrologique sahélien"@fr ;
+    skos:definition "Augmentation des écoulements de surface observée au Sahel malgré la baisse des précipitations, attribuée à l'encroûtement des sols et au changement d'occupation des terres."@fr ;
+    skos:scopeNote "Mots-clés du corpus : sahelian paradox."@fr ;
+    skos:editorialNote "statut : proposé" .
