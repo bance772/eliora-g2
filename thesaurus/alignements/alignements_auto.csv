@@ -1,0 +1,974 @@
+mot_cle,langue,frequence,AGROVOC_niveau,AGROVOC_uri,AGROVOC_libelle,NALT_niveau,NALT_uri,NALT_libelle,NCBITaxon_niveau,NCBITaxon_uri,NCBITaxon_libelle,meilleure_ressource
+burkina faso,toponyme,79,hors_champ,,,hors_champ,,,hors_champ,,,
+aedes aegypti,latin,6,exact,http://aims.fao.org/aos/agrovoc/c_30482,Aedes aegypti,exact,https://lod.nal.usda.gov/nalt/4449,Aedes aegypti,exact,http://purl.obolibrary.org/obo/NCBITaxon_7159,Aedes aegypti,AGROVOC
+cowpea,en,6,variante,http://aims.fao.org/aos/agrovoc/c_1938,cowpeas,exact,https://lod.nal.usda.gov/nalt/16208,cowpeas,exact,http://purl.obolibrary.org/obo/NCBITaxon_3917,Vigna unguiculata,NALT
+insecticide resistance,en,6,exact,http://aims.fao.org/aos/agrovoc/c_11794,insecticide resistance,exact,https://lod.nal.usda.gov/nalt/47427,insecticide resistance,absent,,,AGROVOC
+west africa,toponyme,6,hors_champ,,,hors_champ,,,hors_champ,,,
+yield,en,6,variante,http://aims.fao.org/aos/agrovoc/c_8488,yields,variante,https://lod.nal.usda.gov/nalt/30172,yields,absent,,,AGROVOC
+diversity,en,5,partiel,http://aims.fao.org/aos/agrovoc/c_00ba8c53,species diversity,partiel,https://lod.nal.usda.gov/nalt/30673,multicultural diversity,absent,,,AGROVOC
+essential oil,en,5,variante,http://aims.fao.org/aos/agrovoc/c_2669,essential oils,exact,https://lod.nal.usda.gov/nalt/6885,essential oils,absent,,,NALT
+sahel,toponyme,5,hors_champ,,,hors_champ,,,hors_champ,,,
+agriculture,fr,4,exact,http://aims.fao.org/aos/agrovoc/c_203,agriculture,absent,,,absent,,,AGROVOC
+agroecology,en,4,exact,http://aims.fao.org/aos/agrovoc/c_92381,agroecology,exact,https://lod.nal.usda.gov/nalt/5505,agroecology,absent,,,AGROVOC
+arachide,fr,4,exact,http://aims.fao.org/aos/agrovoc/c_11368,arachide,absent,,,absent,,,AGROVOC
+bemisia tabaci,latin,4,exact,http://aims.fao.org/aos/agrovoc/c_30755,Bemisia tabaci,exact,https://lod.nal.usda.gov/nalt/16560,Bemisia tabaci,exact,http://purl.obolibrary.org/obo/NCBITaxon_7038,Bemisia tabaci,AGROVOC
+biodemographic parameters,en,4,absent,,,absent,,,absent,,,
+cercosporioses,fr,4,variante,http://aims.fao.org/aos/agrovoc/c_973,cercosporiose,absent,,,absent,,,AGROVOC
+food security,en,4,exact,http://aims.fao.org/aos/agrovoc/c_10967,food security,exact,https://lod.nal.usda.gov/nalt/5302,food security,absent,,,AGROVOC
+local knowledge,en,4,exact,http://aims.fao.org/aos/agrovoc/c_2bd4073a,local knowledge,absent,,,absent,,,AGROVOC
+ouagadougou,toponyme,4,hors_champ,,,hors_champ,,,hors_champ,,,
+pcr,sigle,4,exact,http://aims.fao.org/aos/agrovoc/c_34079,PCR,partiel,https://lod.nal.usda.gov/nalt/8124,polymerase chain reaction,absent,,,AGROVOC
+resistance,en,4,partiel,http://aims.fao.org/aos/agrovoc/c_4e7b8fe3,resistance genes,partiel,https://lod.nal.usda.gov/nalt/16472,behavioral resistance,absent,,,AGROVOC
+anopheles gambiae s.l,latin,3,variante,http://aims.fao.org/aos/agrovoc/c_30508,Anopheles gambiae,variante,https://lod.nal.usda.gov/nalt/9777,Anopheles gambiae,variante,http://purl.obolibrary.org/obo/NCBITaxon_7165,Anopheles gambiae,AGROVOC
+antibacterial activity,en,3,absent,,,exact,https://lod.nal.usda.gov/nalt/10177,antibacterial properties,absent,,,NALT
+antioxidant,en,3,variante,http://aims.fao.org/aos/agrovoc/c_511,antioxidants,exact,https://lod.nal.usda.gov/nalt/206,antioxidants,absent,,,NALT
+arachis hypogaea,latin,3,exact,http://aims.fao.org/aos/agrovoc/c_572,Arachis hypogaea,exact,https://lod.nal.usda.gov/nalt/11689,Arachis hypogaea,exact,http://purl.obolibrary.org/obo/NCBITaxon_3818,Arachis hypogaea,AGROVOC
+begomovirus,en,3,exact,http://aims.fao.org/aos/agrovoc/c_61d49fca,Begomovirus,exact,https://lod.nal.usda.gov/nalt/1864,Begomovirus,exact,http://purl.obolibrary.org/obo/NCBITaxon_10814,Begomovirus,AGROVOC
+biological control,en,3,exact,http://aims.fao.org/aos/agrovoc/c_918,biological control,exact,https://lod.nal.usda.gov/nalt/13836,biological control,absent,,,AGROVOC
+cattle,en,3,exact,http://aims.fao.org/aos/agrovoc/c_1391,cattle,exact,https://lod.nal.usda.gov/nalt/16304,cattle,exact,http://purl.obolibrary.org/obo/NCBITaxon_9903,Bos,AGROVOC
+climate change,en,3,exact,http://aims.fao.org/aos/agrovoc/c_1666,climate change,exact,https://lod.nal.usda.gov/nalt/26872,climate change,absent,,,AGROVOC
+drip irrigation,en,3,exact,http://aims.fao.org/aos/agrovoc/c_7909,trickle irrigation,exact,https://lod.nal.usda.gov/nalt/21989,microirrigation,absent,,,AGROVOC
+lutte biologique,fr,3,exact,http://aims.fao.org/aos/agrovoc/c_918,lutte biologique,absent,,,absent,,,AGROVOC
+malaria,fr,3,exact,http://aims.fao.org/aos/agrovoc/c_34312,malaria,absent,,,absent,,,AGROVOC
+peanut,en,3,variante,http://aims.fao.org/aos/agrovoc/c_11368,groundnuts,exact,https://lod.nal.usda.gov/nalt/11693,peanuts,exact,http://purl.obolibrary.org/obo/NCBITaxon_3818,Arachis hypogaea,NALT
+production,fr,3,exact,http://aims.fao.org/aos/agrovoc/c_6200,production,absent,,,absent,,,AGROVOC
+productivity,en,3,exact,http://aims.fao.org/aos/agrovoc/c_6210,productivity,absent,,,absent,,,AGROVOC
+spermophagus niger,en,3,absent,,,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_1803387,Spermophagus niger,NCBITaxon
+sustainability,en,3,exact,http://aims.fao.org/aos/agrovoc/c_33560,sustainability,partiel,https://lod.nal.usda.gov/nalt/200353,economic sustainability,absent,,,AGROVOC
+tomato,en,3,partiel,http://aims.fao.org/aos/agrovoc/c_4475,Solanum lycopersicum,exact,https://lod.nal.usda.gov/nalt/50832,tomatoes,exact,http://purl.obolibrary.org/obo/NCBITaxon_4081,Solanum lycopersicum,NALT
+vector control,en,3,absent,,,exact,https://lod.nal.usda.gov/nalt/292,vector control,absent,,,NALT
+abundance,en,2,exact,http://aims.fao.org/aos/agrovoc/c_da20e6b6,abundance,absent,,,absent,,,AGROVOC
+activités larvicides,fr,2,absent,,,absent,,,absent,,,
+admixture,fr,2,absent,,,absent,,,absent,,,
+aedes mosquitoes,latin,2,absent,,,absent,,,absent,,,
+afrique de l'ouest,toponyme,2,hors_champ,,,hors_champ,,,hors_champ,,,
+agroforestry parklands,en,2,absent,,,absent,,,absent,,,
+akanthomyces lecanii,indetermine,2,absent,,,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_2714763,Akanthomyces lecanii,NCBITaxon
+alternative hosts,en,2,exact,http://aims.fao.org/aos/agrovoc/c_33457,alternative hosts,exact,https://lod.nal.usda.gov/nalt/7145,alternative hosts,absent,,,AGROVOC
+anopheles arabiensis,latin,2,exact,http://aims.fao.org/aos/agrovoc/c_30503,Anopheles arabiensis,exact,https://lod.nal.usda.gov/nalt/9766,Anopheles arabiensis,exact,http://purl.obolibrary.org/obo/NCBITaxon_7173,Anopheles arabiensis,AGROVOC
+arachis hypogaea l,latin,2,variante,http://aims.fao.org/aos/agrovoc/c_572,Arachis hypogaea,variante,https://lod.nal.usda.gov/nalt/11689,Arachis hypogaea,variante,http://purl.obolibrary.org/obo/NCBITaxon_3818,Arachis hypogaea,AGROVOC
+biodiversity,en,2,exact,http://aims.fao.org/aos/agrovoc/c_33949,biodiversity,exact,https://lod.nal.usda.gov/nalt/5559,biodiversity,absent,,,AGROVOC
+biogenic structures,en,2,absent,,,absent,,,absent,,,
+biology,en,2,exact,http://aims.fao.org/aos/agrovoc/c_925,biology,absent,,,absent,,,AGROVOC
+biopesticides,fr,2,variante,http://aims.fao.org/aos/agrovoc/c_27467,biopesticide,absent,,,absent,,,AGROVOC
+breeding,en,2,exact,http://aims.fao.org/aos/agrovoc/c_49902,breeding,exact,https://lod.nal.usda.gov/nalt/9023,breeding,absent,,,AGROVOC
+c/n ratio,indetermine,2,absent,,,exact,https://lod.nal.usda.gov/nalt/20709,carbon nitrogen ratio,absent,,,NALT
+cercosporidum personatum,en,2,absent,,,absent,,,absent,,,
+chemical composition,en,2,exact,http://aims.fao.org/aos/agrovoc/c_1794,chemical composition,exact,https://lod.nal.usda.gov/nalt/12908,chemical composition,absent,,,AGROVOC
+climate variability,en,2,exact,http://aims.fao.org/aos/agrovoc/c_45796fbf,climate variability,exact,https://lod.nal.usda.gov/nalt/76121,climate,absent,,,AGROVOC
+climate zones,en,2,absent,,,exact,https://lod.nal.usda.gov/nalt/12169,climatic zones,absent,,,NALT
+combustion,fr,2,exact,http://aims.fao.org/aos/agrovoc/c_1777,combustion,absent,,,absent,,,AGROVOC
+conservation,fr,2,partiel,http://aims.fao.org/aos/agrovoc/c_7427,stockage,absent,,,absent,,,AGROVOC
+damage,en,2,exact,http://aims.fao.org/aos/agrovoc/c_26768,damage,partiel,https://lod.nal.usda.gov/nalt/302248,fire damage,absent,,,AGROVOC
+dengue,fr,2,exact,http://aims.fao.org/aos/agrovoc/c_7b966257,dengue,absent,,,absent,,,AGROVOC
+disease,en,2,variante,http://aims.fao.org/aos/agrovoc/c_49879,diseases,partiel,https://lod.nal.usda.gov/nalt/323808,disease-free seeds,absent,,,AGROVOC
+diversité,fr,2,partiel,http://aims.fao.org/aos/agrovoc/c_dd076655,diversité alimentaire minimale,absent,,,absent,,,AGROVOC
+ephestia cautella,fr,2,exact,http://aims.fao.org/aos/agrovoc/c_24143,Cadra cautella,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_12985,Cadra cautella,AGROVOC
+essential oils,en,2,exact,http://aims.fao.org/aos/agrovoc/c_2669,essential oils,exact,https://lod.nal.usda.gov/nalt/6885,essential oils,absent,,,AGROVOC
+ethnobotanique,fr,2,exact,http://aims.fao.org/aos/agrovoc/c_24023,ethnobotanique,absent,,,absent,,,AGROVOC
+extraits organiques,fr,2,absent,,,absent,,,absent,,,
+fungi,en,2,exact,http://aims.fao.org/aos/agrovoc/c_3145,Fungi,exact,https://lod.nal.usda.gov/nalt/495,fungi,exact,http://purl.obolibrary.org/obo/NCBITaxon_4751,Fungi,AGROVOC
+gardening,en,2,exact,http://aims.fao.org/aos/agrovoc/c_3195,gardening,exact,https://lod.nal.usda.gov/nalt/28709,gardening,absent,,,AGROVOC
+glycine max l,fr,2,variante,http://aims.fao.org/aos/agrovoc/c_3301,Glycine max,absent,,,variante,http://purl.obolibrary.org/obo/NCBITaxon_3847,Glycine max,AGROVOC
+greywater reuse,en,2,absent,,,exact,https://lod.nal.usda.gov/nalt/61009,water reuse,absent,,,NALT
+heliocheilus albipunctella,fr,2,absent,,,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_38051,Heliocheilus albipunctella,NCBITaxon
+hibiscus cannabinus,latin,2,exact,http://aims.fao.org/aos/agrovoc/c_3595,Hibiscus cannabinus,exact,https://lod.nal.usda.gov/nalt/20074,Hibiscus cannabinus,exact,http://purl.obolibrary.org/obo/NCBITaxon_229543,Hibiscus cannabinus,AGROVOC
+host plants,en,2,exact,http://aims.fao.org/aos/agrovoc/c_11621,host plants,exact,https://lod.nal.usda.gov/nalt/40972,host plants,absent,,,AGROVOC
+hydrological modelling,en,2,exact,http://aims.fao.org/aos/agrovoc/c_66c69cb8,hydrological modelling,exact,https://lod.nal.usda.gov/nalt/5214,hydrologic models,absent,,,AGROVOC
+identification,fr,2,exact,http://aims.fao.org/aos/agrovoc/c_3791,identification,absent,,,absent,,,AGROVOC
+incidence,en,2,partiel,http://aims.fao.org/aos/agrovoc/c_918b2c84,angle of incidence,exact,https://lod.nal.usda.gov/nalt/34034,incidence,absent,,,NALT
+insecticide,en,2,variante,http://aims.fao.org/aos/agrovoc/c_3887,insecticides,exact,https://lod.nal.usda.gov/nalt/823,insecticides,absent,,,NALT
+kdr mutations,indetermine,2,absent,,,absent,,,absent,,,
+land use,en,2,exact,http://aims.fao.org/aos/agrovoc/c_4182,land use,exact,https://lod.nal.usda.gov/nalt/1581,land use,absent,,,AGROVOC
+leucas martinicensis,fr,2,absent,,,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_483832,Leucas martinicensis,NCBITaxon
+malnutrition,fr,2,exact,http://aims.fao.org/aos/agrovoc/c_4543,malnutrition,absent,,,absent,,,AGROVOC
+meteorological drought,en,2,absent,,,absent,,,absent,,,
+molecular diagnosis,en,2,absent,,,absent,,,absent,,,
+mushrooms,en,2,exact,http://aims.fao.org/aos/agrovoc/c_2487,edible fungi,exact,https://lod.nal.usda.gov/nalt/7329,mushrooms,absent,,,AGROVOC
+nanopore sequencing,en,2,exact,http://aims.fao.org/aos/agrovoc/c_6fbee89c,nanopore sequencing,absent,,,absent,,,AGROVOC
+nitrogen availability,en,2,absent,,,absent,,,absent,,,
+niébé,fr,2,exact,http://aims.fao.org/aos/agrovoc/c_1938,niébé,absent,,,absent,,,AGROVOC
+onion,en,2,variante,http://aims.fao.org/aos/agrovoc/c_12934,onions,exact,https://lod.nal.usda.gov/nalt/6633,onions,exact,http://purl.obolibrary.org/obo/NCBITaxon_4679,Allium cepa,NALT
+organic carbon,en,2,exact,http://aims.fao.org/aos/agrovoc/c_2f82b0a2,organic carbon,exact,https://lod.nal.usda.gov/nalt/302968,organic carbon,absent,,,AGROVOC
+performance,en,2,partiel,http://aims.fao.org/aos/agrovoc/c_b2862a74,performance assessment,partiel,https://lod.nal.usda.gov/nalt/21187,equipment performance,absent,,,AGROVOC
+pest,en,2,variante,http://aims.fao.org/aos/agrovoc/c_5741,pests,exact,https://lod.nal.usda.gov/nalt/839,pests,absent,,,NALT
+physicochemical quality,en,2,absent,,,absent,,,absent,,,
+piliostigma reticulatum,latin,2,absent,,,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_228531,Piliostigma reticulatum,NCBITaxon
+plant extract,en,2,variante,http://aims.fao.org/aos/agrovoc/c_8166,plant extracts,exact,https://lod.nal.usda.gov/nalt/38974,plant extracts,absent,,,NALT
+plants host species,en,2,absent,,,absent,,,absent,,,
+population structure,fr,2,absent,,,absent,,,absent,,,
+quality,en,2,exact,http://aims.fao.org/aos/agrovoc/c_6400,quality,partiel,https://lod.nal.usda.gov/nalt/137621,quality-adjusted life year,absent,,,AGROVOC
+rainfall variability,en,2,absent,,,absent,,,absent,,,
+rendements,fr,2,variante,http://aims.fao.org/aos/agrovoc/c_8488,rendement,absent,,,absent,,,AGROVOC
+rural area,en,2,variante,http://aims.fao.org/aos/agrovoc/c_6699,rural areas,exact,https://lod.nal.usda.gov/nalt/49143,rural areas,absent,,,NALT
+sahelian region,en,2,absent,,,absent,,,absent,,,
+semences,fr,2,variante,http://aims.fao.org/aos/agrovoc/c_6927,semence,absent,,,absent,,,AGROVOC
+semi-arid climate,en,2,exact,http://aims.fao.org/aos/agrovoc/c_14191,semi-arid climate,exact,https://lod.nal.usda.gov/nalt/26894,semiarid zones,absent,,,AGROVOC
+shea kernel,en,2,absent,,,exact,https://lod.nal.usda.gov/nalt/68207,shea nuts,absent,,,NALT
+snp,sigle,2,exact,http://aims.fao.org/aos/agrovoc/c_0273c413,single nucleotide polymorphisms,partiel,https://lod.nal.usda.gov/nalt/329941,single nucleotide polymorphism arrays,absent,,,AGROVOC
+soil,en,2,exact,http://aims.fao.org/aos/agrovoc/c_7156,soil,exact,https://lod.nal.usda.gov/nalt/63334,soil,absent,,,AGROVOC
+soil restoration,en,2,absent,,,exact,https://lod.nal.usda.gov/nalt/213546,soil restoration,absent,,,NALT
+soil temperature,en,2,exact,http://aims.fao.org/aos/agrovoc/c_7197,soil temperature,exact,https://lod.nal.usda.gov/nalt/61641,soil temperature,absent,,,AGROVOC
+sorghum,latin,2,exact,http://aims.fao.org/aos/agrovoc/c_435824c5,sorghum,partiel,https://lod.nal.usda.gov/nalt/58963,Sorghum (Poaceae),exact,http://purl.obolibrary.org/obo/NCBITaxon_4557,Sorghum,AGROVOC
+species diversity,en,2,exact,http://aims.fao.org/aos/agrovoc/c_00ba8c53,species diversity,exact,https://lod.nal.usda.gov/nalt/17324,species diversity,absent,,,AGROVOC
+storage,en,2,exact,http://aims.fao.org/aos/agrovoc/c_7427,storage,exact,https://lod.nal.usda.gov/nalt/41052,storage,absent,,,AGROVOC
+striga hermonthica,latin,2,exact,http://aims.fao.org/aos/agrovoc/c_32339,Striga hermonthica,exact,https://lod.nal.usda.gov/nalt/65036,Striga hermonthica,exact,http://purl.obolibrary.org/obo/NCBITaxon_68872,Striga hermonthica,AGROVOC
+sub-saharan africa,toponyme,2,hors_champ,,,hors_champ,,,hors_champ,,,
+subsurface modeling,en,2,absent,,,absent,,,absent,,,
+surface runoff,en,2,exact,http://aims.fao.org/aos/agrovoc/c_35388,runoff,absent,,,absent,,,AGROVOC
+sweetpotato,indetermine,2,partiel,http://aims.fao.org/aos/agrovoc/c_77333c5f,sweetpotato silage,exact,https://lod.nal.usda.gov/nalt/47647,sweet potatoes,absent,,,NALT
+tetranychus evansi,en,2,absent,,,exact,https://lod.nal.usda.gov/nalt/65646,Tetranychus evansi,exact,http://purl.obolibrary.org/obo/NCBITaxon_178897,Tetranychus evansi,NALT
+togo,toponyme,2,hors_champ,,,hors_champ,,,hors_champ,,,
+toxicity,en,2,exact,http://aims.fao.org/aos/agrovoc/c_7826,toxicity,exact,https://lod.nal.usda.gov/nalt/3967,toxicity,absent,,,AGROVOC
+traditional medicine,en,2,variante,http://aims.fao.org/aos/agrovoc/c_34921,traditional medicines,exact,https://lod.nal.usda.gov/nalt/10109,traditional medicine,absent,,,NALT
+virus,fr,2,exact,http://aims.fao.org/aos/agrovoc/c_8262,virus,absent,,,absent,,,AGROVOC
+water balance,en,2,exact,http://aims.fao.org/aos/agrovoc/c_8311,water balance,partiel,https://lod.nal.usda.gov/nalt/46365,water budget,absent,,,AGROVOC
+west african sahel,en,2,absent,,,absent,,,absent,,,
+zio river,en,2,absent,,,absent,,,absent,,,
+100 seed weight,en,1,absent,,,absent,,,absent,,,
+16s rrna sequences,en,1,absent,,,absent,,,absent,,,
+a lcohol content,en,1,absent,,,absent,,,absent,,,
+a-amylase,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/1184,alpha-amylase,absent,,,NALT
+abandon,fr,1,absent,,,absent,,,absent,,,
+abelmoschus esculentus,latin,1,exact,http://aims.fao.org/aos/agrovoc/c_8557,Abelmoschus esculentus,exact,https://lod.nal.usda.gov/nalt/1633,Abelmoschus esculentus,exact,http://purl.obolibrary.org/obo/NCBITaxon_455045,Abelmoschus esculentus,AGROVOC
+acceptability,en,1,exact,http://aims.fao.org/aos/agrovoc/c_29195,acceptability,partiel,https://lod.nal.usda.gov/nalt/137381,acceptable daily intake,absent,,,AGROVOC
+activités humaines,fr,1,absent,,,absent,,,absent,,,
+acute toxicity,en,1,exact,http://aims.fao.org/aos/agrovoc/c_34781,acute toxicity,exact,https://lod.nal.usda.gov/nalt/3966,acute toxicity,absent,,,AGROVOC
+adaptation,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_117,adaptation,absent,,,absent,,,AGROVOC
+adn circulaire,fr,1,absent,,,absent,,,absent,,,
+adulticidal,en,1,absent,,,absent,,,absent,,,
+aedes-borne diseases,en,1,absent,,,absent,,,absent,,,
+africa,toponyme,1,hors_champ,,,hors_champ,,,hors_champ,,,
+africa hackberry,en,1,absent,,,absent,,,absent,,,
+african mahogany,en,1,exact,http://aims.fao.org/aos/agrovoc/c_4097,Khaya,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_486173,Khaya ivorensis,AGROVOC
+agarase,en,1,absent,,,absent,,,absent,,,
+age,fr,1,partiel,http://aims.fao.org/aos/agrovoc/c_5ffaeb04,Agelastica,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_581440,Age,NCBITaxon
+agricultural area,en,1,absent,,,variante,https://lod.nal.usda.gov/nalt/5367,agricultural land,absent,,,NALT
+agricultural productivity,en,1,exact,http://aims.fao.org/aos/agrovoc/c_9fe82378,agricultural productivity,exact,https://lod.nal.usda.gov/nalt/301719,agricultural productivity,absent,,,AGROVOC
+agricultural reuse,fr,1,absent,,,absent,,,absent,,,
+agro-ecological,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/5505,agroecology,absent,,,NALT
+agro-morphological traits,en,1,absent,,,absent,,,absent,,,
+agroecological practices,en,1,absent,,,absent,,,absent,,,
+agroforestry,en,1,exact,http://aims.fao.org/aos/agrovoc/c_207,agroforestry,exact,https://lod.nal.usda.gov/nalt/5256,agroforestry,absent,,,AGROVOC
+agroforestry parkland,en,1,absent,,,absent,,,absent,,,
+agronomic performance,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/5623,agronomic traits,absent,,,NALT
+agronomic value,indetermine,1,absent,,,absent,,,absent,,,
+agropastoral pratices,fr,1,absent,,,absent,,,absent,,,
+agrosystème,fr,1,absent,,,absent,,,absent,,,
+agrotis ipsilon,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_30244,Agrotis ipsilon,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_56364,Agrotis ipsilon,AGROVOC
+aic,sigle,1,absent,,,partiel,https://lod.nal.usda.gov/nalt/185422,Kobuvirus,absent,,,NALT
+air quality pollutants dust concentration and passive diffusion,en,1,absent,,,absent,,,absent,,,
+allium cepa l,latin,1,variante,http://aims.fao.org/aos/agrovoc/c_281,Allium cepa,variante,https://lod.nal.usda.gov/nalt/6612,Allium cepa,variante,http://purl.obolibrary.org/obo/NCBITaxon_4679,Allium cepa,AGROVOC
+allium cepal,latin,1,absent,,,absent,,,absent,,,
+alternaria porri,latin,1,exact,http://aims.fao.org/aos/agrovoc/c_33600,Alternaria porri,exact,https://lod.nal.usda.gov/nalt/7092,Alternaria porri,exact,http://purl.obolibrary.org/obo/NCBITaxon_48098,Alternaria porri,AGROVOC
+alternia solani biofungicides colletotrichum sp. plant extracts tomato,en,1,absent,,,absent,,,absent,,,
+amendements ligneux,fr,1,absent,,,absent,,,absent,,,
+amino acids,en,1,exact,http://aims.fao.org/aos/agrovoc/c_342,amino acids,exact,https://lod.nal.usda.gov/nalt/5949,amino acids,absent,,,AGROVOC
+anaerobic digestion,en,1,exact,http://aims.fao.org/aos/agrovoc/c_34990,anaerobic treatment,exact,https://lod.nal.usda.gov/nalt/8374,anaerobic digestion,absent,,,AGROVOC
+annona senegalensis,latin,1,exact,http://aims.fao.org/aos/agrovoc/c_32059,Annona senegalensis,exact,https://lod.nal.usda.gov/nalt/9677,Annona senegalensis,exact,http://purl.obolibrary.org/obo/NCBITaxon_306945,Annona senegalensis,AGROVOC
+anomaly detection,en,1,absent,,,absent,,,absent,,,
+anopheles,latin,1,exact,http://aims.fao.org/aos/agrovoc/c_462,Anopheles,exact,https://lod.nal.usda.gov/nalt/9761,Anopheles,exact,http://purl.obolibrary.org/obo/NCBITaxon_44482,Anopheles <subgenus>,AGROVOC
+anopheles coluzzi,latin,1,absent,,,partiel,https://lod.nal.usda.gov/nalt/9777,Anopheles gambiae,partiel,http://purl.obolibrary.org/obo/NCBITaxon_2081834,Anopheles coluzzii x Anopheles gambiae,NALT
+anopheles gambiae,latin,1,exact,http://aims.fao.org/aos/agrovoc/c_30508,Anopheles gambiae,exact,https://lod.nal.usda.gov/nalt/9777,Anopheles gambiae,exact,http://purl.obolibrary.org/obo/NCBITaxon_7165,Anopheles gambiae,AGROVOC
+anopheles gambiae complex,latin,1,absent,,,absent,,,absent,,,
+anthropization,en,1,absent,,,absent,,,absent,,,
+anthropogenic pressurebontioliconservationlandsatprotected areanature-based solutionsburkina faso,en,1,absent,,,absent,,,absent,,,
+anthropogenic pressures,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/10082,anthropogenic activities,absent,,,NALT
+anti-inflammatory,en,1,absent,,,partiel,https://lod.nal.usda.gov/nalt/10143,anti-inflammatory activity,absent,,,NALT
+anti-inflammatory activities,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/10143,anti-inflammatory activity,absent,,,NALT
+antifungal activity,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/10331,antifungal properties,absent,,,NALT
+antigastra catalaunalis,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_33288,Antigastra catalaunalis,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_1973512,Antigastra catalaunalis,AGROVOC
+antimicrobial activity,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/238293,antimicrobial properties,absent,,,NALT
+antimicrobials,en,1,exact,http://aims.fao.org/aos/agrovoc/c_509,antimicrobials,exact,https://lod.nal.usda.gov/nalt/3054,anti-infective agents,absent,,,AGROVOC
+antimigratory,en,1,absent,,,absent,,,absent,,,
+antioxidant activities,en,1,variante,http://aims.fao.org/aos/agrovoc/c_55f3df22,antioxidant activity,exact,https://lod.nal.usda.gov/nalt/10489,antioxidant activity,absent,,,NALT
+antiproliferative,en,1,absent,,,absent,,,absent,,,
+ants,fr,1,absent,,,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_36668,Formicidae,NCBITaxon
+aphelenchoides besseyi,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_30993,Aphelenchoides besseyi,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_269767,Aphelenchoides besseyi,AGROVOC
+applied ecology,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/300746,applied ecology,absent,,,NALT
+aqueous neem seed extract,fr,1,absent,,,absent,,,absent,,,
+aquifer recharge,en,1,absent,,,absent,,,absent,,,
+arachis hypogaea l. yield,latin,1,variante,http://aims.fao.org/aos/agrovoc/c_572,Arachis hypogaea,variante,https://lod.nal.usda.gov/nalt/11689,Arachis hypogaea,variante,http://purl.obolibrary.org/obo/NCBITaxon_3818,Arachis hypogaea,AGROVOC
+arbovirus,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_331431,arbovirus,absent,,,absent,,,AGROVOC
+arboviruses (dengue,fr,1,absent,,,absent,,,absent,,,
+arid lands,en,1,exact,http://aims.fao.org/aos/agrovoc/c_ce82f76d,drylands,exact,https://lod.nal.usda.gov/nalt/12162,arid lands,absent,,,AGROVOC
+arid region,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/12160,arid zones,absent,,,NALT
+aridity gradient,en,1,absent,,,absent,,,absent,,,
+arima model,en,1,absent,,,absent,,,absent,,,
+artificial intelligence,en,1,exact,http://aims.fao.org/aos/agrovoc/c_27064,artificial intelligence,exact,https://lod.nal.usda.gov/nalt/203390,super intelligence,absent,,,AGROVOC
+as-pcr,indetermine,1,absent,,,absent,,,absent,,,
+assisted natural regeneration,en,1,exact,http://aims.fao.org/aos/agrovoc/c_1373975316769,assisted natural regeneration,absent,,,absent,,,AGROVOC
+associated pathologies,en,1,absent,,,absent,,,absent,,,
+association céréales-légumineuses,fr,1,absent,,,absent,,,absent,,,
+attitude,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_28836,attitude,absent,,,absent,,,AGROVOC
+augmentative release,en,1,absent,,,absent,,,absent,,,
+aurantiomarginatinae / brunneodermatinae / mamillatinae / sous-section oleiferinae subsect. nov. / russula fissurata sp. nov. / russula oculata sp. nov. / russula sankarae sp. nov. / russula turpis sp. nov. / russula oleifera / russulaceae,en,1,absent,,,absent,,,absent,,,
+available habitat,en,1,absent,,,absent,,,absent,,,
+b-amylase,en,1,absent,,,absent,,,absent,,,
+b-dna,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/73383,B-DNA,absent,,,NALT
+b-glucanase,en,1,absent,,,absent,,,absent,,,
+bacillus species,latin,1,absent,,,absent,,,absent,,,
+bacterial,en,1,partiel,http://aims.fao.org/aos/agrovoc/c_24942,microbial pesticides,partiel,https://lod.nal.usda.gov/nalt/17319,microbial activity,absent,,,AGROVOC
+bacteriocin-producing bacillus spp,en,1,absent,,,absent,,,absent,,,
+bacteriocins,fr,1,absent,,,absent,,,absent,,,
+bambara groundnut,en,1,exact,http://aims.fao.org/aos/agrovoc/c_de4c5ffc,bambara groundnuts,exact,https://lod.nal.usda.gov/nalt/15684,Vigna subterranea,exact,http://purl.obolibrary.org/obo/NCBITaxon_115715,Vigna subterranea,AGROVOC
+bas-fonds,fr,1,absent,,,absent,,,absent,,,
+bats,fr,1,absent,,,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_9397,Chiroptera,NCBITaxon
+beekeeping,en,1,exact,http://aims.fao.org/aos/agrovoc/c_529,apiculture,exact,https://lod.nal.usda.gov/nalt/11021,apiculture,absent,,,AGROVOC
+bees products,en,1,absent,,,absent,,,absent,,,
+bemisia tabaci . insecticide resistance . detoxificant enzymes . burkina faso,latin,1,absent,,,absent,,,absent,,,
+bemisia tabaci med,latin,1,absent,,,absent,,,absent,,,
+benin,toponyme,1,hors_champ,,,hors_champ,,,hors_champ,,,
+bic,sigle,1,partiel,http://aims.fao.org/aos/agrovoc/c_a1f642b1,pecking,partiel,https://lod.nal.usda.gov/nalt/7951,bicarbonates,absent,,,AGROVOC
+bikalga,fr,1,absent,,,absent,,,absent,,,
+bioactive compounds,en,1,exact,http://aims.fao.org/aos/agrovoc/c_ec4deb8c,bioactive compounds,exact,https://lod.nal.usda.gov/nalt/288500,bioactive compounds,absent,,,AGROVOC
+bioassays,en,1,exact,http://aims.fao.org/aos/agrovoc/c_15731,bio-assays,exact,https://lod.nal.usda.gov/nalt/13161,bioassays,absent,,,AGROVOC
+biodegradation,en,1,exact,http://aims.fao.org/aos/agrovoc/c_9261,biodegradation,exact,https://lod.nal.usda.gov/nalt/17311,biodegradation,absent,,,AGROVOC
+biodiversité,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_33949,biodiversité,absent,,,absent,,,AGROVOC
+biofertilizer,en,1,variante,http://aims.fao.org/aos/agrovoc/c_24975,biofertilizers,exact,https://lod.nal.usda.gov/nalt/69901,biofertilizers,absent,,,NALT
+bioindicateur,fr,1,partiel,http://aims.fao.org/aos/agrovoc/c_24184,animal indicateur,absent,,,absent,,,AGROVOC
+bioinsecticide,en,1,variante,http://aims.fao.org/aos/agrovoc/c_1403782589262,biological insecticides,exact,https://lod.nal.usda.gov/nalt/17220,biopesticides,absent,,,NALT
+biological agriculture,en,1,absent,,,absent,,,absent,,,
+biological index,en,1,absent,,,absent,,,absent,,,
+biological parameters,en,1,absent,,,absent,,,absent,,,
+biomass component,en,1,absent,,,absent,,,absent,,,
+biotic and abiotic variables,en,1,absent,,,absent,,,absent,,,
+bivalves,en,1,exact,http://aims.fao.org/aos/agrovoc/c_942,Bivalvia,exact,https://lod.nal.usda.gov/nalt/636,Bivalvia,exact,http://purl.obolibrary.org/obo/NCBITaxon_6544,Bivalvia,AGROVOC
+black soldier,en,1,partiel,http://aims.fao.org/aos/agrovoc/c_6d9f26e7,Hermetia illucens,partiel,https://lod.nal.usda.gov/nalt/17814,Hermetia illucens,absent,,,AGROVOC
+black soldier fly,en,1,exact,http://aims.fao.org/aos/agrovoc/c_6d9f26e7,Hermetia illucens,exact,https://lod.nal.usda.gov/nalt/17814,Hermetia illucens,exact,http://purl.obolibrary.org/obo/NCBITaxon_343691,Hermetia illucens,AGROVOC
+bois raméaux fragmentés,fr,1,absent,,,absent,,,absent,,,
+bolets,fr,1,variante,http://aims.fao.org/aos/agrovoc/c_990,Boletus,absent,,,absent,,,AGROVOC
+boswellia dalzielii hutch,en,1,absent,,,absent,,,absent,,,
+botanical composition,en,1,exact,http://aims.fao.org/aos/agrovoc/c_15945,botanical composition,exact,https://lod.nal.usda.gov/nalt/18783,botanical composition,absent,,,AGROVOC
+boudtenga,en,1,absent,,,absent,,,absent,,,
+bovine manure,indetermine,1,absent,,,exact,https://lod.nal.usda.gov/nalt/9308,cattle manure,absent,,,NALT
+boving dung,en,1,absent,,,absent,,,absent,,,
+brca,sigle,1,absent,,,partiel,https://lod.nal.usda.gov/nalt/261834,tumor suppressor proteins,absent,,,NALT
+breast cancer,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/715,breast neoplasms,absent,,,NALT
+breeding lines,en,1,exact,http://aims.fao.org/aos/agrovoc/c_29226,breeding lines,exact,https://lod.nal.usda.gov/nalt/19697,breeding lines,absent,,,AGROVOC
+broiler chickens,en,1,exact,http://aims.fao.org/aos/agrovoc/c_9435,broiler chickens,exact,https://lod.nal.usda.gov/nalt/19923,broiler chickens,absent,,,AGROVOC
+bulinus truncatus,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/20347,Bulinus truncatus,exact,http://purl.obolibrary.org/obo/NCBITaxon_55810,Bulinus truncatus,NALT
+burkina faso. 1,fr,1,absent,,,absent,,,absent,,,
+cabbage,en,1,variante,http://aims.fao.org/aos/agrovoc/c_1173,cabbages,exact,https://lod.nal.usda.gov/nalt/19478,cabbage,exact,http://purl.obolibrary.org/obo/NCBITaxon_3716,Brassica oleracea var. capitata,NALT
+cancer,indetermine,1,exact,http://aims.fao.org/aos/agrovoc/c_1246,Cancer (genus),variante,https://lod.nal.usda.gov/nalt/702,neoplasms,exact,http://purl.obolibrary.org/obo/NCBITaxon_6754,Cancer,AGROVOC
+candidate gene,en,1,variante,http://aims.fao.org/aos/agrovoc/c_c2a47c60,candidate genes,absent,,,absent,,,AGROVOC
+capsicum chinense,latin,1,exact,http://aims.fao.org/aos/agrovoc/c_1290,Capsicum chinense,exact,https://lod.nal.usda.gov/nalt/22074,Capsicum chinense,exact,http://purl.obolibrary.org/obo/NCBITaxon_80379,Capsicum chinense,AGROVOC
+carapa procera dc,en,1,absent,,,absent,,,absent,,,
+carbon emissions,fr,1,absent,,,absent,,,absent,,,
+carbon storage,en,1,exact,http://aims.fao.org/aos/agrovoc/c_331583,carbon sequestration,exact,https://lod.nal.usda.gov/nalt/17382,carbon sequestration,absent,,,AGROVOC
+carbone organique des sols,fr,1,absent,,,absent,,,absent,,,
+caryedon furcatus,en,1,absent,,,absent,,,absent,,,
+caryedon serratus,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/22741,Caryedon serratus,exact,http://purl.obolibrary.org/obo/NCBITaxon_64408,Caryedon serratus,NALT
+cashew,en,1,variante,http://aims.fao.org/aos/agrovoc/c_9647,cashews,variante,https://lod.nal.usda.gov/nalt/8335,cashew nuts,exact,http://purl.obolibrary.org/obo/NCBITaxon_171929,Anacardium occidentale,NCBITaxon
+cashew nut shel,en,1,absent,,,absent,,,absent,,,
+cassava virus diagnosis,en,1,absent,,,absent,,,absent,,,
+cell cycle,indetermine,1,exact,http://aims.fao.org/aos/agrovoc/c_37218,cell cycle,exact,https://lod.nal.usda.gov/nalt/23382,cell cycle,absent,,,AGROVOC
+cellular fatty acids,en,1,absent,,,absent,,,absent,,,
+ceratotheca sesamoides,en,1,exact,http://aims.fao.org/aos/agrovoc/c_1468,Ceratotheca sesamoides,exact,https://lod.nal.usda.gov/nalt/327181,Ceratotheca sesamoides,exact,http://purl.obolibrary.org/obo/NCBITaxon_1503106,Sesamum sesamoides,AGROVOC
+cercospora canescens,latin,1,absent,,,exact,https://lod.nal.usda.gov/nalt/24014,Cercospora canescens,exact,http://purl.obolibrary.org/obo/NCBITaxon_132095,Cercospora canescens,NALT
+cercospora kikuchii,latin,1,exact,http://aims.fao.org/aos/agrovoc/c_33652,Cercospora kikuchii,exact,https://lod.nal.usda.gov/nalt/24016,Cercospora kikuchii,exact,http://purl.obolibrary.org/obo/NCBITaxon_84275,Cercospora kikuchii,AGROVOC
+cercosporasesami,indetermine,1,absent,,,absent,,,absent,,,
+cercosporiose,indetermine,1,exact,http://aims.fao.org/aos/agrovoc/c_973,leaf blotch,absent,,,absent,,,AGROVOC
+cercosporiose tardive,fr,1,absent,,,absent,,,absent,,,
+cercosporiosis,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/340145,cercosporiosis,absent,,,NALT
+cereal,en,1,variante,http://aims.fao.org/aos/agrovoc/c_1474,cereals,variante,https://lod.nal.usda.gov/nalt/19818,grains,absent,,,AGROVOC
+cfcs and sf6,en,1,absent,,,absent,,,absent,,,
+cg-ms,en,1,absent,,,absent,,,absent,,,
+champignons,fr,1,variante,http://aims.fao.org/aos/agrovoc/c_3145,Champignon,absent,,,absent,,,AGROVOC
+changement d'utilisation de terres,fr,1,absent,,,absent,,,absent,,,
+characterization,en,1,exact,http://aims.fao.org/aos/agrovoc/c_7f818cf2,characterization,partiel,https://lod.nal.usda.gov/nalt/137344,exposure characterization,absent,,,AGROVOC
+chikungunya,fr,1,absent,,,absent,,,absent,,,
+children,en,1,exact,http://aims.fao.org/aos/agrovoc/c_1547,children,exact,https://lod.nal.usda.gov/nalt/797,children,absent,,,AGROVOC
+chromosomal inversion,fr,1,absent,,,absent,,,absent,,,
+chrysopogon zizanioides -andropogon gayanus - phytoremediation - pollution,fr,1,absent,,,absent,,,absent,,,
+circular dna viruses,en,1,absent,,,absent,,,absent,,,
+clarias gariepinus,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_35396,Clarias gariepinus,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_13013,Clarias gariepinus,AGROVOC
+cleome gynandra l,en,1,absent,,,variante,https://lod.nal.usda.gov/nalt/205568,Gynandropsis gynandra,variante,http://purl.obolibrary.org/obo/NCBITaxon_190802,Gynandropsis gynandra,NALT
+climate data,en,1,exact,http://aims.fao.org/aos/agrovoc/c_29553,climatic data,exact,https://lod.nal.usda.gov/nalt/52282,meteorological data,absent,,,AGROVOC
+climate projections,en,1,absent,,,absent,,,absent,,,
+climatic zone,en,1,variante,http://aims.fao.org/aos/agrovoc/c_1669,climatic zones,exact,https://lod.nal.usda.gov/nalt/12169,climatic zones,absent,,,NALT
+climatic zones,indetermine,1,exact,http://aims.fao.org/aos/agrovoc/c_1669,climatic zones,exact,https://lod.nal.usda.gov/nalt/12169,climatic zones,absent,,,AGROVOC
+clogging,en,1,absent,,,absent,,,absent,,,
+colocasia esculenta,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_1765,Colocasia esculenta,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_4460,Colocasia esculenta,AGROVOC
+colostrum,en,1,exact,http://aims.fao.org/aos/agrovoc/c_1772,colostrum,exact,https://lod.nal.usda.gov/nalt/18315,colostrum,absent,,,AGROVOC
+combination,en,1,absent,,,partiel,https://lod.nal.usda.gov/nalt/28101,combination drug therapy,absent,,,NALT
+combining ability,en,1,exact,http://aims.fao.org/aos/agrovoc/c_15954,combining ability,absent,,,absent,,,AGROVOC
+combustible waste,fr,1,absent,,,absent,,,absent,,,
+comestibles,fr,1,absent,,,absent,,,absent,,,
+comparative counts,en,1,absent,,,absent,,,absent,,,
+competition,en,1,absent,,,partiel,https://lod.nal.usda.gov/nalt/47566,mating competitiveness,absent,,,NALT
+complementarity,en,1,absent,,,absent,,,absent,,,
+composition,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_331025,composition,absent,,,absent,,,AGROVOC
+composition floristique,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_15945,composition botanique,absent,,,absent,,,AGROVOC
+compost,indetermine,1,exact,http://aims.fao.org/aos/agrovoc/c_1795,composts,exact,https://lod.nal.usda.gov/nalt/17528,composts,absent,,,AGROVOC
+concentrations,fr,1,variante,http://aims.fao.org/aos/agrovoc/c_1801,concentration,absent,,,absent,,,AGROVOC
+conservation des sols,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_7165,conservation des sols,absent,,,absent,,,AGROVOC
+continuous decline,en,1,absent,,,absent,,,absent,,,
+convection,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_1846,convection,absent,,,absent,,,AGROVOC
+cos,sigle,1,partiel,http://aims.fao.org/aos/agrovoc/c_934c0772,cos lettuce,partiel,https://lod.nal.usda.gov/nalt/29536,Lactuca sativa var. longifolia,absent,,,AGROVOC
+couleur des téguments,fr,1,absent,,,absent,,,absent,,,
+covid-19,en,1,exact,http://aims.fao.org/aos/agrovoc/c_4ad07701,COVID-19,exact,https://lod.nal.usda.gov/nalt/338899,COVID-19 infection,absent,,,AGROVOC
+cowpea aphid borne mosaic virus,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/29740,Cowpea aphid-borne mosaic virus,partiel,http://purl.obolibrary.org/obo/NCBITaxon_12199,Cowpea aphid-borne mosaic virus,NALT
+cowpea seed,en,1,absent,,,absent,,,absent,,,
+criblage phytochimique,fr,1,absent,,,absent,,,absent,,,
+crop performane,en,1,absent,,,absent,,,absent,,,
+crop productivity,en,1,absent,,,absent,,,absent,,,
+crop yield,en,1,exact,http://aims.fao.org/aos/agrovoc/c_10176,crop yield,exact,https://lod.nal.usda.gov/nalt/30142,crop yield,absent,,,AGROVOC
+crop-livestock system,en,1,absent,,,absent,,,absent,,,
+cropping system,en,1,variante,http://aims.fao.org/aos/agrovoc/c_1971,cropping systems,exact,https://lod.nal.usda.gov/nalt/28763,cropping systems,absent,,,NALT
+cross-pathogenicity,en,1,absent,,,absent,,,absent,,,
+culinary process,en,1,absent,,,absent,,,absent,,,
+cultural control,en,1,exact,http://aims.fao.org/aos/agrovoc/c_2020,cultural control,exact,https://lod.nal.usda.gov/nalt/28785,cultural control,absent,,,AGROVOC
+culture continue,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_1835,culture continue,absent,,,absent,,,AGROVOC
+culture mixte sorgho-niébé,fr,1,absent,,,absent,,,absent,,,
+cymbopogon nardus,latin,1,absent,,,exact,https://lod.nal.usda.gov/nalt/26453,Cymbopogon nardus,exact,http://purl.obolibrary.org/obo/NCBITaxon_79840,Cymbopogon nardus,NALT
+cymbopogon schoenanthus,latin,1,absent,,,exact,https://lod.nal.usda.gov/nalt/318651,Cymbopogon schoenanthus,exact,http://purl.obolibrary.org/obo/NCBITaxon_79841,Cymbopogon schoenanthus,NALT
+cyp 450,en,1,absent,,,absent,,,absent,,,
+cyp 450 2b6,en,1,absent,,,absent,,,absent,,,
+cyperus esculentus l,en,1,variante,http://aims.fao.org/aos/agrovoc/c_2074,Cyperus esculentus,variante,https://lod.nal.usda.gov/nalt/26143,Cyperus esculentus,variante,http://purl.obolibrary.org/obo/NCBITaxon_1053340,Cyperus esculentus,AGROVOC
+cytotoxic,en,1,partiel,http://aims.fao.org/aos/agrovoc/c_34251,cytotoxicity,exact,https://lod.nal.usda.gov/nalt/31518,cytotoxicity,absent,,,NALT
+dam safety,en,1,absent,,,absent,,,absent,,,
+dam water management,en,1,absent,,,absent,,,absent,,,
+date de semis,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_16208,date de semis,absent,,,absent,,,AGROVOC
+debarking,en,1,exact,http://aims.fao.org/aos/agrovoc/c_9083,barking,exact,https://lod.nal.usda.gov/nalt/302009,debarking,absent,,,AGROVOC
+decomposition,fr,1,absent,,,absent,,,absent,,,
+deep drainage,en,1,absent,,,absent,,,absent,,,
+deep learning,en,1,exact,http://aims.fao.org/aos/agrovoc/c_6d88d0d9,deep learning,exact,https://lod.nal.usda.gov/nalt/203390,super intelligence,absent,,,AGROVOC
+defoliation,fr,1,absent,,,absent,,,absent,,,
+degradation,fr,1,absent,,,absent,,,absent,,,
+delia antiqua,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_30436,Delia antiqua,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_265456,Delia antiqua,AGROVOC
+dendrometric parameters,en,1,absent,,,absent,,,absent,,,
+dengue virus type 2,fr,1,absent,,,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_11060,dengue virus type 2,NCBITaxon
+density,en,1,exact,http://aims.fao.org/aos/agrovoc/c_2186,density,exact,https://lod.nal.usda.gov/nalt/20350,density,absent,,,AGROVOC
+development,en,1,exact,http://aims.fao.org/aos/agrovoc/c_331049,development,partiel,https://lod.nal.usda.gov/nalt/5794,development aid,absent,,,AGROVOC
+development time,en,1,absent,,,absent,,,absent,,,
+diagnosis,en,1,exact,http://aims.fao.org/aos/agrovoc/c_2238,diagnosis,partiel,https://lod.nal.usda.gov/nalt/8478,Diagnosis and Recommendation Integrated System,absent,,,AGROVOC
+diesel engine,en,1,variante,http://aims.fao.org/aos/agrovoc/c_26073,diesel engines,exact,https://lod.nal.usda.gov/nalt/33340,diesel engines,absent,,,NALT
+diet,en,1,exact,http://aims.fao.org/aos/agrovoc/c_2261,diet,exact,https://lod.nal.usda.gov/nalt/295,diet,absent,,,AGROVOC
+diets,en,1,variante,http://aims.fao.org/aos/agrovoc/c_2261,diet,exact,https://lod.nal.usda.gov/nalt/295,diet,absent,,,NALT
+digestate,en,1,exact,http://aims.fao.org/aos/agrovoc/c_4af94ce2,digestate,absent,,,absent,,,AGROVOC
+discordance,fr,1,absent,,,absent,,,absent,,,
+disease incidence,en,1,exact,http://aims.fao.org/aos/agrovoc/c_4936,morbidity,exact,https://lod.nal.usda.gov/nalt/34033,disease incidence,absent,,,AGROVOC
+disease surveillance,en,1,exact,http://aims.fao.org/aos/agrovoc/c_16411,disease surveillance,exact,https://lod.nal.usda.gov/nalt/17543,disease surveillance,absent,,,AGROVOC
+disease surveys,en,1,exact,http://aims.fao.org/aos/agrovoc/c_28665,disease surveys,exact,https://lod.nal.usda.gov/nalt/142441,disease surveys,absent,,,AGROVOC
+disposal technology and management,en,1,absent,,,absent,,,absent,,,
+diurnal variability,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/34149,diurnal variation,absent,,,NALT
+diversity attributes ·,en,1,absent,,,absent,,,absent,,,
+diversité des espèces,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_00ba8c53,diversité des espèces,absent,,,absent,,,AGROVOC
+diversité végétale,fr,1,absent,,,absent,,,absent,,,
+dna-a,en,1,absent,,,partiel,https://lod.nal.usda.gov/nalt/34166,DNA adducts,absent,,,NALT
+dna-b,en,1,absent,,,partiel,https://lod.nal.usda.gov/nalt/192232,DNA barcoding,absent,,,NALT
+dna–dna hybridization,en,1,absent,,,absent,,,absent,,,
+dolo,indetermine,1,partiel,http://aims.fao.org/aos/agrovoc/c_29215,dolomite,partiel,https://lod.nal.usda.gov/nalt/208298,Dolomedes,absent,,,AGROVOC
+dose assessment,en,1,absent,,,absent,,,absent,,,
+drop,en,1,partiel,http://aims.fao.org/aos/agrovoc/c_b6c1bea0,dropping of wings,partiel,https://lod.nal.usda.gov/nalt/395,generators (equipment),absent,,,AGROVOC
+drosophila sp,indetermine,1,variante,http://aims.fao.org/aos/agrovoc/c_2390,Drosophila,variante,https://lod.nal.usda.gov/nalt/34599,Drosophila,variante,http://purl.obolibrary.org/obo/NCBITaxon_2081351,Drosophila <basidiomycete fungi>,AGROVOC
+drought index,en,1,exact,http://aims.fao.org/aos/agrovoc/c_c8292b89,drought index,absent,,,absent,,,AGROVOC
+dry season,en,1,exact,http://aims.fao.org/aos/agrovoc/c_2400,dry season,exact,https://lod.nal.usda.gov/nalt/34717,dry season,absent,,,AGROVOC
+drylands,en,1,exact,http://aims.fao.org/aos/agrovoc/c_ce82f76d,drylands,exact,https://lod.nal.usda.gov/nalt/12162,arid lands,absent,,,AGROVOC
+dual fuel,en,1,absent,,,absent,,,absent,,,
+dynamic lulc input,en,1,absent,,,absent,,,absent,,,
+dynamics,en,1,exact,http://aims.fao.org/aos/agrovoc/c_330860,dynamics,exact,https://lod.nal.usda.gov/nalt/34992,dynamics,absent,,,AGROVOC
+dynamique agraire,fr,1,absent,,,absent,,,absent,,,
+dégradation,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_2159,dégradation,absent,,,absent,,,AGROVOC
+early breastfeeding,en,1,absent,,,absent,,,absent,,,
+earthworms,en,1,exact,http://aims.fao.org/aos/agrovoc/c_29109,earthworms,exact,https://lod.nal.usda.gov/nalt/35126,earthworms,exact,http://purl.obolibrary.org/obo/NCBITaxon_71170,earthworms,AGROVOC
+ecological changes,en,1,absent,,,absent,,,absent,,,
+ecological management,en,1,absent,,,absent,,,absent,,,
+ecologie des paysages,fr,1,absent,,,absent,,,absent,,,
+ecosystem services,en,1,exact,http://aims.fao.org/aos/agrovoc/c_1348040570280,ecosystem services,exact,https://lod.nal.usda.gov/nalt/104863,ecosystem services,absent,,,AGROVOC
+edible insect,en,1,variante,http://aims.fao.org/aos/agrovoc/c_1387359917754,insects as food,exact,https://lod.nal.usda.gov/nalt/35849,edible insects,absent,,,NALT
+elagage,fr,1,absent,,,absent,,,absent,,,
+emergence rate,en,1,absent,,,absent,,,absent,,,
+emission factors,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/205391,emissions factor,absent,,,NALT
+endogenous knowledge,en,1,absent,,,absent,,,absent,,,
+endogenous practices,en,1,absent,,,absent,,,absent,,,
+ennemi agricole,fr,1,absent,,,absent,,,absent,,,
+ennemis naturels,fr,1,absent,,,absent,,,absent,,,
+enquête ethnomycologique,fr,1,absent,,,absent,,,absent,,,
+enrichment,en,1,partiel,http://aims.fao.org/aos/agrovoc/c_815ac1fd,enrichment planting,partiel,https://lod.nal.usda.gov/nalt/619,culture media,absent,,,AGROVOC
+enseignants,fr,1,variante,http://aims.fao.org/aos/agrovoc/c_7637,enseignant,absent,,,absent,,,AGROVOC
+entomofauna,indetermine,1,absent,,,absent,,,absent,,,
+entomology,en,1,exact,http://aims.fao.org/aos/agrovoc/c_2588,entomology,exact,https://lod.nal.usda.gov/nalt/980,entomology,absent,,,AGROVOC
+entomotherapy,en,1,absent,,,absent,,,absent,,,
+environmental research,en,1,absent,,,absent,,,absent,,,
+environmental stress,en,1,absent,,,partiel,https://lod.nal.usda.gov/nalt/729,abiotic stress,absent,,,NALT
+enzyme activity,en,1,exact,http://aims.fao.org/aos/agrovoc/c_2604,enzyme activity,exact,https://lod.nal.usda.gov/nalt/37473,enzyme activity,absent,,,AGROVOC
+epidemiology,en,1,exact,http://aims.fao.org/aos/agrovoc/c_2615,epidemiology,exact,https://lod.nal.usda.gov/nalt/149,epidemiology,absent,,,AGROVOC
+erreurs,fr,1,variante,http://aims.fao.org/aos/agrovoc/c_02516980,erreur,absent,,,absent,,,AGROVOC
+espèces spontanées,fr,1,absent,,,absent,,,absent,,,
+ethnic group,en,1,variante,http://aims.fao.org/aos/agrovoc/c_2678,ethnic groups,exact,https://lod.nal.usda.gov/nalt/7596,nationalities and ethnic groups,absent,,,NALT
+evaluation,fr,1,absent,,,absent,,,absent,,,
+evaporation,en,1,exact,http://aims.fao.org/aos/agrovoc/c_2739,evaporation,exact,https://lod.nal.usda.gov/nalt/38816,evaporation,absent,,,AGROVOC
+excess lifetime cancer,en,1,absent,,,absent,,,absent,,,
+exhumed corpses,fr,1,absent,,,absent,,,absent,,,
+experimental hut trials,en,1,absent,,,absent,,,absent,,,
+experimental infection,en,1,exact,http://aims.fao.org/aos/agrovoc/c_32441,experimental infection,absent,,,absent,,,AGROVOC
+exploitations familiales,fr,1,absent,,,absent,,,absent,,,
+extreme precipitation indices,en,1,absent,,,absent,,,absent,,,
+f1534c,sigle,1,absent,,,absent,,,absent,,,
+facteur de condition,fr,1,absent,,,absent,,,absent,,,
+fada n'gourma,toponyme,1,hors_champ,,,hors_champ,,,hors_champ,,,
+faidherbia albida,latin,1,exact,http://aims.fao.org/aos/agrovoc/c_10734,Faidherbia albida,exact,https://lod.nal.usda.gov/nalt/1911,Faidherbia albida,exact,http://purl.obolibrary.org/obo/NCBITaxon_138055,Faidherbia albida,AGROVOC
+fallow,en,1,exact,http://aims.fao.org/aos/agrovoc/c_34007,fallow,exact,https://lod.nal.usda.gov/nalt/30185,fallow,absent,,,AGROVOC
+farmer perception,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/13778,farmers' attitudes,absent,,,NALT
+farmers' perceptions,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/13778,farmers' attitudes,absent,,,NALT
+fat replacer,en,1,variante,http://aims.fao.org/aos/agrovoc/c_34306,fat substitutes,exact,https://lod.nal.usda.gov/nalt/39584,fat replacers,absent,,,NALT
+fatty acids,en,1,exact,http://aims.fao.org/aos/agrovoc/c_2818,fatty acids,exact,https://lod.nal.usda.gov/nalt/19252,fatty acids,absent,,,AGROVOC
+faux sésame,fr,1,absent,,,absent,,,absent,,,
+feeding behavior,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/8996,feeding behavior,absent,,,NALT
+feeding practices,en,1,absent,,,absent,,,absent,,,
+ferro cyanide,indetermine,1,absent,,,absent,,,absent,,,
+fertilization,en,1,exact,http://aims.fao.org/aos/agrovoc/c_2863,fertilization,partiel,https://lod.nal.usda.gov/nalt/11357,fertilizer application,absent,,,AGROVOC
+fertilizer trees,en,1,absent,,,absent,,,absent,,,
+field performance,en,1,absent,,,absent,,,absent,,,
+filtrat de culture,fr,1,absent,,,absent,,,absent,,,
+filtrate,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/229,filtrates,absent,,,NALT
+fish feed,en,1,variante,http://aims.fao.org/aos/agrovoc/c_e6171222,fish feeds,exact,https://lod.nal.usda.gov/nalt/153639,fish feeds,absent,,,NALT
+fixation symbiotique,fr,1,absent,,,absent,,,absent,,,
+flight ability,en,1,absent,,,absent,,,absent,,,
+foam-template method,en,1,absent,,,absent,,,absent,,,
+foliar diseases,en,1,exact,http://aims.fao.org/aos/agrovoc/c_25240,foliar diseases,exact,https://lod.nal.usda.gov/nalt/40782,foliar diseases,absent,,,AGROVOC
+foliar nematode,en,1,absent,,,absent,,,absent,,,
+folk medicine,en,1,exact,http://aims.fao.org/aos/agrovoc/c_34921,traditional medicines,exact,https://lod.nal.usda.gov/nalt/10109,traditional medicine,absent,,,AGROVOC
+fongicides,fr,1,variante,http://aims.fao.org/aos/agrovoc/c_3146,fongicide,absent,,,absent,,,AGROVOC
+foods waste,en,1,absent,,,absent,,,absent,,,
+forage values,en,1,absent,,,absent,,,absent,,,
+forage yield,en,1,exact,http://aims.fao.org/aos/agrovoc/c_15adb263,forage yield,exact,https://lod.nal.usda.gov/nalt/80842,forage yield,absent,,,AGROVOC
+forensic entomology,en,1,exact,http://aims.fao.org/aos/agrovoc/c_ad8b8d97,forensic entomology,exact,https://lod.nal.usda.gov/nalt/37356,forensic entomology,absent,,,AGROVOC
+forest landscape restoration,en,1,exact,http://aims.fao.org/aos/agrovoc/c_60067b8e,forest landscape restoration,exact,https://lod.nal.usda.gov/nalt/138193,forest restoration,absent,,,AGROVOC
+forests,en,1,exact,http://aims.fao.org/aos/agrovoc/c_3062,forests,exact,https://lod.nal.usda.gov/nalt/18644,forests,absent,,,AGROVOC
+formulations,fr,1,variante,http://aims.fao.org/aos/agrovoc/c_3068,formulation,absent,,,absent,,,AGROVOC
+forêt classée,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_28126,forêt protégée,absent,,,absent,,,AGROVOC
+frankincense tree,en,1,exact,http://aims.fao.org/aos/agrovoc/c_1369060192533,Boswellia sacra,absent,,,absent,,,AGROVOC
+frequency of watering,en,1,absent,,,absent,,,absent,,,
+fruit,fr,1,variante,http://aims.fao.org/aos/agrovoc/c_3131,fruits,absent,,,absent,,,AGROVOC
+fruit production,fr,1,absent,,,absent,,,absent,,,
+fst,en,1,absent,,,absent,,,absent,,,
+fungicide,en,1,variante,http://aims.fao.org/aos/agrovoc/c_3146,fungicides,exact,https://lod.nal.usda.gov/nalt/821,fungicides,absent,,,NALT
+fungicides,en,1,exact,http://aims.fao.org/aos/agrovoc/c_3146,fungicides,exact,https://lod.nal.usda.gov/nalt/821,fungicides,absent,,,AGROVOC
+fusarium genus,latin,1,absent,,,absent,,,absent,,,
+fusarium species,latin,1,absent,,,absent,,,absent,,,
+fusarium spp,latin,1,variante,http://aims.fao.org/aos/agrovoc/c_3156,Fusarium,variante,https://lod.nal.usda.gov/nalt/32390,Fusarium,variante,http://purl.obolibrary.org/obo/NCBITaxon_5506,Fusarium,AGROVOC
+gallery forest,en,1,absent,,,absent,,,absent,,,
+gas chromatography,en,1,exact,http://aims.fao.org/aos/agrovoc/c_11097,gas chromatography,exact,https://lod.nal.usda.gov/nalt/21987,gas chromatography,absent,,,AGROVOC
+gastropods,en,1,exact,http://aims.fao.org/aos/agrovoc/c_3201,Gastropoda,exact,https://lod.nal.usda.gov/nalt/638,Gastropoda,exact,http://purl.obolibrary.org/obo/NCBITaxon_6448,Gastropoda,AGROVOC
+gc-ms,en,1,absent,,,absent,,,absent,,,
+geminiviridae,en,1,exact,http://aims.fao.org/aos/agrovoc/c_32859,Geminiviridae,exact,https://lod.nal.usda.gov/nalt/16380,Geminiviridae,exact,http://purl.obolibrary.org/obo/NCBITaxon_10811,Geminiviridae,AGROVOC
+geminivirus,en,1,partiel,http://aims.fao.org/aos/agrovoc/c_32859,Geminiviridae,exact,https://lod.nal.usda.gov/nalt/16380,Geminiviridae,exact,http://purl.obolibrary.org/obo/NCBITaxon_10811,Geminiviridae,NALT
+gene flow,en,1,exact,http://aims.fao.org/aos/agrovoc/c_37331,gene flow,exact,https://lod.nal.usda.gov/nalt/42575,gene flow,absent,,,AGROVOC
+general combining ability,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/42588,general combining ability,absent,,,NALT
+genetic variability,en,1,exact,http://aims.fao.org/aos/agrovoc/c_15975,genetic variation,exact,https://lod.nal.usda.gov/nalt/10351,genetic variation,absent,,,AGROVOC
+genotype,en,1,variante,http://aims.fao.org/aos/agrovoc/c_3225,genotypes,exact,https://lod.nal.usda.gov/nalt/17553,genotype,exact,http://purl.obolibrary.org/obo/TAXRANK_0001007,genotype,NALT
+genotypes,en,1,exact,http://aims.fao.org/aos/agrovoc/c_3225,genotypes,exact,https://lod.nal.usda.gov/nalt/17553,genotype,variante,http://purl.obolibrary.org/obo/TAXRANK_0001007,genotype,AGROVOC
+geometric corrections,en,1,absent,,,absent,,,absent,,,
+germination,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_3247,germination,absent,,,absent,,,AGROVOC
+gestion durable,fr,1,partiel,http://aims.fao.org/aos/agrovoc/c_331341,gestion durable des forêts,absent,,,absent,,,AGROVOC
+gestion environnement,fr,1,absent,,,absent,,,absent,,,
+global expansion and migration,en,1,absent,,,absent,,,absent,,,
+gourga forest,en,1,absent,,,absent,,,absent,,,
+greywater,en,1,exact,http://aims.fao.org/aos/agrovoc/c_6d63ccf3,grey water,exact,https://lod.nal.usda.gov/nalt/156845,greywater,absent,,,AGROVOC
+greywater treatment,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/17527,wastewater treatment,absent,,,NALT
+groundwater,en,1,exact,http://aims.fao.org/aos/agrovoc/c_3391,groundwater,exact,https://lod.nal.usda.gov/nalt/11571,groundwater,absent,,,AGROVOC
+grounwater,en,1,absent,,,absent,,,absent,,,
+groupes ethniques,fr,1,absent,,,absent,,,absent,,,
+groupes sanguins abo/rhd,fr,1,absent,,,absent,,,absent,,,
+growth,en,1,exact,http://aims.fao.org/aos/agrovoc/c_3394,growth,partiel,https://lod.nal.usda.gov/nalt/6700,growth and development,absent,,,AGROVOC
+growth performance,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/199526,growth performance,absent,,,NALT
+growth traits,en,1,exact,http://aims.fao.org/aos/agrovoc/c_ea6e89de,growth traits,exact,https://lod.nal.usda.gov/nalt/44013,growth traits,absent,,,AGROVOC
+gsg6-p1,en,1,absent,,,absent,,,absent,,,
+guinea,en,1,exact,http://aims.fao.org/aos/agrovoc/c_3423,Guinea,exact,https://lod.nal.usda.gov/nalt/44083,Guinea,absent,,,AGROVOC
+gwas,sigle,1,exact,http://aims.fao.org/aos/agrovoc/c_3ee6c048,genome-wide association studies,absent,,,absent,,,AGROVOC
+général population,fr,1,absent,,,absent,,,absent,,,
+habitat,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_3456,habitat,absent,,,absent,,,AGROVOC
+habrobracon hebetor,fr,1,absent,,,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_69819,Habrobracon hebetor,NCBITaxon
+haies mortes,fr,1,absent,,,absent,,,absent,,,
+hbc,sigle,1,absent,,,partiel,https://lod.nal.usda.gov/nalt/287184,hexabromocyclododecane,absent,,,NALT
+hbv,sigle,1,absent,,,partiel,https://lod.nal.usda.gov/nalt/45135,Hepatitis B virus,exact,http://purl.obolibrary.org/obo/NCBITaxon_10407,Hepatitis B virus,NCBITaxon
+heterosis,en,1,exact,http://aims.fao.org/aos/agrovoc/c_3705,heterosis,exact,https://lod.nal.usda.gov/nalt/45461,heterosis,absent,,,AGROVOC
+hibiscus asper,latin,1,absent,,,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_491163,Hibiscus asper,NCBITaxon
+hibiscus sabdarifa,latin,1,absent,,,absent,,,absent,,,
+high rate algal pond,en,1,absent,,,absent,,,absent,,,
+high-performance liquid chromatography,en,1,variante,http://aims.fao.org/aos/agrovoc/c_24469,HPLC,exact,https://lod.nal.usda.gov/nalt/45534,high performance liquid chromatography,absent,,,NALT
+higher heating value,en,1,absent,,,absent,,,absent,,,
+hirschmanniella,en,1,exact,http://aims.fao.org/aos/agrovoc/c_16249,Hirschmanniella,exact,https://lod.nal.usda.gov/nalt/45607,Hirschmanniella,exact,http://purl.obolibrary.org/obo/NCBITaxon_46009,Hirschmanniella,AGROVOC
+hiv,sigle,1,exact,http://aims.fao.org/aos/agrovoc/c_37855,human immunodeficiency virus,partiel,https://lod.nal.usda.gov/nalt/242964,HIV seropositivity,exact,http://purl.obolibrary.org/obo/NCBITaxon_11676,Human immunodeficiency virus 1,AGROVOC
+honey,en,1,exact,http://aims.fao.org/aos/agrovoc/c_3652,honey,exact,https://lod.nal.usda.gov/nalt/28481,honey,absent,,,AGROVOC
+hot spot,en,1,absent,,,absent,,,absent,,,
+hplc analysis,en,1,absent,,,absent,,,absent,,,
+hpv,sigle,1,absent,,,partiel,https://lod.nal.usda.gov/nalt/2292,High Plains wheat mosaic emaravirus,absent,,,NALT
+huile de neem,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_34063,huile de neem,absent,,,absent,,,AGROVOC
+huile fixe,fr,1,absent,,,absent,,,absent,,,
+human activities,en,1,absent,,,absent,,,absent,,,
+human igg ab,en,1,absent,,,absent,,,absent,,,
+human-plant interaction,en,1,absent,,,absent,,,absent,,,
+hybrid performance,en,1,absent,,,absent,,,absent,,,
+hybrids,en,1,exact,http://aims.fao.org/aos/agrovoc/c_3707,hybrids,exact,https://lod.nal.usda.gov/nalt/30999,hybrids,variante,http://purl.obolibrary.org/obo/NCBITaxon_37965,hybrid,AGROVOC
+hydropower,en,1,exact,http://aims.fao.org/aos/agrovoc/c_8322,water power,exact,https://lod.nal.usda.gov/nalt/68237,water power,absent,,,AGROVOC
+hydrus,sigle,1,absent,,,absent,,,absent,,,
+hydrus (2d/3d,fr,1,absent,,,absent,,,absent,,,
+hydrus 1d,fr,1,absent,,,absent,,,absent,,,
+hyperparasite,indetermine,1,exact,http://aims.fao.org/aos/agrovoc/c_17955,hyperparasites,absent,,,absent,,,AGROVOC
+ichtyofaune,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_79e6fc68,ichtyofaune,absent,,,absent,,,AGROVOC
+identitovigilance,fr,1,absent,,,absent,,,absent,,,
+igna subterranea,en,1,absent,,,absent,,,absent,,,
+imbibition,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/46946,imbibition,absent,,,NALT
+immature stages,fr,1,absent,,,absent,,,absent,,,
+impact,en,1,exact,http://aims.fao.org/aos/agrovoc/c_7b2f7e21,impact,partiel,https://lod.nal.usda.gov/nalt/302491,impact load,absent,,,AGROVOC
+inbreeding,en,1,exact,http://aims.fao.org/aos/agrovoc/c_3817,inbreeding,exact,https://lod.nal.usda.gov/nalt/30218,inbreeding,absent,,,AGROVOC
+indicateur biologique,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_25632,indicateur biologique,absent,,,absent,,,AGROVOC
+indicators,en,1,exact,http://aims.fao.org/aos/agrovoc/c_330058,indicators,absent,,,variante,http://purl.obolibrary.org/obo/NCBITaxon_189528,Indicator,AGROVOC
+indice,fr,1,partiel,http://aims.fao.org/aos/agrovoc/c_ccef834a,indice biotique,absent,,,absent,,,AGROVOC
+indices paysagers,fr,1,absent,,,absent,,,absent,,,
+indirect injection,fr,1,absent,,,absent,,,absent,,,
+infantile anemia,fr,1,absent,,,absent,,,absent,,,
+innovation,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_27560,innovation,absent,,,absent,,,AGROVOC
+insect hormone,en,1,variante,http://aims.fao.org/aos/agrovoc/c_33447,invertebrate hormones,variante,https://lod.nal.usda.gov/nalt/4225,insect hormones,absent,,,AGROVOC
+insect pests,en,1,exact,http://aims.fao.org/aos/agrovoc/c_5729,pest insects,exact,https://lod.nal.usda.gov/nalt/9355,insect pests,absent,,,AGROVOC
+insect · entomology · africa · climate change · one health,en,1,absent,,,absent,,,absent,,,
+insect-derived products,en,1,absent,,,absent,,,absent,,,
+insecte nuisible,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_5729,insecte nuisible,absent,,,absent,,,AGROVOC
+insecte utile,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_8116,insecte utile,absent,,,absent,,,AGROVOC
+insecticide treated nets,en,1,absent,,,absent,,,absent,,,
+insecticide-treated nets,en,1,absent,,,absent,,,absent,,,
+insects,en,1,exact,http://aims.fao.org/aos/agrovoc/c_8dcb26c2,insects,exact,https://lod.nal.usda.gov/nalt/4395,insects,exact,http://purl.obolibrary.org/obo/NCBITaxon_50557,Insecta,AGROVOC
+insécurité foncière,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_f417a239,insécurité foncière,absent,,,absent,,,AGROVOC
+integrated pest management (ipm,en,1,variante,http://aims.fao.org/aos/agrovoc/c_34030,integrated pest management,variante,https://lod.nal.usda.gov/nalt/17501,integrated pest management,absent,,,AGROVOC
+intensification agroécologique,fr,1,absent,,,absent,,,absent,,,
+intercropping,en,1,exact,http://aims.fao.org/aos/agrovoc/c_3910,intercropping,exact,https://lod.nal.usda.gov/nalt/6581,intercropping,absent,,,AGROVOC
+interferometric synthetic aperture radar (insar,en,1,absent,,,absent,,,absent,,,
+invasive species,en,1,exact,http://aims.fao.org/aos/agrovoc/c_49865,invasive species,exact,https://lod.nal.usda.gov/nalt/28000,invasive species,absent,,,AGROVOC
+inventaire,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_7537,enquête,absent,,,absent,,,AGROVOC
+inventory,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/5268,inventories,absent,,,NALT
+inversion genotyping,en,1,absent,,,absent,,,absent,,,
+irrigation,en,1,exact,http://aims.fao.org/aos/agrovoc/c_3954,irrigation,exact,https://lod.nal.usda.gov/nalt/24709,irrigation,absent,,,AGROVOC
+irrigation parameter,en,1,absent,,,absent,,,absent,,,
+irrigation reuse,fr,1,absent,,,absent,,,absent,,,
+isolat,en,1,partiel,http://aims.fao.org/aos/agrovoc/c_37744,isolation,partiel,https://lod.nal.usda.gov/nalt/37197,isolation techniques,absent,,,AGROVOC
+isolate,en,1,absent,,,absent,,,exact,http://purl.obolibrary.org/obo/TAXRANK_0001002,isolate,NCBITaxon
+jachère,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_34007,jachère,absent,,,absent,,,AGROVOC
+jatropha curcas,latin,1,exact,http://aims.fao.org/aos/agrovoc/c_16254,Jatropha curcas,exact,https://lod.nal.usda.gov/nalt/15804,Jatropha curcas,exact,http://purl.obolibrary.org/obo/NCBITaxon_180498,Jatropha curcas,AGROVOC
+jatropha curcas kernel,latin,1,absent,,,absent,,,absent,,,
+kalama screw,en,1,absent,,,absent,,,absent,,,
+kdr mutation,fr,1,absent,,,absent,,,absent,,,
+kernel density,en,1,partiel,http://aims.fao.org/aos/agrovoc/c_e02a2d95,kernel density estimation,partiel,https://lod.nal.usda.gov/nalt/8465,statistical analysis,absent,,,AGROVOC
+kinetics,en,1,exact,http://aims.fao.org/aos/agrovoc/c_6ede19b4,kinetics,exact,https://lod.nal.usda.gov/nalt/34993,kinetics,absent,,,AGROVOC
+kokorowé,fr,1,absent,,,absent,,,absent,,,
+kombissiri,fr,1,absent,,,absent,,,absent,,,
+kou,fr,1,partiel,http://aims.fao.org/aos/agrovoc/c_3412,Guangxi,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_163078,Cordia subcordata,NCBITaxon
+laboratoires,fr,1,variante,http://aims.fao.org/aos/agrovoc/c_15988,laboratoire,absent,,,absent,,,AGROVOC
+lac fitri,fr,1,absent,,,absent,,,absent,,,
+lake nyos - cameroon,en,1,absent,,,absent,,,absent,,,
+lamp (loop-mediated isothermal amplification,en,1,absent,,,variante,https://lod.nal.usda.gov/nalt/49108,lamps,absent,,,NALT
+land change modelling,en,1,absent,,,absent,,,absent,,,
+land cover,en,1,exact,http://aims.fao.org/aos/agrovoc/c_37897,land cover,exact,https://lod.nal.usda.gov/nalt/149093,land cover,absent,,,AGROVOC
+land degradation,en,1,exact,http://aims.fao.org/aos/agrovoc/c_34823,land degradation,exact,https://lod.nal.usda.gov/nalt/189524,land degradation,absent,,,AGROVOC
+land equivalent ratio,en,1,exact,http://aims.fao.org/aos/agrovoc/c_36791,land equivalent ratio,absent,,,absent,,,AGROVOC
+land ownership,en,1,exact,http://aims.fao.org/aos/agrovoc/c_28718,land ownership,exact,https://lod.nal.usda.gov/nalt/39519,land ownership,absent,,,AGROVOC
+land tenure,en,1,exact,http://aims.fao.org/aos/agrovoc/c_12069,land tenure,exact,https://lod.nal.usda.gov/nalt/39524,land tenure,absent,,,AGROVOC
+land use/land cover,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/292134,land use and land cover maps,absent,,,NALT
+land use/land cover change,en,1,absent,,,absent,,,absent,,,
+lannea microcarpa,fr,1,absent,,,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_3833526,Lannea microcarpa,NCBITaxon
+larvae meal,en,1,absent,,,absent,,,absent,,,
+larvicidal,en,1,partiel,http://aims.fao.org/aos/agrovoc/c_36810,larvicidal properties,exact,https://lod.nal.usda.gov/nalt/824,larvicides,absent,,,NALT
+larvicides,en,1,exact,http://aims.fao.org/aos/agrovoc/c_12094,larvicides,exact,https://lod.nal.usda.gov/nalt/824,larvicides,absent,,,AGROVOC
+late leaf spot,en,1,absent,,,absent,,,absent,,,
+leaf spot,en,1,variante,http://aims.fao.org/aos/agrovoc/c_12119,leaf spots,exact,https://lod.nal.usda.gov/nalt/49434,leaf spot,absent,,,NALT
+lettuce,indetermine,1,variante,http://aims.fao.org/aos/agrovoc/c_12151,lettuces,exact,https://lod.nal.usda.gov/nalt/43828,lettuce,absent,,,NALT
+life history traits,en,1,absent,,,absent,,,absent,,,
+lines,indetermine,1,absent,,,absent,,,absent,,,
+lippia multiflora,latin,1,exact,http://aims.fao.org/aos/agrovoc/c_50f4eb7b,Lippia multiflora,exact,https://lod.nal.usda.gov/nalt/211401,Lippia multiflora,exact,http://purl.obolibrary.org/obo/NCBITaxon_3841539,Lippia multiflora,AGROVOC
+litter,en,1,partiel,http://aims.fao.org/aos/agrovoc/c_434,litter for animals,partiel,https://lod.nal.usda.gov/nalt/9251,litter (bedding),absent,,,AGROVOC
+litter bags,en,1,absent,,,absent,,,absent,,,
+litter trap,en,1,absent,,,absent,,,absent,,,
+livestock feeding,en,1,exact,http://aims.fao.org/aos/agrovoc/c_03db719d,livestock feeding,exact,https://lod.nal.usda.gov/nalt/9177,livestock feeding,absent,,,AGROVOC
+lixisols,en,1,exact,http://aims.fao.org/aos/agrovoc/c_7283bd0a,Lixisols,exact,https://lod.nal.usda.gov/nalt/216355,Lixisols,absent,,,AGROVOC
+local ancestry deviation,en,1,absent,,,absent,,,absent,,,
+local beer,en,1,absent,,,absent,,,absent,,,
+local varieties,en,1,absent,,,absent,,,absent,,,
+lom pangar dam,indetermine,1,absent,,,absent,,,absent,,,
+long-lasting insecticidal nets,en,1,exact,http://aims.fao.org/aos/agrovoc/c_350e602b,long-lasting insecticidal nets,absent,,,absent,,,AGROVOC
+long-term monitoring,en,1,absent,,,absent,,,absent,,,
+lpg,sigle,1,exact,http://aims.fao.org/aos/agrovoc/c_5087,natural gas,partiel,https://lod.nal.usda.gov/nalt/105803,liquid petroleum gas,absent,,,AGROVOC
+lulc dynamics,en,1,absent,,,absent,,,absent,,,
+lutte intégrée,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_16187,lutte intégrée,absent,,,absent,,,AGROVOC
+machine learning,en,1,exact,http://aims.fao.org/aos/agrovoc/c_49834,machine learning,exact,https://lod.nal.usda.gov/nalt/203390,super intelligence,absent,,,AGROVOC
+macrofaune,fr,1,absent,,,absent,,,absent,,,
+macroinvertebrates,en,1,exact,http://aims.fao.org/aos/agrovoc/c_10d271a5,macroinvertebrates,exact,https://lod.nal.usda.gov/nalt/47594,macroinvertebrates,absent,,,AGROVOC
+macromycètes,fr,1,absent,,,absent,,,absent,,,
+maize yield,en,1,absent,,,absent,,,absent,,,
+major compound,en,1,absent,,,absent,,,absent,,,
+maladies foliaires,fr,1,absent,,,absent,,,absent,,,
+malaria vector,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/245566,mosquito vectors,absent,,,NALT
+maldi-tof-ms,en,1,absent,,,partiel,https://lod.nal.usda.gov/nalt/207987,matrix-assisted laser desorption-ionization mass spectrometry,absent,,,NALT
+mango,indetermine,1,exact,http://aims.fao.org/aos/agrovoc/c_12367,mangoes,exact,https://lod.nal.usda.gov/nalt/51390,mangoes,exact,http://purl.obolibrary.org/obo/NCBITaxon_29780,Mangifera indica,AGROVOC
+manifestations symptomatiques,fr,1,absent,,,absent,,,absent,,,
+market gardeners,en,1,absent,,,absent,,,absent,,,
+market gardening,en,1,absent,,,absent,,,absent,,,
+maruca vitrata,latin,1,exact,http://aims.fao.org/aos/agrovoc/c_37393,Maruca vitrata,exact,https://lod.nal.usda.gov/nalt/126941,Maruca testulalis,exact,http://purl.obolibrary.org/obo/NCBITaxon_497515,Maruca vitrata,AGROVOC
+mass breeding,en,1,absent,,,absent,,,absent,,,
+massili,fr,1,absent,,,absent,,,absent,,,
+mastrevirus,fr,1,absent,,,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_10812,Mastrevirus,NCBITaxon
+matière organique,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_5387,matière organique,absent,,,absent,,,AGROVOC
+maturity,en,1,exact,http://aims.fao.org/aos/agrovoc/c_4656,maturity,partiel,https://lod.nal.usda.gov/nalt/5629,maturity groups,absent,,,AGROVOC
+medicinal plants,en,1,exact,http://aims.fao.org/aos/agrovoc/c_2393,medicinal plants,exact,https://lod.nal.usda.gov/nalt/10175,medicinal plants,absent,,,AGROVOC
+megalurothrips sjostedti,latin,1,absent,,,exact,https://lod.nal.usda.gov/nalt/51892,Megalurothrips sjostedti,exact,http://purl.obolibrary.org/obo/NCBITaxon_1295333,Megalurothrips sjostedti,NALT
+mercury,en,1,exact,http://aims.fao.org/aos/agrovoc/c_4751,mercury,exact,https://lod.nal.usda.gov/nalt/44818,mercury,absent,,,AGROVOC
+mesh size,en,1,absent,,,absent,,,absent,,,
+methylation,en,1,exact,http://aims.fao.org/aos/agrovoc/c_24872,methylation,exact,https://lod.nal.usda.gov/nalt/24674,methylation,absent,,,AGROVOC
+microbial communities,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/196371,microbial communities,absent,,,NALT
+microbila quality,en,1,absent,,,absent,,,absent,,,
+microbiological quality,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/52558,microbiological quality,absent,,,NALT
+microorganism,fr,1,absent,,,absent,,,absent,,,
+millet,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_4838,millet,absent,,,absent,,,AGROVOC
+mine,fr,1,partiel,http://aims.fao.org/aos/agrovoc/c_4691,Medicago lupulina,absent,,,absent,,,AGROVOC
+mining,en,1,exact,http://aims.fao.org/aos/agrovoc/c_49983,mining,exact,https://lod.nal.usda.gov/nalt/2725,mining,absent,,,AGROVOC
+minion,en,1,absent,,,absent,,,absent,,,
+mixture,en,1,absent,,,variante,https://lod.nal.usda.gov/nalt/598,mixtures,absent,,,NALT
+mode d'extraction,fr,1,absent,,,absent,,,absent,,,
+modelling,en,1,exact,http://aims.fao.org/aos/agrovoc/c_230ab86c,modelling,exact,https://lod.nal.usda.gov/nalt/9318,models,absent,,,AGROVOC
+modularité,fr,1,absent,,,absent,,,absent,,,
+moisissures,fr,1,variante,http://aims.fao.org/aos/agrovoc/c_4956,moisissure,absent,,,absent,,,AGROVOC
+molecular characterization,en,1,exact,http://aims.fao.org/aos/agrovoc/c_cfd74cdc,molecular characterization,absent,,,absent,,,AGROVOC
+molecular identification,en,1,absent,,,partiel,https://lod.nal.usda.gov/nalt/17409,genetic techniques and protocols,absent,,,NALT
+molecular karyotyping,en,1,absent,,,absent,,,absent,,,
+molluscs,fr,1,absent,,,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_6447,Mollusca,NCBITaxon
+monitoring human exposure,en,1,absent,,,absent,,,absent,,,
+monoterpenes,fr,1,absent,,,absent,,,absent,,,
+moringa,latin,1,exact,http://aims.fao.org/aos/agrovoc/c_24663,Moringa,exact,https://lod.nal.usda.gov/nalt/53480,Moringa,exact,http://purl.obolibrary.org/obo/NCBITaxon_3734,Moringa,AGROVOC
+moringa oleifera,latin,1,exact,http://aims.fao.org/aos/agrovoc/c_24664,Moringa oleifera,exact,https://lod.nal.usda.gov/nalt/44081,Moringa oleifera,exact,http://purl.obolibrary.org/obo/NCBITaxon_3735,Moringa oleifera,AGROVOC
+morphological identification,indetermine,1,absent,,,absent,,,absent,,,
+morphological trait,fr,1,absent,,,absent,,,absent,,,
+morphological traits,en,1,absent,,,absent,,,absent,,,
+morphopédologie,fr,1,absent,,,absent,,,absent,,,
+moteurs de changement,fr,1,absent,,,absent,,,absent,,,
+mothers,en,1,exact,http://aims.fao.org/aos/agrovoc/c_4952,mothers,exact,https://lod.nal.usda.gov/nalt/800,mothers,absent,,,AGROVOC
+multilayer perception,en,1,absent,,,absent,,,absent,,,
+multiple linear regression (mlr,en,1,absent,,,absent,,,absent,,,
+multiplex rt‒pcr,indetermine,1,absent,,,absent,,,absent,,,
+mung bean,en,1,variante,http://aims.fao.org/aos/agrovoc/c_4988,mung beans,exact,https://lod.nal.usda.gov/nalt/16192,mung beans,exact,http://purl.obolibrary.org/obo/NCBITaxon_157791,Vigna radiata,NALT
+mutations,fr,1,variante,http://aims.fao.org/aos/agrovoc/c_5014,mutation,absent,,,absent,,,AGROVOC
+mycothérapie,fr,1,absent,,,absent,,,absent,,,
+mycotoxines,fr,1,variante,http://aims.fao.org/aos/agrovoc/c_5026,mycotoxine,absent,,,absent,,,AGROVOC
+méningite,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_12495,méningite,absent,,,absent,,,AGROVOC
+nakanbé,fr,1,absent,,,absent,,,absent,,,
+nasso,fr,1,absent,,,absent,,,absent,,,
+natural enemies,en,1,exact,http://aims.fao.org/aos/agrovoc/c_5085,natural enemies,exact,https://lod.nal.usda.gov/nalt/17432,natural enemies,absent,,,AGROVOC
+nature reserves,en,1,exact,http://aims.fao.org/aos/agrovoc/c_16141,nature reserves,exact,https://lod.nal.usda.gov/nalt/28595,conservation areas,absent,,,AGROVOC
+nature-based solution,en,1,partiel,http://aims.fao.org/aos/agrovoc/c_0fafbb81,nature-based solutions,absent,,,absent,,,AGROVOC
+necrophagous insects,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/21292,carrion insects,absent,,,NALT
+nestedness,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/200286,nestedness,absent,,,NALT
+niangoloko,fr,1,absent,,,absent,,,absent,,,
+nighttime sap flux  physiological response  sap flux  shea tree  vapor pressure deficit,en,1,absent,,,absent,,,absent,,,
+nodulation,fr,1,absent,,,absent,,,absent,,,
+nodules,fr,1,variante,http://aims.fao.org/aos/agrovoc/c_698c8af3,masse (tissu),absent,,,absent,,,AGROVOC
+nom local,en,1,absent,,,absent,,,absent,,,
+non timber forest products,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/7415,nontimber forest products,absent,,,NALT
+nondestructive method,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/51646,nondestructive methods,absent,,,NALT
+nterm–34-kda,indetermine,1,absent,,,absent,,,absent,,,
+nutrient,indetermine,1,variante,http://aims.fao.org/aos/agrovoc/c_5274,nutrients,variante,https://lod.nal.usda.gov/nalt/17265,nutrients,absent,,,AGROVOC
+nutrients,en,1,exact,http://aims.fao.org/aos/agrovoc/c_5274,nutrients,exact,https://lod.nal.usda.gov/nalt/17265,nutrients,absent,,,AGROVOC
+nutritional compounds,en,1,absent,,,absent,,,absent,,,
+nématodes parasites,fr,1,absent,,,absent,,,absent,,,
+occupation des terres,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_03e78242,occupation des terres,absent,,,absent,,,AGROVOC
+occurrence,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/137582,occurrence,absent,,,NALT
+ocimum canum,latin,1,absent,,,exact,https://lod.nal.usda.gov/nalt/55604,Ocimum americanum,exact,http://purl.obolibrary.org/obo/NCBITaxon_204141,Ocimum americanum,NALT
+ocimum gratissimum,latin,1,absent,,,exact,https://lod.nal.usda.gov/nalt/4843,Ocimum gratissimum,exact,http://purl.obolibrary.org/obo/NCBITaxon_204144,Ocimum gratissimum,NALT
+okra,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_8557,Abelmoschus esculentus,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_455045,Abelmoschus esculentus,AGROVOC
+oleogel,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/332583,oleogels,absent,,,NALT
+onion (allium cepa l,en,1,variante,http://aims.fao.org/aos/agrovoc/c_12934,onions,variante,https://lod.nal.usda.gov/nalt/6633,onions,variante,http://purl.obolibrary.org/obo/NCBITaxon_4679,Allium cepa,AGROVOC
+onion breeding,en,1,absent,,,absent,,,absent,,,
+open corpses,fr,1,absent,,,absent,,,absent,,,
+optimization model,en,1,absent,,,absent,,,absent,,,
+orange-fleshed sweet potato,en,1,exact,http://aims.fao.org/aos/agrovoc/c_8c81ebbc,orange-fleshed sweet potatoes,absent,,,absent,,,AGROVOC
+organophosphates,fr,1,absent,,,absent,,,absent,,,
+oryza,latin,1,exact,http://aims.fao.org/aos/agrovoc/c_5435,Oryza,exact,https://lod.nal.usda.gov/nalt/56271,Oryza,exact,http://purl.obolibrary.org/obo/NCBITaxon_4527,Oryza,AGROVOC
+ouagadougou (burkina faso,fr,1,absent,,,absent,,,absent,,,
+oviposition,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_5462,ponte,absent,,,absent,,,AGROVOC
+oxidative stability,en,1,exact,http://aims.fao.org/aos/agrovoc/c_35879,oxidative stability,exact,https://lod.nal.usda.gov/nalt/56440,oxidative stability,absent,,,AGROVOC
+oxygen stable isotopes,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/329290,oxygen isotopes,absent,,,NALT
+palm wine borassus akeassii diversity saccharomyces cerevisiae microsatellite typing flow cytometry,en,1,absent,,,absent,,,absent,,,
+parasitoïdes,fr,1,variante,http://aims.fao.org/aos/agrovoc/c_34070,parasitoïde,absent,,,absent,,,AGROVOC
+parcs agroforestiers,fr,1,absent,,,absent,,,absent,,,
+parkia biglobos,latin,1,partiel,http://aims.fao.org/aos/agrovoc/c_33786,Parkia biglobosa,partiel,https://lod.nal.usda.gov/nalt/56903,Parkia biglobosa,partiel,http://purl.obolibrary.org/obo/NCBITaxon_889930,Parkia biglobosa,AGROVOC
+participatory research · agroecology · contextualization of knowledge · sub-saharan africa · smallholder farming,en,1,absent,,,absent,,,absent,,,
+participatory surveillance,en,1,absent,,,absent,,,absent,,,
+pastoralism,indetermine,1,exact,http://aims.fao.org/aos/agrovoc/c_16144,pastoralism,exact,https://lod.nal.usda.gov/nalt/45310,pastoralism,absent,,,AGROVOC
+pathogen,en,1,variante,http://aims.fao.org/aos/agrovoc/c_5630,pathogens,exact,https://lod.nal.usda.gov/nalt/838,pathogens,absent,,,NALT
+pathogen strain,en,1,absent,,,absent,,,absent,,,
+pathogenic fungi,en,1,exact,http://aims.fao.org/aos/agrovoc/c_29233,pathogenic fungi,partiel,https://lod.nal.usda.gov/nalt/31899,plant pathogenic fungi,absent,,,AGROVOC
+pathogenicity,en,1,exact,http://aims.fao.org/aos/agrovoc/c_5629,pathogenicity,exact,https://lod.nal.usda.gov/nalt/15187,pathogenicity,absent,,,AGROVOC
+pathogens,en,1,exact,http://aims.fao.org/aos/agrovoc/c_5630,pathogens,exact,https://lod.nal.usda.gov/nalt/838,pathogens,absent,,,AGROVOC
+pattern-process paradigm,en,1,absent,,,absent,,,absent,,,
+peanut rust disease,en,1,absent,,,absent,,,absent,,,
+pearl millet,en,1,exact,http://aims.fao.org/aos/agrovoc/c_e4e17d1b,pearl millet,exact,https://lod.nal.usda.gov/nalt/15550,Cenchrus americanus,exact,http://purl.obolibrary.org/obo/NCBITaxon_4543,Cenchrus americanus,AGROVOC
+pepyvmlv,en,1,absent,,,absent,,,absent,,,
+perception,en,1,exact,http://aims.fao.org/aos/agrovoc/c_27922,senses,partiel,https://lod.nal.usda.gov/nalt/329999,ethylene signaling pathway,absent,,,AGROVOC
+pest control,en,1,exact,http://aims.fao.org/aos/agrovoc/c_5726,pest control,exact,https://lod.nal.usda.gov/nalt/291,pest control,absent,,,AGROVOC
+pest management,en,1,exact,http://aims.fao.org/aos/agrovoc/c_13262,pest management,exact,https://lod.nal.usda.gov/nalt/34011,pest management,absent,,,AGROVOC
+pesticidal plants,en,1,exact,http://aims.fao.org/aos/agrovoc/c_5733,pesticide crops,exact,https://lod.nal.usda.gov/nalt/18788,pesticidal plants,absent,,,AGROVOC
+pesticides,indetermine,1,exact,http://aims.fao.org/aos/agrovoc/c_5739,pesticides,exact,https://lod.nal.usda.gov/nalt/287,pesticides,absent,,,AGROVOC
+pests,en,1,exact,http://aims.fao.org/aos/agrovoc/c_5741,pests,exact,https://lod.nal.usda.gov/nalt/839,pests,absent,,,AGROVOC
+phenolic content,en,1,exact,http://aims.fao.org/aos/agrovoc/c_5773,phenolic content,absent,,,absent,,,AGROVOC
+phenolics,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/2509,phenolic compounds,absent,,,NALT
+physico-chimie,fr,1,absent,,,absent,,,absent,,,
+physicochemical variables,en,1,absent,,,absent,,,absent,,,
+physiocaochemical quality,en,1,absent,,,absent,,,absent,,,
+phytochemical,en,1,variante,http://aims.fao.org/aos/agrovoc/c_e0c1dc73,phytochemicals,exact,https://lod.nal.usda.gov/nalt/249889,phytochemicals,absent,,,NALT
+phytochemical screening,en,1,absent,,,absent,,,absent,,,
+phytochemistry,en,1,exact,http://aims.fao.org/aos/agrovoc/c_13338,phytochemistry,exact,https://lod.nal.usda.gov/nalt/17303,plant biochemistry,absent,,,AGROVOC
+phytotoxicity,en,1,exact,http://aims.fao.org/aos/agrovoc/c_5848,phytotoxicity,exact,https://lod.nal.usda.gov/nalt/58189,phytotoxicity,absent,,,AGROVOC
+pig,en,1,variante,http://aims.fao.org/aos/agrovoc/c_7555,swine,exact,https://lod.nal.usda.gov/nalt/15907,swine,exact,http://purl.obolibrary.org/obo/NCBITaxon_9823,Sus scrofa,NALT
+plant available nutrients,en,1,absent,,,absent,,,absent,,,
+plant extracts,en,1,exact,http://aims.fao.org/aos/agrovoc/c_8166,plant extracts,exact,https://lod.nal.usda.gov/nalt/38974,plant extracts,absent,,,AGROVOC
+plastic cups,en,1,absent,,,absent,,,absent,,,
+poissons séchés/fumés,fr,1,absent,,,absent,,,absent,,,
+pollinating insects,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/11060,pollinating insects,absent,,,NALT
+pollination chamber,en,1,absent,,,absent,,,absent,,,
+pollution,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_6077,pollution,absent,,,absent,,,AGROVOC
+polymorphism,fr,1,partiel,http://aims.fao.org/aos/agrovoc/c_6088,polymorphisme,absent,,,absent,,,AGROVOC
+polyphasic taxonomy,en,1,absent,,,absent,,,absent,,,
+porosité du sol,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_35320,porosité du sol,absent,,,absent,,,AGROVOC
+porridge,en,1,exact,http://aims.fao.org/aos/agrovoc/c_1073,breakfast cereals,exact,https://lod.nal.usda.gov/nalt/341031,porridge,absent,,,AGROVOC
+post-harvest loss,en,1,partiel,http://aims.fao.org/aos/agrovoc/c_6131,postharvest losses,exact,https://lod.nal.usda.gov/nalt/59358,postharvest losses,absent,,,NALT
+potassium cyano argenate,en,1,absent,,,absent,,,absent,,,
+power analysis,en,1,absent,,,absent,,,absent,,,
+practice,en,1,absent,,,absent,,,absent,,,
+pratiques culturales,fr,1,absent,,,absent,,,absent,,,
+pratiques préventives,fr,1,absent,,,absent,,,absent,,,
+pre-chamber screw,en,1,absent,,,absent,,,absent,,,
+prediction-model,en,1,absent,,,variante,https://lod.nal.usda.gov/nalt/9318,models,absent,,,NALT
+preferred accessions,en,1,absent,,,absent,,,absent,,,
+prescribed fires,en,1,exact,http://aims.fao.org/aos/agrovoc/c_2e942f0d,planned fires,exact,https://lod.nal.usda.gov/nalt/20525,prescribed burning,absent,,,AGROVOC
+pression pollutions,fr,1,absent,,,absent,,,absent,,,
+prevalence,en,1,partiel,http://aims.fao.org/aos/agrovoc/c_6aad056f,prevalence of undernourishment,exact,https://lod.nal.usda.gov/nalt/34043,prevalence,absent,,,NALT
+private forest,en,1,variante,http://aims.fao.org/aos/agrovoc/c_1882e93f,private forests,exact,https://lod.nal.usda.gov/nalt/41232,private forestry,absent,,,NALT
+private land,en,1,exact,http://aims.fao.org/aos/agrovoc/c_1cb048e2,private land,exact,https://lod.nal.usda.gov/nalt/28609,private lands,absent,,,AGROVOC
+probability density function,en,1,exact,http://aims.fao.org/aos/agrovoc/c_d85836d0,probability density function,absent,,,absent,,,AGROVOC
+production cost,en,1,variante,http://aims.fao.org/aos/agrovoc/c_6202,production costs,variante,https://lod.nal.usda.gov/nalt/29564,production costs,absent,,,AGROVOC
+productivité,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_6210,productivité,absent,,,absent,,,AGROVOC
+produits forestiers non ligneux,fr,1,absent,,,absent,,,absent,,,
+projets,fr,1,variante,http://aims.fao.org/aos/agrovoc/c_330903,projet,absent,,,absent,,,AGROVOC
+protected area,en,1,variante,http://aims.fao.org/aos/agrovoc/c_37952,protected areas,exact,https://lod.nal.usda.gov/nalt/28595,conservation areas,absent,,,NALT
+proteins,en,1,exact,http://aims.fao.org/aos/agrovoc/c_6259,proteins,exact,https://lod.nal.usda.gov/nalt/876,proteins,absent,,,AGROVOC
+pruning,en,1,exact,http://aims.fao.org/aos/agrovoc/c_6274,pruning,exact,https://lod.nal.usda.gov/nalt/32141,pruning,absent,,,AGROVOC
+publications,fr,1,variante,http://aims.fao.org/aos/agrovoc/c_1329377502888,publication,absent,,,absent,,,AGROVOC
+puccinia arachidis,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_27323,Puccinia arachidis,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_333523,Puccinia arachidis,AGROVOC
+purple blotch,en,1,absent,,,absent,,,absent,,,
+pyod,indetermine,1,absent,,,partiel,https://lod.nal.usda.gov/nalt/60609,pyoderma,absent,,,NALT
+pyrethroid–pyrrole,en,1,absent,,,absent,,,absent,,,
+q1 genotype,indetermine,1,absent,,,absent,,,absent,,,
+q3 genotype,indetermine,1,absent,,,absent,,,absent,,,
+rainfall forecast,en,1,absent,,,absent,,,absent,,,
+rainfall intensity,en,1,exact,http://aims.fao.org/aos/agrovoc/c_744abfdc,rainfall intensity,exact,https://lod.nal.usda.gov/nalt/46374,rain intensity,absent,,,AGROVOC
+rainy season onset and cessation,en,1,absent,,,absent,,,absent,,,
+rainyseason,en,1,absent,,,absent,,,absent,,,
+rangelands governance,en,1,absent,,,absent,,,absent,,,
+rats,fr,1,variante,http://aims.fao.org/aos/agrovoc/c_6464,rat,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_10116,Rattus norvegicus,NCBITaxon
+reclassification,fr,1,absent,,,absent,,,absent,,,
+relation longueur-poids,fr,1,absent,,,absent,,,absent,,,
+remote sensing,en,1,exact,http://aims.fao.org/aos/agrovoc/c_6498,remote sensing,exact,https://lod.nal.usda.gov/nalt/35112,remote sensing,absent,,,AGROVOC
+rendement,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_8488,rendement,absent,,,absent,,,AGROVOC
+repellent,indetermine,1,exact,http://aims.fao.org/aos/agrovoc/c_6506,repellents,variante,https://lod.nal.usda.gov/nalt/249,repellents,absent,,,AGROVOC
+représentations sociales,fr,1,absent,,,absent,,,absent,,,
+resistance mechanism,en,1,variante,http://aims.fao.org/aos/agrovoc/c_35269,defence mechanisms,variante,https://lod.nal.usda.gov/nalt/10180,resistance mechanisms,absent,,,AGROVOC
+restauration,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_98fb7e17,restauration,absent,,,absent,,,AGROVOC
+restrictive irrigation,en,1,absent,,,absent,,,absent,,,
+rice ecology,en,1,absent,,,absent,,,absent,,,
+riskijero ekiti,fr,1,absent,,,absent,,,absent,,,
+riz,en,1,partiel,http://aims.fao.org/aos/agrovoc/c_1358514952646,Rize Province,absent,,,absent,,,AGROVOC
+rock outcrop,en,1,absent,,,absent,,,absent,,,
+root system,en,1,variante,http://aims.fao.org/aos/agrovoc/c_16034,root systems,exact,https://lod.nal.usda.gov/nalt/40078,root systems,absent,,,NALT
+roselle seeds,en,1,absent,,,absent,,,absent,,,
+runoff potential,en,1,absent,,,absent,,,absent,,,
+russula,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_26665,Russula,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_5402,Russula,AGROVOC
+rust,en,1,variante,http://aims.fao.org/aos/agrovoc/c_6710,rusts,partiel,https://lod.nal.usda.gov/nalt/41793,rust diseases,variante,http://purl.obolibrary.org/obo/NCBITaxon_5258,Pucciniales,AGROVOC
+réactifs antisérum,fr,1,absent,,,absent,,,absent,,,
+régénération,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_6486,régénération,absent,,,absent,,,AGROVOC
+réo,fr,1,partiel,http://aims.fao.org/aos/agrovoc/c_fe4405ae,infection par le réovirus,absent,,,absent,,,AGROVOC
+réservoir,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_25699,réservoir,absent,,,absent,,,AGROVOC
+réservoir de samandeni,fr,1,absent,,,absent,,,absent,,,
+sahelian climate,en,1,absent,,,absent,,,absent,,,
+sahelian paradox,fr,1,absent,,,absent,,,absent,,,
+saisonnalité hydrologique,fr,1,absent,,,absent,,,absent,,,
+salivary peptides,en,1,absent,,,absent,,,absent,,,
+samandeni reservoir,fr,1,absent,,,absent,,,absent,,,
+sandy soil low water content phase change non-equilibrium film flow hydraulic conductivity,en,1,absent,,,absent,,,absent,,,
+sarcocephalus latifolius,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/283716,Sarcocephalus latifolius,exact,http://purl.obolibrary.org/obo/NCBITaxon_43573,Sarcocephalus latifolius,NALT
+sarotherodon galilaeus,en,1,exact,http://aims.fao.org/aos/agrovoc/c_43567,Sarotherodon galilaeus,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_8144,Sarotherodon galilaeus,AGROVOC
+sars-cov-2 antibodies,en,1,absent,,,absent,,,absent,,,
+satellite remote sensing,en,1,absent,,,absent,,,absent,,,
+satellites,fr,1,variante,http://aims.fao.org/aos/agrovoc/c_14093,satellite,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_12877,unclassified satellites,NCBITaxon
+savane soudanienne,fr,1,absent,,,absent,,,absent,,,
+scarabaeidae,en,1,exact,http://aims.fao.org/aos/agrovoc/c_30124,Scarabaeidae,exact,https://lod.nal.usda.gov/nalt/4328,Scarabaeidae,exact,http://purl.obolibrary.org/obo/NCBITaxon_7055,Scarabaeidae,AGROVOC
+schistosomiase urinaire,fr,1,absent,,,absent,,,absent,,,
+scs-cn model,en,1,absent,,,absent,,,absent,,,
+sdgs,en,1,exact,http://aims.fao.org/aos/agrovoc/c_013b16cd,Sustainable Development Goals,absent,,,absent,,,AGROVOC
+seaweeds,en,1,exact,http://aims.fao.org/aos/agrovoc/c_14154,seaweeds,exact,https://lod.nal.usda.gov/nalt/6347,macroalgae,absent,,,AGROVOC
+secteur sud-soudanien,fr,1,absent,,,absent,,,absent,,,
+sediments granulometry,en,1,absent,,,absent,,,absent,,,
+seed cake,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/55750,oilseed cakes,absent,,,NALT
+seed oi,en,1,partiel,http://aims.fao.org/aos/agrovoc/c_565dc43d,seed oils,partiel,https://lod.nal.usda.gov/nalt/14237,seed oils,absent,,,AGROVOC
+seed oil,en,1,variante,http://aims.fao.org/aos/agrovoc/c_565dc43d,seed oils,exact,https://lod.nal.usda.gov/nalt/14237,seed oils,absent,,,NALT
+seeds food,en,1,absent,,,absent,,,absent,,,
+selection signature,en,1,variante,http://aims.fao.org/aos/agrovoc/c_f56517b0,selection signatures,absent,,,absent,,,AGROVOC
+semi-arid area,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/26894,semiarid zones,absent,,,NALT
+senna obtusifolia,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_37719,Senna obtusifolia,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_346985,Senna obtusifolia,AGROVOC
+sensibilité,fr,1,partiel,http://aims.fao.org/aos/agrovoc/c_9994,tolérance au froid,absent,,,absent,,,AGROVOC
+sensitivity,en,1,absent,,,partiel,https://lod.nal.usda.gov/nalt/45188,herbicide resistance,absent,,,NALT
+sensory quality,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/40505,sensory properties,absent,,,NALT
+sentinel 1–2 parkland,en,1,absent,,,absent,,,absent,,,
+sequencing,en,1,absent,,,partiel,https://lod.nal.usda.gov/nalt/7775,sequence analysis,absent,,,NALT
+seroprevalence,fr,1,absent,,,absent,,,absent,,,
+shallow groundwater recharge,en,1,absent,,,absent,,,absent,,,
+shap analysis,en,1,absent,,,absent,,,absent,,,
+shea tree,en,1,exact,http://aims.fao.org/aos/agrovoc/c_15235,Vitellaria paradoxa,exact,https://lod.nal.usda.gov/nalt/62986,Vitellaria paradoxa,exact,http://purl.obolibrary.org/obo/NCBITaxon_292385,Vitellaria paradoxa,AGROVOC
+shea tree population,en,1,absent,,,absent,,,absent,,,
+sickle cell disease,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/42621,sickle cell anemia,absent,,,NALT
+sickness,en,1,partiel,http://aims.fao.org/aos/agrovoc/c_28697,sickness benefits,absent,,,absent,,,AGROVOC
+sickness. definitions,en,1,absent,,,absent,,,absent,,,
+slaughterhouse by-products,en,1,exact,http://aims.fao.org/aos/agrovoc/c_7,abattoir by-products,absent,,,absent,,,AGROVOC
+smartphone,indetermine,1,exact,http://aims.fao.org/aos/agrovoc/c_e17b3b2b,smartphones,exact,https://lod.nal.usda.gov/nalt/304814,mobile telephones,absent,,,AGROVOC
+snps,fr,1,absent,,,absent,,,absent,,,
+socio demographic,en,1,absent,,,absent,,,absent,,,
+soil parameters,en,1,absent,,,absent,,,absent,,,
+soil spatial heterogeneity,en,1,absent,,,absent,,,absent,,,
+soil type,en,1,variante,http://aims.fao.org/aos/agrovoc/c_7204,soil types,exact,https://lod.nal.usda.gov/nalt/10094,soil types,absent,,,NALT
+soil types,en,1,exact,http://aims.fao.org/aos/agrovoc/c_7204,soil types,exact,https://lod.nal.usda.gov/nalt/10094,soil types,absent,,,AGROVOC
+soils layers,en,1,absent,,,absent,,,absent,,,
+sol non-saturé,fr,1,absent,,,absent,,,absent,,,
+solid-state fermentation,fr,1,absent,,,absent,,,absent,,,
+sols,fr,1,variante,http://aims.fao.org/aos/agrovoc/c_7156,sol,absent,,,absent,,,AGROVOC
+sols de bas-fond,fr,1,absent,,,absent,,,absent,,,
+solute and water management,en,1,absent,,,absent,,,absent,,,
+sorgho,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_435824c5,sorgho,absent,,,absent,,,AGROVOC
+sorghu m bicolor,en,1,absent,,,absent,,,absent,,,
+sorghum midge,latin,1,absent,,,exact,https://lod.nal.usda.gov/nalt/76663,Contarinia sorghicola,absent,,,NALT
+sorghum variety,latin,1,absent,,,absent,,,absent,,,
+soumbala,fr,1,absent,,,absent,,,absent,,,
+sources azotées,fr,1,absent,,,absent,,,absent,,,
+sourou,fr,1,absent,,,absent,,,absent,,,
+soybean,en,1,variante,http://aims.fao.org/aos/agrovoc/c_14477,soybeans,exact,https://lod.nal.usda.gov/nalt/43259,soybeans,exact,http://purl.obolibrary.org/obo/NCBITaxon_3847,Glycine max,NALT
+spatial analysis,en,1,exact,http://aims.fao.org/aos/agrovoc/c_40da9d3b,spatial analysis,absent,,,absent,,,AGROVOC
+specific combining ability,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/60717,specific combining ability,absent,,,NALT
+specific primers,en,1,absent,,,absent,,,absent,,,
+spei,sigle,1,exact,http://aims.fao.org/aos/agrovoc/c_bb3a1c89,Standardized Precipitation and Evapotranspiration Index,absent,,,absent,,,AGROVOC
+spermophagusniger,en,1,absent,,,absent,,,absent,,,
+spodoptera frugiperda,latin,1,exact,http://aims.fao.org/aos/agrovoc/c_25452,Spodoptera frugiperda,exact,https://lod.nal.usda.gov/nalt/39372,Spodoptera frugiperda,exact,http://purl.obolibrary.org/obo/NCBITaxon_7108,Spodoptera frugiperda,AGROVOC
+spotlight data,en,1,absent,,,absent,,,absent,,,
+spread,en,1,partiel,http://aims.fao.org/aos/agrovoc/c_28582,spreadability,partiel,https://lod.nal.usda.gov/nalt/34056,disease transmission,absent,,,AGROVOC
+spsmv-1,en,1,absent,,,absent,,,absent,,,
+ssp scenarios,en,1,absent,,,absent,,,absent,,,
+stable isotopes (δ18o and δd,en,1,variante,http://aims.fao.org/aos/agrovoc/c_3e21c332,stable isotopes,variante,https://lod.nal.usda.gov/nalt/47905,stable isotopes,absent,,,AGROVOC
+stabling,en,1,exact,http://aims.fao.org/aos/agrovoc/c_25809,stabling,absent,,,absent,,,AGROVOC
+starch,en,1,exact,http://aims.fao.org/aos/agrovoc/c_7369,starch,exact,https://lod.nal.usda.gov/nalt/8242,starch,absent,,,AGROVOC
+stenotrophomonas pictorum comb. nov,indetermine,1,absent,,,absent,,,absent,,,
+sterculia setigera,indetermine,1,absent,,,exact,https://lod.nal.usda.gov/nalt/253325,Sterculia setigera,exact,http://purl.obolibrary.org/obo/NCBITaxon_3884334,Sterculia setigera,NALT
+stock,en,1,variante,http://aims.fao.org/aos/agrovoc/c_28772,stocks,partiel,https://lod.nal.usda.gov/nalt/19591,Matthiola,absent,,,AGROVOC
+stock status,en,1,absent,,,absent,,,absent,,,
+stone rows,en,1,absent,,,absent,,,absent,,,
+stone-rows,en,1,absent,,,absent,,,absent,,,
+structural attributes,en,1,absent,,,absent,,,absent,,,
+subachronic toxicity,en,1,absent,,,absent,,,absent,,,
+subsistence agriculture,fr,1,absent,,,absent,,,absent,,,
+sud soudaniens,fr,1,absent,,,absent,,,absent,,,
+sudano sahelian,en,1,partiel,http://aims.fao.org/aos/agrovoc/c_32605,Sudano Sahelian Region,absent,,,absent,,,AGROVOC
+sunlight attenuation,en,1,absent,,,absent,,,absent,,,
+support vector machine,en,1,variante,http://aims.fao.org/aos/agrovoc/c_7ae1c8a6,support vector machines,exact,https://lod.nal.usda.gov/nalt/238094,support vector machines,absent,,,NALT
+surface feature,en,1,absent,,,absent,,,absent,,,
+survival,en,1,exact,http://aims.fao.org/aos/agrovoc/c_7538,survival,partiel,https://lod.nal.usda.gov/nalt/191816,survival rate,absent,,,AGROVOC
+sus scrofa domesticus · cadaver decomposition · cadaver-associated insects · seasonal diversity · climatic variations · trophic groups,latin,1,absent,,,absent,,,absent,,,
+sustainable development,en,1,exact,http://aims.fao.org/aos/agrovoc/c_35332,sustainable development,exact,https://lod.nal.usda.gov/nalt/47915,sustainable development,absent,,,AGROVOC
+sustainable development goals,en,1,exact,http://aims.fao.org/aos/agrovoc/c_013b16cd,Sustainable Development Goals,absent,,,absent,,,AGROVOC
+sustainable land management,en,1,exact,http://aims.fao.org/aos/agrovoc/c_36580,sustainable land management,exact,https://lod.nal.usda.gov/nalt/208415,sustainable land management,absent,,,AGROVOC
+sustainable management,en,1,absent,,,absent,,,absent,,,
+swat,sigle,1,partiel,http://aims.fao.org/aos/agrovoc/c_8400,windrowers,partiel,https://lod.nal.usda.gov/nalt/46385,Soil and Water Assessment Tool model,absent,,,AGROVOC
+swat model,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/46385,Soil and Water Assessment Tool model,absent,,,NALT
+symptoms,en,1,exact,http://aims.fao.org/aos/agrovoc/c_7566,symptoms,partiel,https://lod.nal.usda.gov/nalt/156,signs and symptoms (animals and humans),absent,,,AGROVOC
+syngas,en,1,exact,http://aims.fao.org/aos/agrovoc/c_be83d79a,synthesis gases,exact,https://lod.nal.usda.gov/nalt/238554,synthesis gas,absent,,,AGROVOC
+système de culture,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_1971,système de culture,absent,,,absent,,,AGROVOC
+séquestration de carbone,fr,1,absent,,,absent,,,absent,,,
+sésame,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_14216,sésame,absent,,,absent,,,AGROVOC
+t.evansi,en,1,absent,,,absent,,,absent,,,
+tamarindus indica,latin,1,exact,http://aims.fao.org/aos/agrovoc/c_7596,Tamarindus indica,exact,https://lod.nal.usda.gov/nalt/65441,Tamarindus indica,exact,http://purl.obolibrary.org/obo/NCBITaxon_58860,Tamarindus indica,AGROVOC
+taro,indetermine,1,exact,http://aims.fao.org/aos/agrovoc/c_14791,taro,exact,https://lod.nal.usda.gov/nalt/27989,taro,exact,http://purl.obolibrary.org/obo/NCBITaxon_4460,Colocasia esculenta,AGROVOC
+tchad,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_1487,Tchad,absent,,,absent,,,AGROVOC
+température,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_7657,température,absent,,,absent,,,AGROVOC
+teneur en eau,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_4886,teneur en eau,absent,,,absent,,,AGROVOC
+termite nests,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/47383,termite mounds,absent,,,NALT
+termites,fr,1,variante,http://aims.fao.org/aos/agrovoc/c_b8039965,termite,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_1912919,Termitoidae,NCBITaxon
+tetra-primer arms-pcr,en,1,absent,,,absent,,,absent,,,
+texas,en,1,exact,http://aims.fao.org/aos/agrovoc/c_7694,Texas,exact,https://lod.nal.usda.gov/nalt/63653,Texas,absent,,,AGROVOC
+thrips,en,1,partiel,http://aims.fao.org/aos/agrovoc/c_7740,Thrips (genus),variante,https://lod.nal.usda.gov/nalt/4581,Thysanoptera,exact,http://purl.obolibrary.org/obo/NCBITaxon_45057,Thrips,NCBITaxon
+thérapeutiques,fr,1,variante,http://aims.fao.org/aos/agrovoc/c_7715,thérapeutique,absent,,,absent,,,AGROVOC
+tolerance,en,1,exact,http://aims.fao.org/aos/agrovoc/c_37740,tolerance,partiel,https://lod.nal.usda.gov/nalt/136,cold tolerance,absent,,,AGROVOC
+tomate,indetermine,1,exact,http://aims.fao.org/aos/agrovoc/c_7805,tomatoes,variante,https://lod.nal.usda.gov/nalt/50832,tomatoes,absent,,,AGROVOC
+tomato red spider mite,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/65646,Tetranychus evansi,absent,,,NALT
+tomato varieties,en,1,absent,,,absent,,,absent,,,
+topographie,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_7815,topographie,absent,,,absent,,,AGROVOC
+torreya grandis nut protein,en,1,absent,,,absent,,,absent,,,
+tougou watershed,en,1,absent,,,absent,,,absent,,,
+trait preference breeding,en,1,absent,,,absent,,,absent,,,
+traitements,fr,1,variante,http://aims.fao.org/aos/agrovoc/c_6195,traitement,absent,,,absent,,,AGROVOC
+tree planting,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/58546,planting,absent,,,NALT
+triacylglycerols,en,1,exact,http://aims.fao.org/aos/agrovoc/c_14992,triglycerides,exact,https://lod.nal.usda.gov/nalt/3995,triacylglycerols,absent,,,AGROVOC
+triterpènes,fr,1,absent,,,absent,,,absent,,,
+trypanosoma brucei,indetermine,1,exact,http://aims.fao.org/aos/agrovoc/c_27400,Trypanosoma brucei,exact,https://lod.nal.usda.gov/nalt/66529,Trypanosoma brucei,exact,http://purl.obolibrary.org/obo/NCBITaxon_5691,Trypanosoma brucei,AGROVOC
+trypanosome prevalence,en,1,absent,,,absent,,,absent,,,
+trypanosome resistance,en,1,absent,,,absent,,,absent,,,
+tsetse fly,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/43140,Glossina,exact,http://purl.obolibrary.org/obo/NCBITaxon_7393,Glossina <genus>,NALT
+tuber yield,en,1,absent,,,absent,,,absent,,,
+two-level model (tlm,en,1,absent,,,absent,,,absent,,,
+tylenchorhynchus,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_31022,Tylenchorhynchus,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_288494,Tylenchorhynchus,AGROVOC
+typologie agraire,fr,1,absent,,,absent,,,absent,,,
+uniformity coefficient,en,1,absent,,,absent,,,absent,,,
+urban,en,1,partiel,http://aims.fao.org/aos/agrovoc/c_35707,urban agriculture,partiel,https://lod.nal.usda.gov/nalt/185778,urban agriculture,absent,,,AGROVOC
+urban ecosystems,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/26402,urban areas,absent,,,NALT
+urban malaria,indetermine,1,absent,,,absent,,,absent,,,
+urbanarea,en,1,absent,,,absent,,,absent,,,
+v1016i,sigle,1,absent,,,absent,,,absent,,,
+variabilité,fr,1,partiel,http://aims.fao.org/aos/agrovoc/c_45796fbf,variabilité du climat,absent,,,absent,,,AGROVOC
+varietal selection,en,1,absent,,,absent,,,absent,,,
+variétés,fr,1,variante,http://aims.fao.org/aos/agrovoc/c_8157,variété,absent,,,absent,,,AGROVOC
+variétés résistantes,fr,1,absent,,,absent,,,absent,,,
+vegetable crop protection,en,1,absent,,,absent,,,absent,,,
+vegetable crops,en,1,exact,http://aims.fao.org/aos/agrovoc/c_8165,vegetable crops,exact,https://lod.nal.usda.gov/nalt/27793,vegetable crops,absent,,,AGROVOC
+vegetable farming,en,1,absent,,,absent,,,absent,,,
+vegetables,en,1,exact,http://aims.fao.org/aos/agrovoc/c_8174,vegetables,exact,https://lod.nal.usda.gov/nalt/12570,vegetables,absent,,,AGROVOC
+vegetation height,en,1,absent,,,absent,,,absent,,,
+vegetation types,en,1,exact,http://aims.fao.org/aos/agrovoc/c_8176,vegetation,exact,https://lod.nal.usda.gov/nalt/7025,vegetation types,absent,,,AGROVOC
+vegetative growth,en,1,absent,,,exact,https://lod.nal.usda.gov/nalt/58562,vegetative growth,absent,,,NALT
+vigna unguiculata,latin,1,exact,http://aims.fao.org/aos/agrovoc/c_8247,Vigna unguiculata,exact,https://lod.nal.usda.gov/nalt/67111,Vigna unguiculata,exact,http://purl.obolibrary.org/obo/NCBITaxon_3917,Vigna unguiculata,AGROVOC
+vigna unguiculata (l,latin,1,variante,http://aims.fao.org/aos/agrovoc/c_8247,Vigna unguiculata,variante,https://lod.nal.usda.gov/nalt/67111,Vigna unguiculata,variante,http://purl.obolibrary.org/obo/NCBITaxon_3917,Vigna unguiculata,AGROVOC
+viral diseases,en,1,exact,http://aims.fao.org/aos/agrovoc/c_8260,viroses,partiel,https://lod.nal.usda.gov/nalt/4876,viral diseases of animals and humans,absent,,,AGROVOC
+virus epidemiology,en,1,absent,,,absent,,,absent,,,
+virus-derived dna (vdna,en,1,absent,,,absent,,,absent,,,
+vitellaria paradoxa,latin,1,exact,http://aims.fao.org/aos/agrovoc/c_15235,Vitellaria paradoxa,exact,https://lod.nal.usda.gov/nalt/62986,Vitellaria paradoxa,exact,http://purl.obolibrary.org/obo/NCBITaxon_292385,Vitellaria paradoxa,AGROVOC
+vitex doniana sweet,en,1,absent,,,absent,,,absent,,,
+w national park,en,1,absent,,,absent,,,absent,,,
+warehouse,en,1,variante,http://aims.fao.org/aos/agrovoc/c_7434,storehouses,variante,https://lod.nal.usda.gov/nalt/242940,warehouses,absent,,,AGROVOC
+waste stabilization pond,en,1,absent,,,absent,,,absent,,,
+water application,en,1,absent,,,absent,,,absent,,,
+water deficit,en,1,absent,,,partiel,https://lod.nal.usda.gov/nalt/1733,water stress,absent,,,NALT
+water dynamics,en,1,absent,,,absent,,,absent,,,
+water harvesting techniques,en,1,absent,,,absent,,,absent,,,
+water resource,en,1,variante,http://aims.fao.org/aos/agrovoc/c_8325,water resources,variante,https://lod.nal.usda.gov/nalt/11570,water resources,absent,,,AGROVOC
+water scarcity,en,1,exact,http://aims.fao.org/aos/agrovoc/c_1a8094a9,water scarcity,exact,https://lod.nal.usda.gov/nalt/206521,water shortages,absent,,,AGROVOC
+water source partitioning,en,1,absent,,,absent,,,absent,,,
+water stress,en,1,exact,http://aims.fao.org/aos/agrovoc/c_fd772562,water stress,exact,https://lod.nal.usda.gov/nalt/1733,water stress,absent,,,AGROVOC
+water west africa,en,1,absent,,,absent,,,absent,,,
+wood ash,en,1,exact,http://aims.fao.org/aos/agrovoc/c_dccb5b08,wood ash,exact,https://lod.nal.usda.gov/nalt/12904,wood ash,absent,,,AGROVOC
+xanthomonas citri pv. vignicola,latin,1,absent,,,absent,,,exact,http://purl.obolibrary.org/obo/NCBITaxon_473426,Xanthomonas citri pv. vignicola,NCBITaxon
+xanthomonas citris pv. mangiferaeindicae,latin,1,absent,,,absent,,,absent,,,
+yamtenga,fr,1,absent,,,absent,,,absent,,,
+yeast glucan,en,1,absent,,,absent,,,absent,,,
+yield loss,en,1,partiel,http://aims.fao.org/aos/agrovoc/c_330605,yield losses,absent,,,absent,,,AGROVOC
+zamne,en,1,absent,,,absent,,,absent,,,
+zaï,fr,1,partiel,http://aims.fao.org/aos/agrovoc/c_8500,République démocratique du Congo,absent,,,absent,,,AGROVOC
+zea mays,latin,1,exact,http://aims.fao.org/aos/agrovoc/c_8504,Zea mays,exact,https://lod.nal.usda.gov/nalt/29137,Zea mays,exact,http://purl.obolibrary.org/obo/NCBITaxon_4577,Zea mays,AGROVOC
+zika,en,1,partiel,http://aims.fao.org/aos/agrovoc/c_14f7cb01,Zika virus,partiel,https://lod.nal.usda.gov/nalt/154660,Zika virus,absent,,,AGROVOC
+zone semi-aride,indetermine,1,exact,http://aims.fao.org/aos/agrovoc/c_6963,semi-arid zones,absent,,,absent,,,AGROVOC
+zooplancton,fr,1,exact,http://aims.fao.org/aos/agrovoc/c_15490,zooplancton,absent,,,absent,,,AGROVOC
+écologie rizicole,fr,1,absent,,,absent,,,absent,,,
+élèves,fr,1,variante,http://aims.fao.org/aos/agrovoc/c_7473,élève,absent,,,absent,,,AGROVOC
+évolution temporelle,fr,1,absent,,,absent,,,absent,,,
