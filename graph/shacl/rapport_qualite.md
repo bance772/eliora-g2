@@ -48,16 +48,16 @@ publiée.
 | VOC1 | I | vocabulaires reconnus pour les métadonnées | ✅ | Dublin Core, VANN, SKOS |
 | VOC2 | I | réutilise des vocabulaires établis | ✅ | imports FaBiO, Dublin Core, FOAF, ORG, SKOS, PROV-O |
 | DOC1 | R | documentation HTML | 🟡 | générée avec WIDOCO, pas encore en ligne |
-| OM2 | R | métadonnées recommandées | 🟡 | dates, contributeur, langue ; manquent mots-clés et éditeur |
-| OM3 | R | métadonnées détaillées | ❌ | pas de citation, d'éditeur, de statut, de logo |
+| OM2 | R | métadonnées recommandées | ✅ | dates, contributeur, langue, éditeur, mots-clés (`schema:keywords`), description fr et en *(ajoutés le 22/11, v0.1)* |
+| OM3 | R | métadonnées détaillées | 🟡 | citation (`dcterms:bibliographicCitation`), éditeur, statut (`bibo:status` draft) ajoutés ; manque un logo |
 | OM4.1 | R | licence disponible | ✅ | CC BY 4.0 |
 | OM4.2 | R | licence résolvable | ✅ | URL Creative Commons |
 | OM5.1 | R | provenance de base | ✅ | créateur, contributeur, date de création |
-| OM5.2 | R | provenance détaillée | 🟡 | date de modification ; manquent éditeur et version précédente |
+| OM5.2 | R | provenance détaillée | 🟡 | date de modification, éditeur ; pas de version précédente (v0.1 est la première) |
 | VOC3 | R | tous les termes ont un libellé | ✅ | `rdfs:label` fr et en pour les 7 termes `progres:` |
 | VOC4 | R | tous les termes ont une définition | ✅ | `skos:definition` pour les 7 termes `progres:` |
 
-**Bilan : 13 tests satisfaits, 3 partiellement, 8 non satisfaits sur 24.** Les critères liés au
+**Bilan : 14 tests satisfaits, 3 partiellement, 7 non satisfaits sur 24** (13, 3 et 8 avant l'ajout des métadonnées du 22/11). Les critères liés au
 *contenu* de l'ontologie (métadonnées, licence, libellés, définitions, réutilisation) sont presque
 tous remplis. Les échecs portent sur la **publication** : l'ontologie n'est pas encore en ligne à
 une adresse persistante, ni enregistrée dans un registre.
@@ -71,9 +71,9 @@ une adresse persistante, ni enregistrée dans un registre.
    qui servent le HTML aux navigateurs et le RDF aux machines (CN1, DOC1, FIND_3_BIS).
 3. **Enregistrement** : déclarer le préfixe sur prefix.cc et soumettre l'ontologie à LOV ou à
    AgroPortal (FIND2, FIND3).
-4. **Métadonnées complémentaires** : ajouter l'éditeur (UJKZ), des mots-clés, une citation
-   recommandée (`dcterms:bibliographicCitation`), le statut et, à partir de la v0.2, la version
-   précédente (`owl:priorVersion`) (OM2, OM3, OM5.2).
+4. **Métadonnées complémentaires** : ✅ fait le 22/11 (éditeur, mots-clés, citation recommandée,
+   statut, description en anglais). Reste : un logo, et à partir de la v0.2, la version précédente
+   (`owl:priorVersion`) (OM3, OM5.2).
 5. **Données** : proposer à ProGRES un vocabulaire contrôlé à la saisie (autocomplétion AGROVOC) et
    des champs obligatoires, pour réduire les 25 fiches sans mot-clé et les erreurs de saisie
    repérées par SHACL.

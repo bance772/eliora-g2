@@ -11,6 +11,8 @@
 @prefix org:     <http://www.w3.org/ns/org#> .
 @prefix prov:    <http://www.w3.org/ns/prov#> .
 @prefix fabio:   <http://purl.org/spar/fabio/> .
+@prefix schema:  <https://schema.org/> .
+@prefix bibo:    <http://purl.org/ontology/bibo/> .
 
 # =============================================================================
 #  ÉLIORA - Ontologie d'application du groupe G2 (Agriculture et environnement)
@@ -55,11 +57,21 @@
 l'Université Joseph KI-ZERBO dans le domaine agriculture et environnement, leurs sujets
 alignés sur des référentiels internationaux (AGROVOC, NALT, NCBI Taxonomy) et la
 provenance de ces alignements. Construite par réutilisation (FaBiO, Dublin Core, FOAF,
-W3C ORG, SKOS, PROV-O)."""@fr ;
+W3C ORG, SKOS, PROV-O)."""@fr ,
+        """Application ontology describing the ProGRES publications of Université Joseph
+KI-ZERBO in agriculture and environment, their subjects aligned with international
+vocabularies (AGROVOC, NALT, NCBI Taxonomy) and the provenance of these alignments.
+Built by reuse (FaBiO, Dublin Core, FOAF, W3C ORG, SKOS, PROV-O)."""@en ;
     dcterms:creator "Groupe G2 ÉLIORA, Master 2 ILSII, Université Joseph KI-ZERBO" ;
     dcterms:contributor "Dr Wend-Panga Régis Cédric (encadrement)" ;
     dcterms:created "2026-11-21"^^xsd:date ;
-    dcterms:modified "2026-11-21"^^xsd:date ;
+    dcterms:modified "2026-11-22"^^xsd:date ;
+    dcterms:publisher "Université Joseph KI-ZERBO (UJKZ), Ouagadougou, Burkina Faso" ;
+    schema:keywords "agriculture"@en , "environment"@en , "research information"@en ,
+                    "scholarly publications"@en , "vocabulary alignment"@en , "AGROVOC"@en ,
+                    "FAIR"@en , "Burkina Faso"@en ;
+    dcterms:bibliographicCitation "Groupe G2 ÉLIORA (2026). Ontologie d'application ÉLIORA - Agriculture et environnement (G2), version 0.1. Master 2 ILSII, Université Joseph KI-ZERBO. https://github.com/bance772/eliora-g2" ;
+    bibo:status <http://purl.org/ontology/bibo/status/draft> ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:language <http://lexvo.org/id/iso639-3/fra> , <http://lexvo.org/id/iso639-3/eng> ;
     vann:preferredNamespacePrefix "g2" ;
