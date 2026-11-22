@@ -1,0 +1,105 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://eliora.ujkz.bf/data/g2/pub/G2-094",
+  "url": "https://www.progres.ujkz.gov.bf/publications/7038/details",
+  "headline": "Effects of Agro-Ecological Practices on the Productivity of Orange-Fleshed Sweet Potato (Ipomoea batatas (L.) ",
+  "name": "Effects of Agro-Ecological Practices on the Productivity of Orange-Fleshed Sweet Potato (Ipomoea batatas (L.) Lam) and Soil Fertility in the Sudano-Sahelian Zone of Burkina Faso",
+  "abstract": "This study consisted to evaluate the effects of ecological practices on the yield performance of the JEWEL of orange fleshed sweet potato (Ipomoea batatas (L.) Lam). The study was conducted in a Sudano-Sahelian cropping system (Lantargou, eastern region of Burkina Faso). Agro-ecological practices consisted of the inputs of 3.20 t/ha of compost + 2.45 t/ha of wood ash (CO + WA); 4.90 t/ha of wood ash (WA); 6.40 t/ha of compost (CO) were compared to control with no inputs (T0). Each treatment was repeated four times. The crop management consisted of plowing, harrowing, raising of ridges with 40 cm height, burying of treatments, transplanting of cuttings, two weeding's, and using of biopesticide called PIOL for crop protection. Composite soil samples per treatment were also collected at tuber harvest and analyzed to determine the effects of treatments on residual soil fertility. Results showed that the plant heights and diameters under the CO were significantly (P",
+  "datePublished": "2023",
+  "genre": "Agriculture, sylviculture et pêche",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.4236/as.2023.1412105"
+  },
+  "sameAs": "https://doi.org/10.4236/as.2023.1412105",
+  "isPartOf": {
+    "@type": "Periodical",
+    "name": "Agricultural Sciences"
+  },
+  "author": [
+    {
+      "@type": "Person",
+      "identifier": "AUT-0067"
+    },
+    {
+      "@type": "Person",
+      "identifier": "AUT-0071"
+    }
+  ],
+  "sourceOrganization": {
+    "@type": "CollegeOrUniversity",
+    "name": "Université Joseph KI-ZERBO",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Ouagadougou",
+      "addressCountry": "BF"
+    }
+  },
+  "keywords": [
+    "orange-fleshed sweet potato",
+    "compost",
+    "wood ash",
+    "vegetative growth",
+    "yield"
+  ],
+  "about": [
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://aims.fao.org/aos/agrovoc/c_8c81ebbc",
+      "name": "orange-fleshed sweet potatoes",
+      "termCode": "c_8c81ebbc",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "AGROVOC",
+        "url": "https://agrovoc.fao.org"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://aims.fao.org/aos/agrovoc/c_1795",
+      "name": "composts",
+      "termCode": "c_1795",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "AGROVOC",
+        "url": "https://agrovoc.fao.org"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://aims.fao.org/aos/agrovoc/c_dccb5b08",
+      "name": "wood ash",
+      "termCode": "c_dccb5b08",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "AGROVOC",
+        "url": "https://agrovoc.fao.org"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://lod.nal.usda.gov/nalt/58562",
+      "name": "vegetative growth",
+      "termCode": "58562",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "NAL Thesaurus",
+        "url": "https://lod.nal.usda.gov/nalt"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://aims.fao.org/aos/agrovoc/c_8488",
+      "name": "yields",
+      "termCode": "c_8488",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "AGROVOC",
+        "url": "https://agrovoc.fao.org"
+      }
+    }
+  ],
+  "isAccessibleForFree": true
+}

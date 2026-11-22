@@ -1,0 +1,117 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://eliora.ujkz.bf/data/g2/pub/G2-170",
+  "url": "https://www.progres.ujkz.gov.bf/publications/12953/details",
+  "headline": "Inventory and Impact of Insects on Post-harvest Bulb Onions (Allium cepa) in Burkina Faso",
+  "name": "Inventory and Impact of Insects on Post-harvest Bulb Onions (Allium cepa) in Burkina Faso",
+  "abstract": "Onions are one of the most important vegetable crops in Burkina Faso. However, onion producers report significant economic losses during storage, which limits year-round availability. To investigate the cause of these losses, this study aimed to identify the insects associated with onion bulbs in on-farm storage warehouses. The study was carried out in the Central Plateau Region in 4 storage warehouses. The insects were collected using yellow sticky traps and a random sample of 200 bulbs was taken from each warehouse to assess damage. A total of 11 insect species from to 10 families and 4 orders were identified. The most prevalent species were Agrotis ipsilon (Hufnagel 1766) (3077 individuals collected), followed by Delia antiqua (Meigen 1826) (2132 individuals) and Lyctocoris sp. (Hahn 1836) (138 individuals). Rotten bulbs accounted for the greatest losses, with 23.34%, 21.34%, 11.17% and 7.99% losses in Loumbila, Koassanga, Ziniaré and Poedogo, respectively. The overall loss rate was 22.84% and 30.34% in stores infested with A. ipsilon and D. antiqua, respectively. This study is the first in Burkina Faso to report the presence of insect pests in onion storage, and it deserves particular attention. These results constitute an essential step toward the developing of an appropriate control strategy to manage these insects in warehouses.",
+  "datePublished": "2025",
+  "genre": "Entomologie",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.17957/ijab/15.2444"
+  },
+  "sameAs": "https://doi.org/10.17957/ijab/15.2444",
+  "isPartOf": {
+    "@type": "Periodical",
+    "name": "INTERNATIONAL JOURNAL OF AGRICULTURE & BIOLOGY"
+  },
+  "author": [
+    {
+      "@type": "Person",
+      "identifier": "AUT-0076"
+    },
+    {
+      "@type": "Person",
+      "identifier": "AUT-0075"
+    }
+  ],
+  "sourceOrganization": {
+    "@type": "CollegeOrUniversity",
+    "name": "Université Joseph KI-ZERBO",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Ouagadougou",
+      "addressCountry": "BF"
+    }
+  },
+  "keywords": [
+    "onion",
+    "post-harvest loss",
+    "insect pests",
+    "agrotis ipsilon",
+    "delia antiqua",
+    "warehouse"
+  ],
+  "about": [
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://aims.fao.org/aos/agrovoc/c_12934",
+      "name": "onions",
+      "termCode": "c_12934",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "AGROVOC",
+        "url": "https://agrovoc.fao.org"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://lod.nal.usda.gov/nalt/59358",
+      "name": "postharvest losses",
+      "termCode": "59358",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "NAL Thesaurus",
+        "url": "https://lod.nal.usda.gov/nalt"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://aims.fao.org/aos/agrovoc/c_5729",
+      "name": "pest insects",
+      "termCode": "c_5729",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "AGROVOC",
+        "url": "https://agrovoc.fao.org"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://aims.fao.org/aos/agrovoc/c_30244",
+      "name": "Agrotis ipsilon",
+      "termCode": "c_30244",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "AGROVOC",
+        "url": "https://agrovoc.fao.org"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://aims.fao.org/aos/agrovoc/c_30436",
+      "name": "Delia antiqua",
+      "termCode": "c_30436",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "AGROVOC",
+        "url": "https://agrovoc.fao.org"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://aims.fao.org/aos/agrovoc/c_7434",
+      "name": "storehouses",
+      "termCode": "c_7434",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "AGROVOC",
+        "url": "https://agrovoc.fao.org"
+      }
+    }
+  ],
+  "isAccessibleForFree": true
+}

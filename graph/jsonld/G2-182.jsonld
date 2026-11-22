@@ -1,0 +1,105 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://eliora.ujkz.bf/data/g2/pub/G2-182",
+  "url": "https://www.progres.ujkz.gov.bf/publications/2223/details",
+  "headline": "Biocontrol of rust and leaf spots diseases of peanut using culture filtrates of Akanthomyces lecanii in natura",
+  "name": "Biocontrol of rust and leaf spots diseases of peanut using culture filtrates of Akanthomyces lecanii in natural conditions in Burkina Faso",
+  "abstract": "Leaf spots and rust are the most destructive diseases of peanut in Tropical Africa, but it has shown that Akanthomyces lecanii is known as hyperparasite of rust and leaf spots fungi. Previous studies have investigated on the use of conidia of A. lecanii in biocontrol of these diseases. However, the conidia are influenced by temperature and relative humidity, which could result in low efficiency of biocontrol agents in natural conditions. The use of secondary metabolites could help to fight against the plant diseases in natural conditions. Thus, we sprayed peanut plants with culture filtrates from 21-day-old cultures of two strains of A. lecanii grown in potato dextrose broth, to assess their efficiency against leaf spots and rust diseases in natural conditions. A susceptible variety “SH470P” and a moderately susceptible variety “PC79-79” of peanut to rust and leaf spots diseases were used. Our findings revealed that A. lecanii culture filtrates have significantly reduced the severity of rust and leaf spots diseases in &amp;amp;amp;quot;SH470P&amp;amp;amp;quot; only. In &amp;amp;amp;quot;SH470P&amp;amp;amp;quot;, the lowest severity of leaf spots in 2020 (59.26%) and 2021 (48.10%) were recorded in plots sprayed with culture filtrates of A. lecanii. The lowest severity of rust (29.60%) was recorded in the plots sprayed with the A. lecanii culture filtrates in 2021 in &amp;amp;amp;quot;SH470P&amp;amp;amp;quot;. From our findings, the use of A. lecanii culture filtrates is a promising alternative in the control of peanut rust and leaf spots. But, further studies are required to determine the effective doses and active secondary metabolites against these diseases.",
+  "datePublished": "2023",
+  "genre": "Phytopathologie",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.21474/ijar01/16384"
+  },
+  "sameAs": "https://doi.org/10.21474/ijar01/16384",
+  "isPartOf": {
+    "@type": "Periodical",
+    "name": "International Journal of Advanced Research"
+  },
+  "author": [
+    {
+      "@type": "Person",
+      "identifier": "AUT-0087"
+    },
+    {
+      "@type": "Person",
+      "identifier": "AUT-0088"
+    }
+  ],
+  "sourceOrganization": {
+    "@type": "CollegeOrUniversity",
+    "name": "Université Joseph KI-ZERBO",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Ouagadougou",
+      "addressCountry": "BF"
+    }
+  },
+  "keywords": [
+    "biological control",
+    "filtrate",
+    "leaf spot",
+    "peanut",
+    "rust"
+  ],
+  "about": [
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://aims.fao.org/aos/agrovoc/c_918",
+      "name": "biological control",
+      "termCode": "c_918",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "AGROVOC",
+        "url": "https://agrovoc.fao.org"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://lod.nal.usda.gov/nalt/229",
+      "name": "filtrates",
+      "termCode": "229",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "NAL Thesaurus",
+        "url": "https://lod.nal.usda.gov/nalt"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://aims.fao.org/aos/agrovoc/c_12119",
+      "name": "leaf spots",
+      "termCode": "c_12119",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "AGROVOC",
+        "url": "https://agrovoc.fao.org"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://aims.fao.org/aos/agrovoc/c_11368",
+      "name": "groundnuts",
+      "termCode": "c_11368",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "AGROVOC",
+        "url": "https://agrovoc.fao.org"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://aims.fao.org/aos/agrovoc/c_6710",
+      "name": "rusts",
+      "termCode": "c_6710",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "AGROVOC",
+        "url": "https://agrovoc.fao.org"
+      }
+    }
+  ],
+  "isAccessibleForFree": true
+}

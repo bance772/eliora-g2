@@ -1,0 +1,107 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://eliora.ujkz.bf/data/g2/pub/G2-299",
+  "url": "https://www.progres.ujkz.gov.bf/publications/14559/details",
+  "headline": "Connectivity between pastoral zones and protected areas: an opportunity to enhance rangeland forage supply in ",
+  "name": "Connectivity between pastoral zones and protected areas: an opportunity to enhance rangeland forage supply in West Africa",
+  "abstract": "Extensive livestock farming plays an important socioeconomic role in the Sahel region but remains vulnerable due to the scarcity of forage resources. This study investigated how connectivity between a managed pastoral zone and a protected area contributes to enhancing forage resource availability and rangeland quality. Methods: A stratified sampling design was adopted to assess floristic diversity, forage productivity, and rangeland quality in two land-use types, notably a protected area and a pastoral zone that includes young and old fallows, in Burkina Faso. To assess species forage values, interviews and field observations were used. Floristic diversity was similar between the pastoral zone and the protected area (p > 0.05) due to the homogenization of herbaceous vegetation structure and composition in the two land-use types. The two connected landuse types were dominated by the Poaceae family, followed by Fabaceae, when therophytes and hemicryptophytes were the dominant life forms. These features reflect herbaceous vegetation that is well adapted to climatic disturbances and agropastoral pressures. The high forage productivity in the pastoral zone (2104.65 ± 1767.75 kg DM ha-¹) was similar to that of the connected protected area (2499.50 ± 1036.46 kg DM ha-¹). This productivity relies on annual grasses and legumes in young fallows of the pastoral zone, and a combination of annual and perennial grasses in the protected area. The resulting complementarity ensures a diversified and resilient forage base that supports extensive livestock systems. Connectivity promotes the dominance of high pastoral value species in rangelands, while the protected area serves as a refuge for valuable forage species sensitive to agropastoral disturbances. Ecological connectivity between the pastoral zone and the protected area sustains grazing systems in the rangelands and ensures the sustainable use of forage resources. The establishment of a buffer zone between these two land uses would enhance their sustainability.",
+  "datePublished": "2026",
+  "genre": "Environnement",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.19182/remvt.37896"
+  },
+  "sameAs": "https://doi.org/10.19182/remvt.37896",
+  "isPartOf": {
+    "@type": "Periodical",
+    "name": "Revue d'élevage et de médecine vétérinaire des pays tropicaux"
+  },
+  "author": [
+    {
+      "@type": "Person",
+      "identifier": "AUT-0048"
+    },
+    {
+      "@type": "Person",
+      "identifier": "AUT-0065"
+    }
+  ],
+  "sourceOrganization": {
+    "@type": "CollegeOrUniversity",
+    "name": "Université Joseph KI-ZERBO",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Ouagadougou",
+      "addressCountry": "BF"
+    }
+  },
+  "keywords": [
+    "nature reserves",
+    "botanical composition",
+    "species diversity",
+    "forage yield",
+    "rangelands governance",
+    "livestock feeding",
+    "burkina faso"
+  ],
+  "about": [
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://aims.fao.org/aos/agrovoc/c_16141",
+      "name": "nature reserves",
+      "termCode": "c_16141",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "AGROVOC",
+        "url": "https://agrovoc.fao.org"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://aims.fao.org/aos/agrovoc/c_15945",
+      "name": "botanical composition",
+      "termCode": "c_15945",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "AGROVOC",
+        "url": "https://agrovoc.fao.org"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://aims.fao.org/aos/agrovoc/c_00ba8c53",
+      "name": "species diversity",
+      "termCode": "c_00ba8c53",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "AGROVOC",
+        "url": "https://agrovoc.fao.org"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://aims.fao.org/aos/agrovoc/c_15adb263",
+      "name": "forage yield",
+      "termCode": "c_15adb263",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "AGROVOC",
+        "url": "https://agrovoc.fao.org"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://aims.fao.org/aos/agrovoc/c_03db719d",
+      "name": "livestock feeding",
+      "termCode": "c_03db719d",
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "name": "AGROVOC",
+        "url": "https://agrovoc.fao.org"
+      }
+    }
+  ],
+  "isAccessibleForFree": true
+}
