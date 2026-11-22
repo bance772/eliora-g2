@@ -1,0 +1,2 @@
+id_publication,champ,valeur_source,valeur_corrigee,justification
+G2-016,annee,0202,2022,"ProGRES affiche « 0202 » (erreur de saisie, détectée par SHACL) ; la revue indique PLoS ONE 17 (12), volume publié en 2022 ; DOI 10.1371/journal.pone.0278712"

@@ -100,6 +100,7 @@ def main():
     p.add_argument("--alignements", default="thesaurus/alignements/alignements_auto.csv")
     p.add_argument("--thesaurus", default="thesaurus/thesaurus_g2_v0.1.ttl")
     p.add_argument("--odd", default="data/correspondances/odd_regles.csv")
+    p.add_argument("--corrections", default="data/correspondances/corrections_manuelles.csv")
     p.add_argument("--sortie", default="graph/donnees_g2.ttl")
     args = p.parse_args()
 
@@ -130,6 +131,15 @@ def main():
     g.add((sch_disc, SKOS.prefLabel, Literal("Disciplines ProGRES (à aligner sur OECD FORD par le groupe transversal)", lang="fr")))
 
     corpus = lire_csv(args.corpus)
+    # Corrections manuelles documentées (erreurs de la source détectées par SHACL) :
+    # la donnée brute n'est jamais modifiée, la correction est appliquée ici et tracée.
+    n_corr = 0
+    if Path(args.corrections).exists():
+        for c in csv.DictReader(open(args.corrections, encoding="utf-8")):
+            masque = corpus["id_publication"] == c["id_publication"]
+            if masque.any() and c["champ"] in corpus.columns:
+                corpus.loc[masque, c["champ"]] = c["valeur_corrigee"]
+                n_corr += 1
     pm = lire_csv(args.motscles)
     al = lire_csv(args.alignements) if Path(args.alignements).exists() else pd.DataFrame()
 
@@ -271,6 +281,7 @@ def main():
     g.serialize(args.sortie, format="turtle")
     print(f"Graphe écrit : {args.sortie}")
     print(f"  {len(g)} triplets ; {len(corpus)} publications ; {len(deja)} mots-clés distincts ;")
+    print(f"  {n_corr} correction(s) manuelle(s) appliquée(s) ({args.corrections}) ;")
     print(f"  {n_fusion} variantes de ponctuation fusionnées (skos:altLabel) ;")
     print(f"  {n_align} alignements automatiques ; {n_voc} liens vers le thésaurus G2 ; "
           f"{len(disc_uri)} disciplines ; {len(revue_uri)} revues ; {len(lieu_uri)} lieux")

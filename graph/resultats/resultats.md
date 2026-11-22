@@ -1,6 +1,6 @@
 # Étape 6 - Résultats des requêtes SPARQL (questions de compétence)
 
-*Graphe interrogé : graph/donnees_g2.ttl, graph/referentiels_extraits.ttl, thesaurus\thesaurus_g2_v0.1.ttl (25026 triplets). Généré par `scripts/etape6_requetes.py`.*
+*Graphe interrogé : graph/donnees_g2.ttl, graph/referentiels_extraits.ttl, thesaurus\thesaurus_g2_v0.1.ttl (25027 triplets). Généré par `scripts/etape6_requetes.py`.*
 
 ## QC01_publications_annee_discipline
 
@@ -150,7 +150,7 @@ Requête : `graph/sparql/QC08_couverture_par_langue.rq` · 4 lignes · résultat
 
 **QC9 - Quels mots-clés ne sont couverts par aucun référentiel international,**
 
-Requête : `graph/sparql/QC09_motscles_non_couverts.rq` · 409 lignes · résultat complet : `graph/resultats/QC09_motscles_non_couverts.csv`
+Requête : `graph/sparql/QC09_motscles_non_couverts.rq` · 407 lignes · résultat complet : `graph/resultats/QC09_motscles_non_couverts.csv`
 
 | motcle | frequence | conceptG2 |
 |---|---|---|
@@ -159,11 +159,11 @@ Requête : `graph/sparql/QC09_motscles_non_couverts.rq` · 409 lignes · résult
 | agroforestry parklands | 2 |  |
 | biogenic structures | 2 |  |
 | cercosporidum personatum | 2 | cercosporiose tardive |
-| insecticide treated nets | 2 |  |
 | insecticide-treated nets | 2 |  |
 | meteorological drought | 2 |  |
 | molecular diagnosis | 2 |  |
 | nitrogen availability | 2 |  |
+| physicochemical quality | 2 |  |
 
 ## QC10_objectifs_developpement_durable
 
