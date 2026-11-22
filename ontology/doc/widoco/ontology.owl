@@ -27,21 +27,36 @@
         <owl:imports rdf:resource="http://www.w3.org/ns/prov-o"/>
         <owl:imports rdf:resource="http://www.w3.org/ns/org#"/>
         <owl:imports rdf:resource="http://xmlns.com/foaf/0.1/"/>
+        <terms:bibliographicCitation>Groupe G2 ÉLIORA (2026). Ontologie d&apos;application ÉLIORA - Agriculture et environnement (G2), version 0.1. Master 2 ILSII, Université Joseph KI-ZERBO. https://github.com/bance772/eliora-g2</terms:bibliographicCitation>
         <terms:contributor>Dr Wend-Panga Régis Cédric (encadrement)</terms:contributor>
         <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-21</terms:created>
         <terms:creator>Groupe G2 ÉLIORA, Master 2 ILSII, Université Joseph KI-ZERBO</terms:creator>
+        <terms:description xml:lang="en">Application ontology describing the ProGRES publications of Université Joseph
+KI-ZERBO in agriculture and environment, their subjects aligned with international
+vocabularies (AGROVOC, NALT, NCBI Taxonomy) and the provenance of these alignments.
+Built by reuse (FaBiO, Dublin Core, FOAF, W3C ORG, SKOS, PROV-O).</terms:description>
         <terms:description xml:lang="fr">Ontologie d&apos;application décrivant les publications ProGRES de
 l&apos;Université Joseph KI-ZERBO dans le domaine agriculture et environnement, leurs sujets
 alignés sur des référentiels internationaux (AGROVOC, NALT, NCBI Taxonomy) et la
 provenance de ces alignements. Construite par réutilisation (FaBiO, Dublin Core, FOAF,
 W3C ORG, SKOS, PROV-O).</terms:description>
-        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-21</terms:modified>
+        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-22</terms:modified>
+        <terms:publisher>Université Joseph KI-ZERBO (UJKZ), Ouagadougou, Burkina Faso</terms:publisher>
         <terms:title xml:lang="en">ELIORA application ontology - Agriculture and environment (G2)</terms:title>
         <terms:title xml:lang="fr">Ontologie d&apos;application ÉLIORA - Agriculture et environnement (G2)</terms:title>
+        <bibo:status rdf:resource="http://purl.org/ontology/bibo/status/draft"/>
         <vann:preferredNamespacePrefix>g2</vann:preferredNamespacePrefix>
         <vann:preferredNamespaceUri>https://eliora.ujkz.bf/ontology/g2#</vann:preferredNamespaceUri>
         <rdfs:comment xml:lang="fr">Itération 1 : structure des publications et provenance des alignements. Le module extrait de NCBI Taxonomy (ROBOT) est dans ontology/modules/.</rdfs:comment>
         <owl:versionInfo>0.1</owl:versionInfo>
+        <schema:keywords xml:lang="en">AGROVOC</schema:keywords>
+        <schema:keywords xml:lang="en">Burkina Faso</schema:keywords>
+        <schema:keywords xml:lang="en">FAIR</schema:keywords>
+        <schema:keywords xml:lang="en">agriculture</schema:keywords>
+        <schema:keywords xml:lang="en">environment</schema:keywords>
+        <schema:keywords xml:lang="en">research information</schema:keywords>
+        <schema:keywords xml:lang="en">scholarly publications</schema:keywords>
+        <schema:keywords xml:lang="en">vocabulary alignment</schema:keywords>
     </owl:Ontology>
     
 

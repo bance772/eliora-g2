@@ -2547,6 +2547,9 @@
 }, {
   "@id" : "https://eliora.ujkz.bf/ontology/g2",
   "@type" : [ "http://www.w3.org/2002/07/owl#Ontology", "http://www.w3.org/2002/07/owl#NamedIndividual" ],
+  "http://purl.org/dc/terms/bibliographicCitation" : [ {
+    "@value" : "Groupe G2 ÉLIORA (2026). Ontologie d'application ÉLIORA - Agriculture et environnement (G2), version 0.1. Master 2 ILSII, Université Joseph KI-ZERBO. https://github.com/bance772/eliora-g2"
+  } ],
   "http://purl.org/dc/terms/contributor" : [ {
     "@value" : "Dr Wend-Panga Régis Cédric (encadrement)"
   } ],
@@ -2558,6 +2561,9 @@
     "@value" : "Groupe G2 ÉLIORA, Master 2 ILSII, Université Joseph KI-ZERBO"
   } ],
   "http://purl.org/dc/terms/description" : [ {
+    "@language" : "en",
+    "@value" : "Application ontology describing the ProGRES publications of Université Joseph\nKI-ZERBO in agriculture and environment, their subjects aligned with international\nvocabularies (AGROVOC, NALT, NCBI Taxonomy) and the provenance of these alignments.\nBuilt by reuse (FaBiO, Dublin Core, FOAF, W3C ORG, SKOS, PROV-O)."
+  }, {
     "@language" : "fr",
     "@value" : "Ontologie d'application décrivant les publications ProGRES de\nl'Université Joseph KI-ZERBO dans le domaine agriculture et environnement, leurs sujets\nalignés sur des référentiels internationaux (AGROVOC, NALT, NCBI Taxonomy) et la\nprovenance de ces alignements. Construite par réutilisation (FaBiO, Dublin Core, FOAF,\nW3C ORG, SKOS, PROV-O)."
   } ],
@@ -2571,7 +2577,10 @@
   } ],
   "http://purl.org/dc/terms/modified" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
-    "@value" : "2026-11-21"
+    "@value" : "2026-11-22"
+  } ],
+  "http://purl.org/dc/terms/publisher" : [ {
+    "@value" : "Université Joseph KI-ZERBO (UJKZ), Ouagadougou, Burkina Faso"
   } ],
   "http://purl.org/dc/terms/title" : [ {
     "@language" : "en",
@@ -2579,6 +2588,9 @@
   }, {
     "@language" : "fr",
     "@value" : "Ontologie d'application ÉLIORA - Agriculture et environnement (G2)"
+  } ],
+  "http://purl.org/ontology/bibo/status" : [ {
+    "@id" : "http://purl.org/ontology/bibo/status/draft"
   } ],
   "http://purl.org/vocab/vann/preferredNamespacePrefix" : [ {
     "@value" : "g2"
@@ -2606,6 +2618,31 @@
   } ],
   "http://www.w3.org/2002/07/owl#versionInfo" : [ {
     "@value" : "0.1"
+  } ],
+  "https://schema.org/keywords" : [ {
+    "@language" : "en",
+    "@value" : "AGROVOC"
+  }, {
+    "@language" : "en",
+    "@value" : "Burkina Faso"
+  }, {
+    "@language" : "en",
+    "@value" : "FAIR"
+  }, {
+    "@language" : "en",
+    "@value" : "agriculture"
+  }, {
+    "@language" : "en",
+    "@value" : "environment"
+  }, {
+    "@language" : "en",
+    "@value" : "research information"
+  }, {
+    "@language" : "en",
+    "@value" : "scholarly publications"
+  }, {
+    "@language" : "en",
+    "@value" : "vocabulary alignment"
   } ]
 }, {
   "@id" : "https://eliora.ujkz.bf/ontology/progres#Alignement",

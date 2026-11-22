@@ -13,21 +13,36 @@
                                                   <http://www.w3.org/ns/prov-o> ,
                                                   <http://www.w3.org/ns/org#> ,
                                                   <http://xmlns.com/foaf/0.1/> ;
+                                      <http://purl.org/dc/terms/bibliographicCitation> "Groupe G2 ÉLIORA (2026). Ontologie d'application ÉLIORA - Agriculture et environnement (G2), version 0.1. Master 2 ILSII, Université Joseph KI-ZERBO. https://github.com/bance772/eliora-g2" ;
                                       <http://purl.org/dc/terms/contributor> "Dr Wend-Panga Régis Cédric (encadrement)" ;
                                       <http://purl.org/dc/terms/created> "2026-11-21"^^xsd:date ;
                                       <http://purl.org/dc/terms/creator> "Groupe G2 ÉLIORA, Master 2 ILSII, Université Joseph KI-ZERBO" ;
-                                      <http://purl.org/dc/terms/description> """Ontologie d'application décrivant les publications ProGRES de
+                                      <http://purl.org/dc/terms/description> """Application ontology describing the ProGRES publications of Université Joseph
+KI-ZERBO in agriculture and environment, their subjects aligned with international
+vocabularies (AGROVOC, NALT, NCBI Taxonomy) and the provenance of these alignments.
+Built by reuse (FaBiO, Dublin Core, FOAF, W3C ORG, SKOS, PROV-O)."""@en ,
+                                                                             """Ontologie d'application décrivant les publications ProGRES de
 l'Université Joseph KI-ZERBO dans le domaine agriculture et environnement, leurs sujets
 alignés sur des référentiels internationaux (AGROVOC, NALT, NCBI Taxonomy) et la
 provenance de ces alignements. Construite par réutilisation (FaBiO, Dublin Core, FOAF,
 W3C ORG, SKOS, PROV-O)."""@fr ;
-                                      <http://purl.org/dc/terms/modified> "2026-11-21"^^xsd:date ;
+                                      <http://purl.org/dc/terms/modified> "2026-11-22"^^xsd:date ;
+                                      <http://purl.org/dc/terms/publisher> "Université Joseph KI-ZERBO (UJKZ), Ouagadougou, Burkina Faso" ;
                                       <http://purl.org/dc/terms/title> "ELIORA application ontology - Agriculture and environment (G2)"@en ,
                                                                        "Ontologie d'application ÉLIORA - Agriculture et environnement (G2)"@fr ;
+                                      <http://purl.org/ontology/bibo/status> <http://purl.org/ontology/bibo/status/draft> ;
                                       <http://purl.org/vocab/vann/preferredNamespacePrefix> "g2" ;
                                       <http://purl.org/vocab/vann/preferredNamespaceUri> "https://eliora.ujkz.bf/ontology/g2#" ;
                                       rdfs:comment "Itération 1 : structure des publications et provenance des alignements. Le module extrait de NCBI Taxonomy (ROBOT) est dans ontology/modules/."@fr ;
-                                      owl:versionInfo "0.1" .
+                                      owl:versionInfo "0.1" ;
+                                      <https://schema.org/keywords> "AGROVOC"@en ,
+                                                                    "Burkina Faso"@en ,
+                                                                    "FAIR"@en ,
+                                                                    "agriculture"@en ,
+                                                                    "environment"@en ,
+                                                                    "research information"@en ,
+                                                                    "scholarly publications"@en ,
+                                                                    "vocabulary alignment"@en .
 
 #################################################################
 #    Annotation properties
