@@ -1,0 +1,14 @@
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix dc: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix : <> .
+<https://eliora.ujkz.bf/ontology/g2/0.1> a prov:Entity;
+	 dc:title "ELIORA application ontology - Agriculture and environment (G2)";
+	 prov:wasAttributedTo :agent0;
+	 prov:wasAttributedTo :agent1;
+	 prov:wasAttributedTo <https://github.com/dgarijo/Widoco/>,<http://www.essepuntato.it/lode/>;
+	 prov:specializationOf <https://eliora.ujkz.bf/ontology/g2#>;
+	 prov:wasGeneratedAt "2026-11-21";
+.
+:agent0 a prov:Agent; foaf:name "Groupe G2 ÉLIORA, Master 2 ILSII, Université Joseph KI-ZERBO".
+:agent1 a prov:Agent; foaf:name "Dr Wend-Panga Régis Cédric (encadrement)".
