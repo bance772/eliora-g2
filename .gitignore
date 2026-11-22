@@ -28,3 +28,8 @@ thesaurus/alignements/cache_api.json
 graph/cache_hierarchies.json
 
 widoco.jar
+
+thesaurus/alignements/cache_aide.json
+paper/*.aux
+paper/*.log
+paper/*.out
