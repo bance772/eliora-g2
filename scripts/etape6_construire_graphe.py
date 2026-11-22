@@ -136,14 +136,24 @@ def main():
     # ---------- Mots-clés ----------
     langue_mc = dict(zip(pm["mot_cle"], pm["langue"]))
     mc_uri = {}
+    deja = set()      # identifiants déjà créés : variantes de ponctuation fusionnées
+    n_fusion = 0
     for mc, lg in langue_mc.items():
         u = D["mc/" + slug(mc)]
         mc_uri[mc] = u
         if lg == "toponyme":
             continue
+        lit = Literal(mc, lang=TAGS[lg]) if lg in TAGS else Literal(mc)
+        if u in deja:
+            # « stone rows » / « stone-rows » : même concept ; le second devient un libellé
+            # alternatif (SKOS : un seul prefLabel par langue). Correction issue de SHACL.
+            g.add((u, SKOS.altLabel, lit))
+            n_fusion += 1
+            continue
+        deja.add(u)
         g.add((u, RDF.type, SKOS.Concept))
         g.add((u, SKOS.inScheme, sch_mc))
-        g.add((u, SKOS.prefLabel, Literal(mc, lang=TAGS[lg]) if lg in TAGS else Literal(mc)))
+        g.add((u, SKOS.prefLabel, lit))
         if lg in LANGUES:
             g.add((u, DCTERMS.language, LANGUES[lg]))
         else:
@@ -260,7 +270,8 @@ def main():
     Path(args.sortie).parent.mkdir(parents=True, exist_ok=True)
     g.serialize(args.sortie, format="turtle")
     print(f"Graphe écrit : {args.sortie}")
-    print(f"  {len(g)} triplets ; {len(corpus)} publications ; {sum(1 for l in langue_mc.values() if l != 'toponyme')} mots-clés ;")
+    print(f"  {len(g)} triplets ; {len(corpus)} publications ; {len(deja)} mots-clés distincts ;")
+    print(f"  {n_fusion} variantes de ponctuation fusionnées (skos:altLabel) ;")
     print(f"  {n_align} alignements automatiques ; {n_voc} liens vers le thésaurus G2 ; "
           f"{len(disc_uri)} disciplines ; {len(revue_uri)} revues ; {len(lieu_uri)} lieux")
 

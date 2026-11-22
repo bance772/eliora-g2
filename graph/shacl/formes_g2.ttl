@@ -1,0 +1,217 @@
+@prefix sh:      <http://www.w3.org/ns/shacl#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix foaf:    <http://xmlns.com/foaf/0.1/> .
+@prefix fabio:   <http://purl.org/spar/fabio/> .
+@prefix prism:   <http://prismstandard.org/namespaces/basic/2.0/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix progres: <https://eliora.ujkz.bf/ontology/progres#> .
+@prefix voc:     <https://eliora.ujkz.bf/vocab/agriculture-environnement/> .
+@prefix :        <https://eliora.ujkz.bf/shapes/g2#> .
+
+# =============================================================================
+#  ÉLIORA - Groupe G2 - Étape 7 : formes SHACL
+#  Validées avec pySHACL (scripts/etape7_shacl.py, option advanced pour les cibles
+#  SPARQL) sur graph/donnees_g2.ttl et le thésaurus G2.
+#
+#  Sévérités :
+#    sh:Violation : donnée incorrecte ou manquante, à corriger ;
+#    sh:Warning   : indicateur de qualité, dépend de la couverture des référentiels ;
+#    sh:Info      : simple signalement.
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# 1. Publications (les trois règles citées par l'énoncé, plus des contrôles de format)
+# -----------------------------------------------------------------------------
+:PublicationShape
+    a sh:NodeShape ;
+    rdfs:label "Publication ProGRES"@fr ;
+    sh:targetSubjectsOf fabio:hasDiscipline , dcterms:abstract ;
+    sh:targetClass fabio:JournalArticle , fabio:ConferencePaper , fabio:DoctoralThesis ,
+                   fabio:Preprint , fabio:Expression ;
+
+    # Règle 1 de l'énoncé : titre obligatoire (un seul)
+    sh:property [
+        sh:path dcterms:title ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:minLength 5 ;
+        sh:severity sh:Violation ;
+        sh:message "Une publication doit avoir exactement un titre (au moins 5 caractères)."@fr ;
+    ] ;
+
+    # Règle 2 de l'énoncé : au moins un sujet aligné sur un référentiel
+    # (mot-clé relié par skos:exactMatch à AGROVOC, NALT, NCBI Taxonomy ou au thésaurus G2)
+    sh:property [
+        sh:path dcterms:subject ;
+        sh:qualifiedValueShape [
+            sh:property [ sh:path skos:exactMatch ; sh:minCount 1 ] ;
+        ] ;
+        sh:qualifiedMinCount 1 ;
+        sh:severity sh:Warning ;
+        sh:message "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+    ] ;
+
+    # Règle 3 de l'énoncé : discipline issue du schéma des disciplines (une seule)
+    sh:property [
+        sh:path fabio:hasDiscipline ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:node :DisciplineShape ;
+        sh:severity sh:Violation ;
+        sh:message "Une publication doit avoir exactement une discipline, issue du schéma des disciplines ProGRES."@fr ;
+    ] ;
+
+    # Contrôles complémentaires
+    sh:property [
+        sh:path fabio:hasPublicationYear ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:datatype xsd:gYear ;
+        sh:severity sh:Violation ;
+        sh:message "Une publication doit avoir exactement une année de publication (xsd:gYear)."@fr ;
+    ] ;
+    sh:property [
+        sh:path dcterms:subject ;
+        # seuls les mots-clés du schéma G2 comptent (pas les ODD, aussi reliés par dcterms:subject)
+        sh:qualifiedValueShape [
+            sh:property [ sh:path skos:inScheme ;
+                          sh:hasValue <https://eliora.ujkz.bf/data/g2/schema-motscles-g2> ] ;
+        ] ;
+        sh:qualifiedMinCount 1 ;
+        sh:severity sh:Warning ;
+        sh:message "La publication n'a aucun mot-clé."@fr ;
+    ] ;
+    sh:property [
+        sh:path prism:doi ;
+        sh:maxCount 1 ;
+        sh:pattern "^10\\.\\d{4,9}/\\S+$" ;
+        sh:severity sh:Violation ;
+        sh:message "Le DOI doit être unique et de la forme 10.xxxx/..."@fr ;
+    ] ;
+    sh:property [
+        sh:path dcterms:creator ;
+        sh:class foaf:Person ;
+        sh:severity sh:Violation ;
+        sh:message "Un auteur doit être une foaf:Person."@fr ;
+    ] ;
+    sh:property [
+        sh:path dcterms:isPartOf ;
+        sh:maxCount 1 ;
+        sh:class fabio:Journal ;
+        sh:severity sh:Violation ;
+        sh:message "Une publication appartient au plus à une revue (fabio:Journal)."@fr ;
+    ] .
+
+:DisciplineShape
+    a sh:NodeShape ;
+    sh:property [
+        sh:path skos:inScheme ;
+        sh:hasValue <https://eliora.ujkz.bf/data/g2/schema-disciplines-progres> ;
+    ] ;
+    sh:property [
+        sh:path skos:prefLabel ;
+        sh:minCount 1 ;
+    ] .
+
+# -----------------------------------------------------------------------------
+# 2. Auteurs anonymisés : aucun nom ne doit figurer dans le graphe (règle de l'énoncé)
+# -----------------------------------------------------------------------------
+:AuteurShape
+    a sh:NodeShape ;
+    rdfs:label "Auteur anonymisé"@fr ;
+    sh:targetClass foaf:Person ;
+    sh:property [
+        sh:path dcterms:identifier ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:pattern "^(AUT|ETU-G2)-\\d+$" ;
+        sh:severity sh:Violation ;
+        sh:message "Un auteur est désigné uniquement par son identifiant anonyme AUT-xxxx."@fr ;
+    ] ;
+    sh:property [ sh:path foaf:name ; sh:maxCount 0 ; sh:severity sh:Violation ;
+                  sh:message "Donnée personnelle interdite : foaf:name."@fr ] ;
+    sh:property [ sh:path foaf:givenName ; sh:maxCount 0 ; sh:severity sh:Violation ;
+                  sh:message "Donnée personnelle interdite : foaf:givenName."@fr ] ;
+    sh:property [ sh:path foaf:familyName ; sh:maxCount 0 ; sh:severity sh:Violation ;
+                  sh:message "Donnée personnelle interdite : foaf:familyName."@fr ] ;
+    sh:property [ sh:path foaf:mbox ; sh:maxCount 0 ; sh:severity sh:Violation ;
+                  sh:message "Donnée personnelle interdite : courriel."@fr ] .
+
+# -----------------------------------------------------------------------------
+# 3. Mots-clés (concepts du schéma des mots-clés G2)
+# -----------------------------------------------------------------------------
+:MotCleShape
+    a sh:NodeShape ;
+    rdfs:label "Mot-clé ProGRES"@fr ;
+    sh:target [
+        a sh:SPARQLTarget ;
+        sh:select """
+            PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+            SELECT ?this WHERE { ?this skos:inScheme <https://eliora.ujkz.bf/data/g2/schema-motscles-g2> }
+        """ ;
+    ] ;
+    sh:targetObjectsOf progres:aPourMotCle ;
+    sh:property [
+        sh:path skos:prefLabel ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:severity sh:Violation ;
+        sh:message "Un mot-clé a exactement un libellé préféré."@fr ;
+    ] ;
+    sh:property [
+        sh:path skos:inScheme ;
+        sh:hasValue <https://eliora.ujkz.bf/data/g2/schema-motscles-g2> ;
+        sh:severity sh:Violation ;
+        sh:message "Un mot-clé appartient au schéma des mots-clés G2."@fr ;
+    ] .
+
+# -----------------------------------------------------------------------------
+# 4. Alignements (provenance PROV-O, valeurs contrôlées)
+# -----------------------------------------------------------------------------
+:AlignementShape
+    a sh:NodeShape ;
+    rdfs:label "Alignement"@fr ;
+    sh:targetClass progres:Alignement ;
+    sh:property [ sh:path progres:aPourMotCle ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:severity sh:Violation ; sh:message "Un alignement porte sur exactement un mot-clé."@fr ] ;
+    sh:property [ sh:path progres:aPourConceptCible ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ;
+                  sh:severity sh:Violation ; sh:message "Un alignement a exactement un concept cible (IRI)."@fr ] ;
+    sh:property [ sh:path progres:typeCorrespondance ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:in ( "exactMatch" "closeMatch" "broadMatch" "narrowMatch" ) ;
+                  sh:severity sh:Violation ; sh:message "Type de correspondance : exactMatch, closeMatch, broadMatch ou narrowMatch."@fr ] ;
+    sh:property [ sh:path progres:methodeAlignement ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:in ( "automatique" "manuelle" ) ;
+                  sh:severity sh:Violation ; sh:message "Méthode : automatique ou manuelle."@fr ] ;
+    sh:property [ sh:path progres:statutValidation ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:in ( "propose" "valide" "rejete" ) ;
+                  sh:severity sh:Violation ; sh:message "Statut : propose, valide ou rejete."@fr ] ;
+    sh:property [ sh:path prov:wasAttributedTo ; sh:minCount 1 ;
+                  sh:severity sh:Violation ; sh:message "Un alignement doit indiquer qui l'a produit (prov:wasAttributedTo)."@fr ] ;
+    sh:property [ sh:path prov:generatedAtTime ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:dateTime ;
+                  sh:severity sh:Violation ; sh:message "Un alignement doit être daté (prov:generatedAtTime, xsd:dateTime)."@fr ] .
+
+# -----------------------------------------------------------------------------
+# 5. Concepts du thésaurus G2 (libellés fr et en, définition, rattachement)
+# -----------------------------------------------------------------------------
+:ConceptThesaurusShape
+    a sh:NodeShape ;
+    rdfs:label "Concept du thésaurus G2"@fr ;
+    sh:target [
+        a sh:SPARQLTarget ;
+        sh:select """
+            PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+            SELECT ?this WHERE { ?this skos:inScheme <https://eliora.ujkz.bf/vocab/agriculture-environnement/schema> }
+        """ ;
+    ] ;
+    sh:property [ sh:path skos:prefLabel ; sh:uniqueLang true ; sh:languageIn ( "fr" "en" "mos" "dyu" "ff" ) ;
+                  sh:severity sh:Violation ; sh:message "Au plus un libellé préféré par langue (fr, en, mos, dyu, ff)."@fr ] ;
+    sh:property [ sh:path skos:prefLabel ; sh:qualifiedValueShape [ sh:languageIn ( "fr" ) ] ; sh:qualifiedMinCount 1 ;
+                  sh:severity sh:Violation ; sh:message "Libellé préféré en français obligatoire."@fr ] ;
+    sh:property [ sh:path skos:prefLabel ; sh:qualifiedValueShape [ sh:languageIn ( "en" ) ] ; sh:qualifiedMinCount 1 ;
+                  sh:severity sh:Violation ; sh:message "Libellé préféré en anglais obligatoire."@fr ] ;
+    sh:property [ sh:path skos:definition ; sh:minCount 1 ;
+                  sh:severity sh:Warning ; sh:message "Le concept devrait avoir une définition."@fr ] ;
+    sh:or (
+        [ sh:path skos:broader ; sh:minCount 1 ]
+        [ sh:path skos:topConceptOf ; sh:minCount 1 ]
+    ) ;
+    sh:message "Un concept doit être rattaché à un concept plus général (skos:broader) ou être un concept de tête."@fr .

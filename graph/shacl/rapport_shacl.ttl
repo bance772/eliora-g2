@@ -1,0 +1,529 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fabio: <http://purl.org/spar/fabio/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+[] a sh:ValidationReport ;
+    sh:conforms false ;
+    sh:result [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-071> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-015> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-185> ;
+            sh:resultMessage "La publication n'a aucun mot-clé."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b7 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-016> ;
+            sh:resultMessage "Une publication doit avoir exactement une année de publication (xsd:gYear)."@fr ;
+            sh:resultPath fabio:hasPublicationYear ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraintComponent sh:MinCountConstraintComponent ;
+            sh:sourceShape [ sh:datatype xsd:gYear ;
+                    sh:maxCount 1 ;
+                    sh:message "Une publication doit avoir exactement une année de publication (xsd:gYear)."@fr ;
+                    sh:minCount 1 ;
+                    sh:path fabio:hasPublicationYear ;
+                    sh:severity sh:Violation ] ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-063> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-110> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-276> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-186> ;
+            sh:resultMessage "La publication n'a aucun mot-clé."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b7 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-134> ;
+            sh:resultMessage "La publication n'a aucun mot-clé."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b7 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-096> ;
+            sh:resultMessage "La publication n'a aucun mot-clé."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b7 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-186> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-099> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-189> ;
+            sh:resultMessage "La publication n'a aucun mot-clé."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b7 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-082> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-187> ;
+            sh:resultMessage "La publication n'a aucun mot-clé."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b7 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-278> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-016> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-093> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-277> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-275> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-185> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-021> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-204> ;
+            sh:resultMessage "La publication n'a aucun mot-clé."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b7 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-081> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-097> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-129> ;
+            sh:resultMessage "La publication n'a aucun mot-clé."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b7 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-188> ;
+            sh:resultMessage "La publication n'a aucun mot-clé."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b7 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-123> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-018> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-138> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-105> ;
+            sh:resultMessage "La publication n'a aucun mot-clé."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b7 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-098> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-295> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-016> ;
+            sh:resultMessage "La publication n'a aucun mot-clé."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b7 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-249> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-019> ;
+            sh:resultMessage "La publication n'a aucun mot-clé."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b7 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-204> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-205> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-190> ;
+            sh:resultMessage "La publication n'a aucun mot-clé."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b7 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-081> ;
+            sh:resultMessage "La publication n'a aucun mot-clé."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b7 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-199> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-125> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-105> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-098> ;
+            sh:resultMessage "La publication n'a aucun mot-clé."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b7 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-189> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-288> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-019> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-129> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-205> ;
+            sh:resultMessage "La publication n'a aucun mot-clé."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b7 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-251> ;
+            sh:resultMessage "La publication n'a aucun mot-clé."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b7 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-275> ;
+            sh:resultMessage "La publication n'a aucun mot-clé."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b7 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-088> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-287> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-099> ;
+            sh:resultMessage "La publication n'a aucun mot-clé."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b7 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-018> ;
+            sh:resultMessage "La publication n'a aucun mot-clé."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b7 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-190> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-092> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-088> ;
+            sh:resultMessage "La publication n'a aucun mot-clé."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b7 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-134> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-096> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-203> ;
+            sh:resultMessage "La publication n'a aucun mot-clé."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b7 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-028> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-277> ;
+            sh:resultMessage "La publication n'a aucun mot-clé."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b7 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-172> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-251> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-188> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-187> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-208> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-097> ;
+            sh:resultMessage "La publication n'a aucun mot-clé."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b7 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-203> ;
+            sh:resultMessage "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b2 ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://eliora.ujkz.bf/data/g2/pub/G2-082> ;
+            sh:resultMessage "La publication n'a aucun mot-clé."@fr ;
+            sh:resultPath dcterms:subject ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraintComponent sh:QualifiedMinCountConstraintComponent ;
+            sh:sourceShape _:na2afc4934d9c4720af191a00cd1135c0b7 ] .
+
+_:N0611eefb65444387b2bd256e528e6445 sh:property [ sh:minCount 1 ;
+            sh:path skos:exactMatch ] .
+
+_:N419c9dcd4a48405fae81719c3add4e47 sh:property [ sh:hasValue <https://eliora.ujkz.bf/data/g2/schema-motscles-g2> ;
+            sh:path skos:inScheme ] .
+
+_:na2afc4934d9c4720af191a00cd1135c0b7 sh:message "La publication n'a aucun mot-clé."@fr ;
+    sh:path dcterms:subject ;
+    sh:qualifiedMinCount 1 ;
+    sh:qualifiedValueShape _:N419c9dcd4a48405fae81719c3add4e47 ;
+    sh:severity sh:Warning .
+
+_:na2afc4934d9c4720af191a00cd1135c0b2 sh:message "La publication n'a aucun mot-clé aligné sur un référentiel (AGROVOC, NALT, NCBI Taxonomy ou thésaurus G2)."@fr ;
+    sh:path dcterms:subject ;
+    sh:qualifiedMinCount 1 ;
+    sh:qualifiedValueShape _:N0611eefb65444387b2bd256e528e6445 ;
+    sh:severity sh:Warning .
+
