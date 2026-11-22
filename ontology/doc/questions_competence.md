@@ -17,7 +17,7 @@ Phytopathologie, Environnement.
 | QC4 | Quelles publications étudient des **pratiques de conservation des eaux et des sols** (zaï, demi-lune, cordons pierreux…) ? | Publication, Sujet local | Thésaurus G2 (concepts burkinabè absents des référentiels) |
 | QC5 | Quelles publications portent sur un **insecte vecteur ou ravageur** (moustiques *Aedes*, *Anopheles*, aleurode *Bemisia*…) **ou l'un de ses sous-taxons**, et sur quel thème (résistance aux insecticides, lutte biologique) ? | Publication, Sujet (organisme), Sujet (thème) | **Hiérarchie NCBI Taxonomy** (Culicidae, Insecta) et AGROVOC |
 | QC6 | Quels **terrains d'étude** (régions, provinces, communes du Burkina Faso) apparaissent dans les publications, et combien de fois ? | Publication, Lieu | GeoNames |
-| QC7 | Quels laboratoires ou UFR de l'UJKZ publient le plus sur un sujet donné, par exemple la fertilité des sols ? | Publication, Auteur (anonymisé), Laboratoire | W3C ORG, FOAF |
+| QC7 | Quels auteurs (anonymisés) publient le plus sur un sujet donné, par exemple les sols ? | Publication, Auteur (anonymisé) | FOAF |
 | QC8 | Quelle **part des mots-clés** du domaine est alignée sur AGROVOC, NALT ou NCBI Taxonomy, par langue du mot-clé (français / anglais) ? | Mot-clé, Alignement, Langue | AGROVOC, NALT, NCBI Taxonomy, Lexvo |
 | QC9 | Quels mots-clés **ne sont couverts par aucun référentiel international**, et quels concepts du thésaurus G2 les représentent ? | Mot-clé, Concept local | Thésaurus G2, AGROVOC |
 | QC10 | À quels **Objectifs de développement durable** (ODD 2, 13, 15…) se rattachent les publications du domaine ? | Publication, ODD | Vocabulaire ODD des Nations unies |
@@ -40,3 +40,8 @@ La QC5 portait d'abord sur les types de milieux (hiérarchie ENVO). Le corpus co
 peu de mots-clés de milieux et ENVO n'a pas été retenue à l'étape 2 ; la QC5 porte donc
 désormais sur les insectes vecteurs et ravageurs, thème dominant du corpus (*Aedes aegypti*,
 *Anopheles gambiae*, *Bemisia tabaci*, résistance aux insecticides).
+
+La QC7 portait d'abord sur les laboratoires. Les fiches ProGRES collectées n'indiquent pas le
+laboratoire des auteurs : la question porte donc sur les auteurs anonymisés (identifiants AUT-xxxx).
+La QC10 rattache les publications aux ODD par des règles lexicales sur les mots-clés et le titre
+(`data/correspondances/odd_regles.csv`), faute d'indexation ODD dans ProGRES.

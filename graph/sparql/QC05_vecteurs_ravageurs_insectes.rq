@@ -1,0 +1,26 @@
+# QC5 - Quelles publications portent sur un insecte vecteur ou ravageur (ou un de ses sous-taxons),
+# et sur quel thème (résistance, lutte) ? Exploite la HIÉRARCHIE NCBI Taxonomy.
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos:    <http://www.w3.org/2004/02/skos/core#>
+PREFIX rdfs:    <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX fabio:   <http://purl.org/spar/fabio/>
+PREFIX foaf:    <http://xmlns.com/foaf/0.1/>
+PREFIX progres: <https://eliora.ujkz.bf/ontology/progres#>
+PREFIX voc:     <https://eliora.ujkz.bf/vocab/agriculture-environnement/>
+PREFIX lexvo:   <http://lexvo.org/id/iso639-3/>
+
+SELECT ?insecte ?titre (GROUP_CONCAT(DISTINCT ?t; separator=", ") AS ?themes)
+WHERE {
+  ?insectes rdfs:label "Insecta" .
+  ?insectes ^rdfs:subClassOf* ?taxon .
+  ?pub dcterms:subject ?mc ; dcterms:title ?titre .
+  ?mc skos:prefLabel ?insecte ; skos:exactMatch ?taxon .
+  OPTIONAL {
+    ?pub dcterms:subject ?mc2 . ?mc2 skos:prefLabel ?theme .
+    FILTER(REGEX(STR(?theme), "resist|résist|control|lutte|insecticid|larvicid|repellent|biopesticid", "i"))
+  }
+  # COALESCE : évite l'erreur de rdflib quand aucun thème n'est associé
+  BIND(COALESCE(?theme, "") AS ?t)
+}
+GROUP BY ?insecte ?titre
+ORDER BY ?insecte

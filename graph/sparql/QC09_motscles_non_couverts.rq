@@ -1,0 +1,26 @@
+# QC9 - Quels mots-clés ne sont couverts par aucun référentiel international,
+# et lesquels sont représentés par un concept du thésaurus G2 ?
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos:    <http://www.w3.org/2004/02/skos/core#>
+PREFIX rdfs:    <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX fabio:   <http://purl.org/spar/fabio/>
+PREFIX foaf:    <http://xmlns.com/foaf/0.1/>
+PREFIX progres: <https://eliora.ujkz.bf/ontology/progres#>
+PREFIX voc:     <https://eliora.ujkz.bf/vocab/agriculture-environnement/>
+PREFIX lexvo:   <http://lexvo.org/id/iso639-3/>
+
+SELECT ?motcle ?frequence ?conceptG2
+WHERE {
+  {
+    SELECT ?mc (COUNT(DISTINCT ?pub) AS ?frequence)
+    WHERE { ?pub dcterms:subject ?mc . ?mc skos:inScheme <https://eliora.ujkz.bf/data/g2/schema-motscles-g2> . }
+    GROUP BY ?mc
+  }
+  ?mc skos:prefLabel ?motcle .
+  FILTER NOT EXISTS {
+    ?mc skos:exactMatch|skos:closeMatch ?x .
+    FILTER(STRSTARTS(STR(?x), "http://aims.fao.org/") || STRSTARTS(STR(?x), "https://lod.nal.usda.gov/") || STRSTARTS(STR(?x), "http://purl.obolibrary.org/"))
+  }
+  OPTIONAL { ?mc skos:exactMatch ?c . FILTER(STRSTARTS(STR(?c), STR(voc:))) ?c skos:prefLabel ?conceptG2 . FILTER(lang(?conceptG2) = "fr") }
+}
+ORDER BY DESC(?frequence) ?motcle

@@ -1,0 +1,19 @@
+# QC4 - Quelles publications étudient des pratiques de conservation des eaux et des sols
+# (zaï, cordons pierreux, haies mortes...) ? Exploite le THÉSAURUS G2.
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos:    <http://www.w3.org/2004/02/skos/core#>
+PREFIX rdfs:    <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX fabio:   <http://purl.org/spar/fabio/>
+PREFIX foaf:    <http://xmlns.com/foaf/0.1/>
+PREFIX progres: <https://eliora.ujkz.bf/ontology/progres#>
+PREFIX voc:     <https://eliora.ujkz.bf/vocab/agriculture-environnement/>
+PREFIX lexvo:   <http://lexvo.org/id/iso639-3/>
+
+SELECT ?pratique ?titre
+WHERE {
+  ?concept skos:broader voc:pratique-ces ; skos:prefLabel ?pratique .
+  FILTER(lang(?pratique) = "fr")
+  ?mc skos:exactMatch ?concept .
+  ?pub dcterms:subject ?mc ; dcterms:title ?titre .
+}
+ORDER BY ?pratique

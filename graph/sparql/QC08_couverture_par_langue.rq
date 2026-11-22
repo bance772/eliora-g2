@@ -1,0 +1,29 @@
+# QC8 - Quelle part des mots-clés est alignée sur AGROVOC, NALT ou NCBI Taxonomy,
+# selon la langue du mot-clé ? (alignements exacts ou variantes : skos:exactMatch)
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos:    <http://www.w3.org/2004/02/skos/core#>
+PREFIX rdfs:    <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX fabio:   <http://purl.org/spar/fabio/>
+PREFIX foaf:    <http://xmlns.com/foaf/0.1/>
+PREFIX progres: <https://eliora.ujkz.bf/ontology/progres#>
+PREFIX voc:     <https://eliora.ujkz.bf/vocab/agriculture-environnement/>
+PREFIX lexvo:   <http://lexvo.org/id/iso639-3/>
+
+SELECT ?langue (COUNT(DISTINCT ?mc) AS ?motscles)
+       (COUNT(DISTINCT ?mcAgrovoc) AS ?agrovoc)
+       (COUNT(DISTINCT ?mcNalt) AS ?nalt)
+       (COUNT(DISTINCT ?mcNcbi) AS ?ncbi)
+       (COUNT(DISTINCT ?mcCouvert) AS ?auMoinsUne)
+WHERE {
+  ?mc skos:inScheme <https://eliora.ujkz.bf/data/g2/schema-motscles-g2> .
+  OPTIONAL { ?mc dcterms:language ?l }
+  BIND(IF(BOUND(?l), REPLACE(STR(?l), "^.*/", ""), "autre") AS ?langue)
+  OPTIONAL { ?mc skos:exactMatch ?a . FILTER(STRSTARTS(STR(?a), "http://aims.fao.org/aos/agrovoc/")) BIND(?mc AS ?mcAgrovoc) }
+  OPTIONAL { ?mc skos:exactMatch ?n . FILTER(STRSTARTS(STR(?n), "https://lod.nal.usda.gov/nalt/")) BIND(?mc AS ?mcNalt) }
+  OPTIONAL { ?mc skos:exactMatch ?t . FILTER(STRSTARTS(STR(?t), "http://purl.obolibrary.org/obo/NCBITaxon_")) BIND(?mc AS ?mcNcbi) }
+  OPTIONAL { ?mc skos:exactMatch ?x .
+             FILTER(STRSTARTS(STR(?x), "http://aims.fao.org/") || STRSTARTS(STR(?x), "https://lod.nal.usda.gov/") || STRSTARTS(STR(?x), "http://purl.obolibrary.org/"))
+             BIND(?mc AS ?mcCouvert) }
+}
+GROUP BY ?langue
+ORDER BY DESC(?motscles)

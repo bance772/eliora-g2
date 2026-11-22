@@ -1,0 +1,19 @@
+# QC10 - À quels Objectifs de développement durable se rattachent les publications du domaine ?
+# (rattachement par règles lexicales : data/correspondances/odd_regles.csv)
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos:    <http://www.w3.org/2004/02/skos/core#>
+PREFIX rdfs:    <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX fabio:   <http://purl.org/spar/fabio/>
+PREFIX foaf:    <http://xmlns.com/foaf/0.1/>
+PREFIX progres: <https://eliora.ujkz.bf/ontology/progres#>
+PREFIX voc:     <https://eliora.ujkz.bf/vocab/agriculture-environnement/>
+PREFIX lexvo:   <http://lexvo.org/id/iso639-3/>
+
+SELECT ?odd (COUNT(DISTINCT ?pub) AS ?publications)
+WHERE {
+  ?pub dcterms:subject ?o .
+  FILTER(STRSTARTS(STR(?o), "http://metadata.un.org/sdg/"))
+  ?o skos:prefLabel ?odd .
+}
+GROUP BY ?odd
+ORDER BY DESC(?publications)
