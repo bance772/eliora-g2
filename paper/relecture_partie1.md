@@ -1,0 +1,13 @@
+# Relecture — Sections 1 à 3 (`article_eliora_g2.tex`)
+
+## Corrections effectuées (sans modification des chiffres)
+- **Introduction** : remplacement de « *dans* la plateforme » par « *sur* la plateforme », ajout de « *Ainsi,* » pour fluidifier l'enchaînement, formulation plus directe de « *Le présent travail traite le domaine...* » en « *Ce travail porte sur le domaine...* », et explicitation de « *Nos contributions sont les suivantes :* » ainsi que d'une syntaxe plus fluide pour la contribution (iv).
+- **Travaux connexes** : remplacement de « *constitue* » / « *annotateur de textes* » / « *sert à* » par des tournures plus précises (« *constitue* » conservé, « *annotateur sémantique* », « *sert à structurer* », « *modéliser* »).
+- **Données et méthode** : « *par un script* » précisé en « *à l'aide d'un script* », « *25 fiches* » écrit en lettres (« *Vingt-cinq fiches* »), « *catégories à part* » remplacé par « *catégories distinctes* », « *Sept candidats* » précisé en « *Sept ressources candidates* », et « *est jugé* / *est mesuré* » harmonisé en « *est évalué* / *est mesuré par le kappa de Cohen* ».
+
+## Remarques et points de vigilance (chiffres & cohérence)
+- **Chiffres conservés tels quels** : tous les nombres (`291`, `977`, `25 000`, `52,4 %`, `57,1 %`, `53,8 %`, `44,1 %`, `11 000`, `27`, `10`, `2 741`, `2 775`, `300`, `60`, `59`, `1 249`, `87,1 %`, `57,6 %`, `22,6 %`, `6,1 %`, `8,2 %`, `30`, `100`, `963`, `200`, `19 700`, `5 088`) ont été strictement préservés.
+- **Vérification de cohérence à surveiller** :
+  1. Le texte indique `25` publications/fiches sans mot-clé, et `977` mots-clés distincts au total, tandis que la section alignement mentionne `963` mots-clés non toponymiques (les toponymes représentent `8,2 %` des occurrences). Vérifier que la répartition des `977` mots-clés distincts entre toponymes et non-toponymes concorde avec le tableau de couverture (`n=247` français, `n=602` anglais, `n=57` latin).
+  2. Dans le Tableau 1 (`tab:choix`), vérifier la valeur `12 %` pour les mots-clés français aléatoires sur NCBI Taxonomy, GEMET et ENVO : un pourcentage exact sur un échantillon tiré au hasard de mots-clés français (ex. `1/8 = 12,5 %` arrondi ou `3/25 = 12 %`) correspond souvent à un sous-ensemble français plutôt qu'à un échantillon de `30` mots-clés français exacts.
+  3. La discipline citée en section 3.1 est « *Agriculture, sylviculture et pêche* », alors que le sujet du mini-projet mentionne « *Agriculture* » : garder la formulation exacte de votre inventaire ProGRES.
