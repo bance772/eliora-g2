@@ -14,31 +14,34 @@ cette couverture varie-t-elle selon le domaine et la langue ?
 
 ## Avancement
 
-| Étape | Livrable | Emplacement | État |
-|---|---|---|---|
-| 1. Analyser le corpus | corpus, statistiques, questions de compétence | `data/`, `ontology/doc/questions_competence.md` | ✅ 291 publications collectées sur ProGRES |
-| 2. Choisir les ressources | tableau comparatif, deux tests de couverture | `thesaurus/ressources/` | ✅ AGROVOC, NALT, NCBI Taxonomy |
-| 3. Ontologie d'application | OWL, modèle, réutilisations et ajouts | `ontology/` | ✅ v0.1, cohérente (HermiT), documentée (WIDOCO) |
-| 4. Thésaurus SKOS | 27 concepts locaux | `thesaurus/` | ✅ v0.1, contrôlé par Skosify ; validation VocBench à faire |
-| 5. Alignements | alignement automatique, couverture, précision sur 200 propositions | `thesaurus/alignements/` | ✅ précision 96,0 % (annotateur A) ; 2ᵉ annotateur et kappa à faire |
-| 6. Graphe RDF et SPARQL | graphe, hiérarchies extraites, 10 requêtes | `graph/` | ✅ 25 000 triplets, 10 questions résolues |
-| 7. Validation et qualité | SHACL, Skosify, FOOPS! | `graph/shacl/`, `thesaurus/` | ✅ graphe conforme (0 violation) ; FOOPS! à refaire |
-| 8. Publication | WIDOCO, JSON-LD, Skosmos | `ontology/doc/widoco/`, `graph/jsonld/`, `publication/skosmos/` | ✅ WIDOCO, 5 JSON-LD validés, thésaurus publié dans Skosmos (Docker) |
-| 9. Article et soutenance | article LNCS, support | `paper/` | ✅ article (source et PDF) ; support de soutenance en ligne |
+|Étape|Livrable|Emplacement|État|
+|-|-|-|-|
+|1. Analyser le corpus|corpus, statistiques, questions de compétence|`data/`, `ontology/doc/questions\_competence.md`|✅ 291 publications collectées sur ProGRES|
+|2. Choisir les ressources|tableau comparatif, deux tests de couverture|`thesaurus/ressources/`|✅ AGROVOC, NALT, NCBI Taxonomy|
+|3. Ontologie d'application|OWL, modèle, réutilisations et ajouts|`ontology/`|✅ v0.1, cohérente (HermiT), documentée (WIDOCO)|
+|4. Thésaurus SKOS|26 concepts locaux|`thesaurus/`, `publication/vocbench/`|✅ v0.1, contrôlé par Skosify ; projet VocBench 3 (historique et validation activés) ; circuit de validation en cours|
+|5. Alignements|alignement automatique, couverture, double annotation de 200 propositions|`thesaurus/alignements/`|✅ précision 96,0 % (A) et 95,5 % (B) ; kappa 0,69 (acceptable/rejeté), 0,30 (5 catégories)|
+|6. Graphe RDF et SPARQL|graphe, hiérarchies extraites, 10 requêtes|`graph/`|✅ 25 000 triplets, 10 questions résolues|
+|7. Validation et qualité|SHACL, Skosify, FOOPS!|`graph/shacl/`, `thesaurus/`|✅ graphe conforme (0 violation) ; FOOPS! (catalogue appliqué à la main) : 14/24|
+|8. Publication|WIDOCO, JSON-LD, Skosmos|`ontology/doc/widoco/`, `graph/jsonld/`, `publication/skosmos/`|✅ WIDOCO, 5 JSON-LD validés, thésaurus publié dans Skosmos (Docker)|
+|9. Article et soutenance|article LNCS, support|`paper/`|✅ article (source et PDF), relu par deux membres ; support de soutenance en ligne|
 
 ## Principaux résultats
 
-| Indicateur | Valeur |
-|---|---|
-| Publications du corpus | 291 (5 disciplines, tirage stratifié, graine 2026) |
-| Mots-clés distincts | 977, dont 87 % n'apparaissent qu'une fois |
-| Couverture combinée AGROVOC + NALT + NCBI Taxonomy (exact ou variante) | **52,4 %** des mots-clés, 57,1 % des occurrences |
-| Couverture des mots-clés français / anglais / latins | 44,1 % / 53,8 % / 73,7 % |
-| Mots-clés couverts par aucune ressource | 406 |
-| Publications sans aucun mot-clé aligné | 45 (17 % de celles qui ont des mots-clés) |
-| Précision de l'alignement automatique (200 propositions) | **96,0 %** acceptables, 83,5 % exactes |
-| Couverture validée estimée | **55,4 %** (français 46,2 %, anglais 56,6 %, latin 75,2 %) |
-| Graphe de connaissances | 25 000 triplets, conforme SHACL après 4 corrections documentées |
+|Indicateur|Valeur|
+|-|-|
+|Publications du corpus|291 (5 disciplines, tirage stratifié, graine 2026)|
+|Mots-clés distincts|977, dont 87 % n'apparaissent qu'une fois|
+|Couverture combinée AGROVOC + NALT + NCBI Taxonomy (exact ou variante)|**52,4 %** des mots-clés, 57,1 % des occurrences|
+|Couverture des mots-clés français / anglais / latins|44,1 % / 53,8 % / 73,7 %|
+|Mots-clés couverts par aucune ressource|406|
+|Publications sans aucun mot-clé aligné|45 (17 % de celles qui ont des mots-clés)|
+|Précision de l'alignement automatique (200 propositions)|**96,0 %** (annotateur A) et **95,5 %** (annotateur B) acceptables ; 83,5 % exactes (A)|
+|Accord inter-annotateurs (kappa de Cohen)|**0,69** sur acceptable/rejeté (accord observé 97,5 %, substantiel) ; 0,30 sur les 5 catégories (77,5 %, passable)|
+|Couverture validée estimée|**55,4 %** (français 46,2 %, anglais 56,6 %, latin 75,2 %)|
+|Graphe de connaissances|25 000 triplets, conforme SHACL après 4 corrections documentées|
+|Thésaurus local|26 concepts sous 6 concepts de tête, fr et en, sans défaut Skosify, publié dans Skosmos|
+|Conformité FAIR de l'ontologie (catalogue FOOPS!)|14 tests satisfaits, 3 partiellement, 7 non satisfaits sur 24|
 
 ## Organisation du dépôt
 
@@ -72,17 +75,18 @@ Java 17 ou plus (WIDOCO), Docker (VocBench, Skosmos, Fuseki). Toutes les command
 depuis la racine du dépôt.
 
 ```powershell
-python scripts/collecte_progres.py                 # 1a. collecte sur ProGRES (≈ 25 min)
-python scripts/etape1_analyse_corpus.py data/raw/corpus_G2.csv     # 1b. analyse du corpus
-python scripts/etape2_test_couverture.py data/clean/stats/top100_motcles.csv   # 2. test
-python scripts/etape5_alignement_auto.py           # 5. alignement des mots-clés (≈ 40 min)
-python scripts/etape5_precision.py                 # 5. précision (annotateur A)
-python scripts/etape5_kappa.py                     # 5. kappa (après l'annotation B)
-python scripts/etape6_construire_graphe.py         # 6. graphe RDF
-python scripts/etape6_hierarchies.py               # 6. hiérarchies des référentiels (≈ 15 min)
-python scripts/etape6_requetes.py                  # 6. requêtes SPARQL
-python scripts/etape7_shacl.py                     # 7. validation SHACL
-python scripts/etape8_jsonld.py                    # 8. exemples JSON-LD
+python scripts/collecte\_progres.py                 # 1a. collecte sur ProGRES (≈ 25 min)
+python scripts/etape1\_analyse\_corpus.py data/raw/corpus\_G2.csv     # 1b. analyse du corpus
+python scripts/etape2\_test\_couverture.py data/clean/stats/top100\_motcles.csv   # 2. test
+python scripts/etape5\_alignement\_auto.py           # 5. alignement des mots-clés (≈ 40 min)
+python scripts/etape5\_precision.py                 # 5. précision (annotateur A)
+python scripts/etape5\_corriger\_format\_annotation.py --fichier thesaurus/alignements/annotation\_B.csv
+python scripts/etape5\_kappa.py                     # 5. kappa et désaccords (annotations A et B)
+python scripts/etape6\_construire\_graphe.py         # 6. graphe RDF
+python scripts/etape6\_hierarchies.py               # 6. hiérarchies des référentiels (≈ 15 min)
+python scripts/etape6\_requetes.py                  # 6. requêtes SPARQL
+python scripts/etape7\_shacl.py                     # 7. validation SHACL
+python scripts/etape8\_jsonld.py                    # 8. exemples JSON-LD
 java -jar widoco.jar -ontFile ontology/eliora-g2.ttl -outFolder ontology/doc/widoco -rewriteAll -webVowl -uniteSections -lang fr-en
 ```
 
@@ -90,37 +94,57 @@ Publication du thésaurus dans Skosmos (Docker Desktop démarré) :
 
 ```powershell
 git clone --depth 1 https://github.com/NatLibFi/Skosmos.git ; cd Skosmos
-Copy-Item ..\eliora-g2\publication\skosmos\config-docker-compose.ttl dockerfiles\config\ -Force
+Copy-Item ..\\eliora-g2\\publication\\skosmos\\config-docker-compose.ttl dockerfiles\\config\\ -Force
 docker compose up -d --build
-curl.exe -X POST -H "Content-Type: text/turtle" -T ..\eliora-g2\thesaurus\thesaurus_g2_v0.1.ttl "http://localhost:9030/skosmos/data?graph=https://eliora.ujkz.bf/vocab/agriculture-environnement/"
+curl.exe -X POST -H "Content-Type: text/turtle" -T ..\\eliora-g2\\thesaurus\\thesaurus\_g2\_v0.1.ttl "http://localhost:9030/skosmos/data?graph=https://eliora.ujkz.bf/vocab/agriculture-environnement/"
 # puis ouvrir http://localhost:9090/
 ```
 
+Gestion du thésaurus dans VocBench 3 (version autonome 15.2, Java 17 ou plus) :
+
+```powershell
+$env:JAVA\_HOME = "<dossier d'un JDK 17 ou plus>" ; $env:Path = "$env:JAVA\_HOME\\bin;" + $env:Path
+cd <dossier VocBench>\\semanticturkey-15.2.0\\bin ; .\\semanticturkey.bat
+# puis ouvrir http://localhost:1979/vocbench3 : projet SKOS « ELIORA-G2 »,
+# URI de base https://eliora.ujkz.bf/vocab/agriculture-environnement/, historique et validation activés,
+# import de thesaurus/thesaurus\_g2\_v0.1.ttl
+```
+
+## Contributions
+
+|Membre|Contribution|
+|-|-|
+|BANCE François Xavier|coordination ; collecte et analyse du corpus ; choix des ressources ; ontologie ; thésaurus ; alignements et annotation A ; graphe, SPARQL, SHACL ; publication (WIDOCO, JSON-LD, Skosmos, VocBench) ; article et support|
+|KEITA Zinsso Hakim|annotation B indépendante des 200 propositions (kappa) ; \[validation dans VocBench]|
+|DAMBRE Brigitte|relecture de l'article, sections 1 à 3 (`paper/relecture\_partie1.md`)|
+|YARO Biniassi Laurentine|relecture de l'article, sections 4 à 6|
+
 ## Règles suivies
 
-- Aucune donnée personnelle : les auteurs sont remplacés par des identifiants anonymes (AUT-xxxx) ;
-  la table de correspondance reste hors dépôt (`data/prive/`, ignoré par Git), et une forme SHACL
-  interdit tout nom ou courriel dans le graphe.
-- Les erreurs de la source ne sont jamais corrigées en silence : `data/correspondances/corrections_manuelles.csv`.
-- Une classe ou une propriété n'est créée (espace `progres:`) que si aucune ressource reconnue
-  ne la fournit ; chaque ajout est justifié dans `ontology/doc/modele_conceptuel.md`.
-- Les licences des ressources réutilisées sont respectées et citées ci-dessous.
+* Aucune donnée personnelle : les auteurs sont remplacés par des identifiants anonymes (AUT-xxxx) ;
+la table de correspondance reste hors dépôt (`data/prive/`, ignoré par Git), et une forme SHACL
+interdit tout nom ou courriel dans le graphe.
+* Les erreurs de la source ne sont jamais corrigées en silence : `data/correspondances/corrections\_manuelles.csv`.
+* Une classe ou une propriété n'est créée (espace `progres:`) que si aucune ressource reconnue
+ne la fournit ; chaque ajout est justifié dans `ontology/doc/modele\_conceptuel.md`.
+* Les licences des ressources réutilisées sont respectées et citées ci-dessous.
 
 ## Ressources réutilisées et licences
 
-| Ressource | Usage | Licence |
-|---|---|---|
-| AGROVOC (FAO) | thésaurus pivot, alignements | CC BY 4.0 |
-| NALT (USDA) | alignements, complément anglophone | CC BY 4.0 |
-| NCBI Taxonomy | organismes, hiérarchie taxonomique | CC0 1.0 |
-| schema.org | balisage JSON-LD des pages | CC BY-SA 3.0 |
-| FaBiO (SPAR) | publications et types | CC BY 4.0 |
-| Dublin Core Terms | métadonnées générales | CC BY 4.0 |
-| FOAF | auteurs anonymisés | CC BY 1.0 |
-| W3C ORG, SKOS, PROV-O | organisations, thésaurus, provenance | W3C Document License |
-| GeoNames | terrains d'étude | CC BY 4.0 |
-| Lexvo | langues | CC BY-SA 3.0 |
+|Ressource|Usage|Licence|
+|-|-|-|
+|AGROVOC (FAO)|thésaurus pivot, alignements|CC BY 4.0|
+|NALT (USDA)|alignements, complément anglophone|CC BY 4.0|
+|NCBI Taxonomy|organismes, hiérarchie taxonomique|CC0 1.0|
+|schema.org|balisage JSON-LD des pages|CC BY-SA 3.0|
+|FaBiO (SPAR)|publications et types|CC BY 4.0|
+|Dublin Core Terms|métadonnées générales|CC BY 4.0|
+|FOAF|auteurs anonymisés|CC BY 1.0|
+|W3C ORG, SKOS, PROV-O|organisations, thésaurus, provenance|W3C Document License|
+|GeoNames|terrains d'étude|CC BY 4.0|
+|Lexvo|langues|CC BY-SA 3.0|
 
 ## Licence
 
 Productions du groupe (ontologie, thésaurus, scripts, documentation) : CC BY 4.0.
+
