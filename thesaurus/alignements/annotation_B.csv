@@ -3,7 +3,7 @@
 # plus_etroit = il est plus précis ; faux = sans rapport. Juger SEUL, sans voir l'autre fichier.;;;;;;;
 id;mot_cle;langue;ressource;niveau_auto;concept_propose;uri;jugement;commentaire
 E001;impact;en;AGROVOC;exact;impact;http://aims.fao.org/aos/agrovoc/c_7b2f7e21;exact;
-E002;riz;en;AGROVOC;partiel;Rize Province;http://aims.fao.org/aos/agrovoc/c_1358514952646;FAUX;
+E002;riz;en;AGROVOC;partiel;Rize Province;http://aims.fao.org/aos/agrovoc/c_1358514952646;faux;
 E003;private land;en;AGROVOC;exact;private land;http://aims.fao.org/aos/agrovoc/c_1cb048e2;exact;
 E004;growth traits;en;AGROVOC;exact;growth traits;http://aims.fao.org/aos/agrovoc/c_ea6e89de;exact;
 E005;density;en;AGROVOC;exact;density;http://aims.fao.org/aos/agrovoc/c_2186;exact;
@@ -62,10 +62,10 @@ E057;genetic variability;en;AGROVOC;exact;genetic variation;http://aims.fao.org/
 E058;land use;en;AGROVOC;exact;land use;http://aims.fao.org/aos/agrovoc/c_4182;exact;
 E059;anti-inflammatory;en;NALT;partiel;anti-inflammatory activity;https://lod.nal.usda.gov/nalt/10143;proche;
 E060;greywater treatment;en;NALT;exact;wastewater treatment;https://lod.nal.usda.gov/nalt/17527;plus_large;
-E061;sensitivity;en;NALT;partiel;herbicide resistance;https://lod.nal.usda.gov/nalt/45188;FAUX;
+E061;sensitivity;en;NALT;partiel;herbicide resistance;https://lod.nal.usda.gov/nalt/45188;faux;
 E062;sustainable development goals;en;AGROVOC;exact;Sustainable Development Goals;http://aims.fao.org/aos/agrovoc/c_013b16cd;exact;
 E063;lutte intégrée;fr;AGROVOC;exact;lutte intégrée;http://aims.fao.org/aos/agrovoc/c_16187;exact;
-E064;pyod;indetermine;NALT;partiel;pyoderma;https://lod.nal.usda.gov/nalt/60609;FAUX;
+E064;pyod;indetermine;NALT;partiel;pyoderma;https://lod.nal.usda.gov/nalt/60609;faux;
 E065;climatic zones;indetermine;AGROVOC;exact;climatic zones;http://aims.fao.org/aos/agrovoc/c_1669;exact;
 E066;adaptation;fr;AGROVOC;exact;adaptation;http://aims.fao.org/aos/agrovoc/c_117;exact;
 E067;c/n ratio;indetermine;NALT;exact;carbon nitrogen ratio;https://lod.nal.usda.gov/nalt/20709;exact;
@@ -102,7 +102,7 @@ E097;stable isotopes (δ18o and δd;en;AGROVOC;variante;stable isotopes;http://a
 E098;candidate gene;en;AGROVOC;variante;candidate genes;http://aims.fao.org/aos/agrovoc/c_c2a47c60;exact;
 E099;mothers;en;AGROVOC;exact;mothers;http://aims.fao.org/aos/agrovoc/c_4952;exact;
 E100;enseignants;fr;AGROVOC;variante;enseignant;http://aims.fao.org/aos/agrovoc/c_7637;exact;
-E101;isolat;en;AGROVOC;partiel;isolation;http://aims.fao.org/aos/agrovoc/c_37744;FAUX;
+E101;isolat;en;AGROVOC;partiel;isolation;http://aims.fao.org/aos/agrovoc/c_37744;faux;
 E102;bioindicateur;fr;AGROVOC;partiel;animal indicateur;http://aims.fao.org/aos/agrovoc/c_24184;plus_etroit;
 E103;pesticidal plants;en;AGROVOC;exact;pesticide crops;http://aims.fao.org/aos/agrovoc/c_5733;proche;
 E104;inventaire;fr;AGROVOC;exact;enquête;http://aims.fao.org/aos/agrovoc/c_7537;proche;
@@ -135,7 +135,7 @@ E130;gas chromatography;en;AGROVOC;exact;gas chromatography;http://aims.fao.org/
 E131;agricultural productivity;en;AGROVOC;exact;agricultural productivity;http://aims.fao.org/aos/agrovoc/c_9fe82378;exact;
 E132;fungicide;en;NALT;exact;fungicides;https://lod.nal.usda.gov/nalt/821;exact;
 E133;antifungal activity;en;NALT;exact;antifungal properties;https://lod.nal.usda.gov/nalt/10331;proche;
-E134;dolo;indetermine;AGROVOC;partiel;dolomite;http://aims.fao.org/aos/agrovoc/c_29215;FAUX;
+E134;dolo;indetermine;AGROVOC;partiel;dolomite;http://aims.fao.org/aos/agrovoc/c_29215;faux;
 E135;diet;en;AGROVOC;exact;diet;http://aims.fao.org/aos/agrovoc/c_2261;exact;
 E136;oleogel;en;NALT;exact;oleogels;https://lod.nal.usda.gov/nalt/332583;exact;
 E137;biodiversity;en;AGROVOC;exact;biodiversity;http://aims.fao.org/aos/agrovoc/c_33949;exact;
@@ -172,7 +172,7 @@ E167;triacylglycerols;en;AGROVOC;exact;triglycerides;http://aims.fao.org/aos/agr
 E168;host plants;en;AGROVOC;exact;host plants;http://aims.fao.org/aos/agrovoc/c_11621;exact;
 E169;fertilization;en;AGROVOC;exact;fertilization;http://aims.fao.org/aos/agrovoc/c_2863;exact;
 E170;moringa oleifera;latin;AGROVOC;exact;Moringa oleifera;http://aims.fao.org/aos/agrovoc/c_24664;exact;
-E171;age;fr;NCBITaxon;exact;Age;http://purl.obolibrary.org/obo/NCBITaxon_581440;FAUX;
+E171;age;fr;NCBITaxon;exact;Age;http://purl.obolibrary.org/obo/NCBITaxon_581440;faux;
 E172;earthworms;en;AGROVOC;exact;earthworms;http://aims.fao.org/aos/agrovoc/c_29109;exact;
 E173;hibiscus asper;latin;NCBITaxon;exact;Hibiscus asper;http://purl.obolibrary.org/obo/NCBITaxon_491163;exact;
 E174;pests;en;AGROVOC;exact;pests;http://aims.fao.org/aos/agrovoc/c_5741;exact;
@@ -181,7 +181,7 @@ E176;perception;en;AGROVOC;exact;senses;http://aims.fao.org/aos/agrovoc/c_27922;
 E177;phytochemical;en;NALT;exact;phytochemicals;https://lod.nal.usda.gov/nalt/249889;exact;
 E178;surface runoff;en;AGROVOC;exact;runoff;http://aims.fao.org/aos/agrovoc/c_35388;plus_large;
 E179;protected area;en;NALT;exact;conservation areas;https://lod.nal.usda.gov/nalt/28595;proche;
-E180;dna-b;en;NALT;partiel;DNA barcoding;https://lod.nal.usda.gov/nalt/192232;FAUX;
+E180;dna-b;en;NALT;partiel;DNA barcoding;https://lod.nal.usda.gov/nalt/192232;faux;
 E181;sols;fr;AGROVOC;variante;sol;http://aims.fao.org/aos/agrovoc/c_7156;exact;
 E182;lutte biologique;fr;AGROVOC;exact;lutte biologique;http://aims.fao.org/aos/agrovoc/c_918;exact;
 E183;greywater;en;AGROVOC;exact;grey water;http://aims.fao.org/aos/agrovoc/c_6d63ccf3;exact;
@@ -194,9 +194,9 @@ E189;mutations;fr;AGROVOC;variante;mutation;http://aims.fao.org/aos/agrovoc/c_50
 E190;phytochemistry;en;AGROVOC;exact;phytochemistry;http://aims.fao.org/aos/agrovoc/c_13338;exact;
 E191;striga hermonthica;latin;AGROVOC;exact;Striga hermonthica;http://aims.fao.org/aos/agrovoc/c_32339;exact;
 E192;concentrations;fr;AGROVOC;variante;concentration;http://aims.fao.org/aos/agrovoc/c_1801;exact;
-E193;lamp (loop-mediated isothermal amplification;en;NALT;variante;lamps;https://lod.nal.usda.gov/nalt/49108;FAUX;
+E193;lamp (loop-mediated isothermal amplification;en;NALT;variante;lamps;https://lod.nal.usda.gov/nalt/49108;faux;
 E194;fatty acids;en;AGROVOC;exact;fatty acids;http://aims.fao.org/aos/agrovoc/c_2818;exact;
-E195;hpv;sigle;NALT;partiel;High Plains wheat mosaic emaravirus;https://lod.nal.usda.gov/nalt/2292;FAUX;
+E195;hpv;sigle;NALT;partiel;High Plains wheat mosaic emaravirus;https://lod.nal.usda.gov/nalt/2292;faux;
 E196;cowpea aphid borne mosaic virus;en;NALT;exact;Cowpea aphid-borne mosaic virus;https://lod.nal.usda.gov/nalt/29740;exact;
 E197;tamarindus indica;latin;AGROVOC;exact;Tamarindus indica;http://aims.fao.org/aos/agrovoc/c_7596;exact;
 E198;bioactive compounds;en;AGROVOC;exact;bioactive compounds;http://aims.fao.org/aos/agrovoc/c_ec4deb8c;exact;
