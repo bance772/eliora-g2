@@ -33,3 +33,5 @@ thesaurus/alignements/cache_aide.json
 paper/*.aux
 paper/*.log
 paper/*.out
+
+thesaurus/alignements/*_sauvegarde.csv

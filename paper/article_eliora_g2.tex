@@ -1,7 +1,6 @@
 % =============================================================================
 %  ÉLIORA - Groupe G2 (Agriculture et environnement) - Article (format LNCS)
 %  Compilation : Overleaf (modèle « Springer LNCS ») ou pdflatex + llncs.cls
-%  Les valeurs marquées \afaire{...} seront complétées après la double annotation.
 % =============================================================================
 \documentclass[runningheads]{llncs}
 \usepackage[T1]{fontenc}
@@ -23,9 +22,11 @@
 Alignement sémantique des publications ProGRES de l'Université Joseph KI-ZERBO}
 \titlerunning{Couverture des vocabulaires agricoles internationaux}
 
-\author{BANCE François Xavier\inst{1}}
-% Ajouter ici les autres membres du groupe G2 ayant contribué : \and Prénom NOM\inst{1}
-\authorrunning{F. X. BANCE}
+\author{BANCE François Xavier\inst{1} \and
+DAMBRE Brigitte\inst{1} \and
+KEITA Zinsso Hakim\inst{1} \and
+YARO Biniassi Laurentine\inst{1}}
+\authorrunning{F. X. BANCE et al.}
 \institute{Master 2 ILSII, Laboratoire LAMI, UFR Sciences Exactes et Appliquées,\\
 Université Joseph KI-ZERBO, Ouagadougou, Burkina Faso}
 
@@ -42,7 +43,9 @@ FaBiO, Dublin Core, FOAF, ORG, SKOS et PROV-O, un thésaurus SKOS des notions lo
 graphe de connaissances de 25\,000 triplets validé par SHACL. Un alignement lexical automatique
 sur AGROVOC, NALT et NCBI Taxonomy couvre 52,4\,\% des mots-clés distincts (57,1\,\% des
 occurrences) ; la couverture atteint 53,8\,\% pour les mots-clés anglais contre 44,1\,\% pour
-les mots-clés français, un écart dû à l'absence de NALT en français. Les mots-clés non couverts
+les mots-clés français, un écart dû à l'absence de NALT en français. Sur 200 propositions jugées
+indépendamment par deux annotateurs, 96,0\,\% et 95,5\,\% sont acceptables, avec un accord
+substantiel sur leur validité ($\kappa = 0{,}69$). Les mots-clés non couverts
 relèvent de défauts de saisie, de termes composés ou de laboratoire, et de notions propres au
 contexte sahélien (zaï, bikalga, cercosporiose).
 
@@ -54,72 +57,72 @@ SHACL \and FAIR \and Recherche africaine}
 \section{Introduction}
 % -----------------------------------------------------------------------------
 L'Université Joseph KI-ZERBO (UJKZ) recense la production scientifique de ses enseignants-chercheurs
-dans la plateforme \progres, qui compte près de 11\,000 publications. Ces fiches sont accessibles
+sur la plateforme \progres, qui compte près de 11\,000 publications. Ces fiches sont accessibles
 en ligne, mais elles restent peu exploitables par les machines : les sujets y sont décrits par des
 mots-clés libres, saisis sans vocabulaire contrôlé, et les pages ne contiennent aucun balisage
-sémantique. Une publication sur le « sorgho » et une autre sur « Sorghum bicolor » ne sont pas
+sémantique. Ainsi, une publication sur le « sorgho » et une autre sur « Sorghum bicolor » ne sont pas
 reliées, et aucune n'est reliée aux référentiels internationaux qu'utilisent les moteurs de
 recherche scientifiques. Les données sont riches, mais isolées.
 
 Le projet ÉLIORA vise à rendre ces données conformes aux principes FAIR~\cite{wilkinson2016}
 (trouvables, accessibles, interopérables, réutilisables) en les décrivant par un graphe de
-connaissances aligné sur des référentiels reconnus. Le présent travail traite le domaine
+connaissances aligné sur des référentiels reconnus. Ce travail porte sur le domaine
 \emph{agriculture et environnement} et répond à la question de recherche commune du projet :
 \emph{dans quelle mesure les vocabulaires et ontologies internationaux couvrent-ils la production
 scientifique d'une université sahélienne, et comment cette couverture varie-t-elle selon le
 domaine et la langue ?}
 
-Nos contributions sont : (i) un corpus anonymisé et reproductible de 291 publications collectées
-sur \progres ; (ii) une ontologie d'application construite par réutilisation, et un thésaurus SKOS
-de 27 notions locales ; (iii) un graphe de connaissances validé par SHACL, interrogeable par dix
-requêtes SPARQL répondant à des questions de compétence ; (iv) une mesure de la couverture de
-AGROVOC, NALT et NCBI Taxonomy par ressource et par langue, et une typologie de ce qui manque à
+Nos contributions sont les suivantes : (i) un corpus anonymisé et reproductible de 291 publications collectées
+sur \progres ; (ii) une ontologie d'application construite par réutilisation, ainsi qu'un thésaurus SKOS
+de 26 notions locales, géré dans VocBench et publié dans Skosmos ; (iii) un graphe de connaissances validé par SHACL, interrogeable par dix
+requêtes SPARQL répondant à des questions de compétence ; (iv) une mesure de la couverture
+d'AGROVOC, NALT et NCBI Taxonomy par ressource et par langue, accompagnée d'une typologie des lacunes de
 ces référentiels.
 
 % -----------------------------------------------------------------------------
 \section{Travaux connexes}
 % -----------------------------------------------------------------------------
-AGROVOC, le thésaurus multilingue de la FAO, est la référence pour l'indexation en agriculture ;
+AGROVOC, le thésaurus multilingue de la FAO, constitue la référence pour l'indexation en agriculture ;
 il est publié en SKOS et lié à d'autres vocabulaires~\cite{caracciolo2013}. Le portail AgroPortal
-rassemble les ontologies agronomiques et propose un annotateur de textes~\cite{jonquet2018}. La
-taxonomie du NCBI fournit les identifiants de référence des organismes~\cite{schoch2020}.
+rassemble les ontologies agronomiques et propose un annotateur sémantique~\cite{jonquet2018}. La
+taxonomie du NCBI fournit quant à elle les identifiants de référence des organismes~\cite{schoch2020}.
 
 Pour décrire les publications, FaBiO~\cite{peroni2012} étend FRBR aux documents scientifiques ;
-SKOS~\cite{skos2009} sert aux thésaurus, et PROV-O~\cite{prov2013} à la provenance. L'Open
-Research Knowledge Graph~\cite{jaradeh2019} montre l'intérêt des graphes de connaissances pour la
+SKOS~\cite{skos2009} sert à structurer les thésaurus, et PROV-O~\cite{prov2013} à modéliser la provenance. L'Open
+Research Knowledge Graph~\cite{jaradeh2019} illustre l'intérêt des graphes de connaissances pour la
 production scientifique, mais ces initiatives portent surtout sur des corpus anglophones des pays
 du Nord. La qualité des vocabulaires SKOS peut être contrôlée par qSKOS~\cite{mader2012} ou
 Skosify~\cite{suominen2012}, celle des graphes par SHACL~\cite{shacl2017}, et la conformité FAIR
 des ontologies par FOOPS!~\cite{garijo2021}. À notre connaissance, peu de travaux mesurent la
-couverture de ces référentiels sur la production d'une université d'Afrique de l'Ouest
+couverture de ces référentiels sur la production scientifique d'une université d'Afrique de l'Ouest
 francophone.
 
 % -----------------------------------------------------------------------------
 \section{Données et méthode}
 % -----------------------------------------------------------------------------
 \subsection{Constitution du corpus}
-Faute d'extrait fourni, le corpus a été collecté sur le portail public de \progres par un script
+Faute d'extraction fournie, le corpus a été collecté sur le portail public de \progres à l'aide d'un script
 versionné. Les publications des cinq disciplines du domaine (Sciences biologiques ;
 Agriculture, sylviculture et pêche ; Entomologie ; Phytopathologie ; Environnement) ont été
-inventoriées (2\,741 publications, pour 2\,775 annoncées par le portail), puis 300 ont été tirées au hasard avec une graine fixe, à raison d'environ 60 par
-discipline (toutes les 59 publications de Phytopathologie). Les pages de détail étant balisées en
+inventoriées (2\,741 publications recensées, contre 2\,775 annoncées par le portail), puis 300 ont été tirées au hasard avec une graine fixe, à raison d'environ 60 par
+discipline (incluant l'ensemble des 59 publications de Phytopathologie). Les pages de détail étant balisées en
 microdonnées schema.org, les champs titre, type, année, revue, DOI, discipline, mots-clés et
-résumé ont été lus directement. Les auteurs ont été remplacés par des identifiants anonymes. Après
-cinq échecs de téléchargement et la suppression de quatre doublons, le corpus compte
+résumé ont été extraits directement. Les noms des auteurs ont été remplacés par des identifiants anonymes. Après
+cinq échecs de téléchargement et la suppression de quatre doublons, le corpus final compte
 \textbf{291 publications}.
 
 Le nettoyage (normalisation, éclatement des mots-clés en couples publication--mot-clé, détection
 de langue avec \emph{lingua}) produit 1\,249 couples et \textbf{977 mots-clés distincts}, dont
-87,1\,\% n'apparaissent qu'une fois. 25 fiches n'ont aucun mot-clé. Les mots-clés sont à 57,6\,\%
+87,1\,\% n'apparaissent qu'une seule fois. Vingt-cinq fiches ne comportent aucun mot-clé. Les mots-clés sont à 57,6\,\%
 anglais et à 22,6\,\% français (en occurrences) ; les noms latins d'espèces (6,1\,\%) et les
-toponymes (8,2\,\%) forment des catégories à part.
+toponymes (8,2\,\%) forment des catégories distinctes.
 
 \subsection{Choix des ressources}
-Sept candidats ont été décrits (licence, langues, format, mise à jour, accès) puis testés sur deux
-échantillons de 30 mots-clés : les 30 plus fréquents et 30 tirés au hasard dans le top 100
-(Tableau~\ref{tab:choix}). AGROVOC obtient la meilleure couverture et seul couvre correctement le
+Sept ressources candidates ont été évaluées (licence, langues, format, mise à jour, accès), puis testées sur deux
+échantillons de 30 mots-clés : les 30 plus fréquents et 30 tirés au hasard parmi les 100 plus fréquents
+(Tableau~\ref{tab:choix}). AGROVOC obtient la meilleure couverture et est le seul à couvrir correctement le
 français ; NALT, anglophone, apporte des termes absents d'AGROVOC ; NCBI Taxonomy couvre tous les
-noms d'organismes testés. GEMET et ENVO n'apportent aucun mot-clé non couvert par AGROVOC ; la
+noms d'organismes testés. GEMET et ENVO n'apportent aucun mot-clé non déjà couvert par AGROVOC ; la
 Plant Ontology n'en couvre aucun. AGROVOC, NALT et NCBI Taxonomy ont donc été retenus.
 
 \begin{table}[t]
@@ -144,34 +147,38 @@ Plant Ontology & 0\,\%  & 0\,\%  & 0\,\% \\
 L'ontologie, construite dans Protégé à partir de dix questions de compétence, réutilise FaBiO
 (publications, types, année, discipline), Dublin Core (titre, résumé, sujet, lieu, langue), FOAF
 (auteurs anonymisés), ORG (organisations), SKOS (mots-clés, alignements) et PROV-O. Une seule
-classe et six propriétés sont créées dans l'espace \texttt{progres:}, pour décrire chaque
+classe et six propriétés sont créées dans l'espace de noms \texttt{progres:}, afin de décrire chaque
 alignement avec sa provenance (mot-clé, concept cible, type de correspondance, méthode, statut,
 score), ce qu'une simple correspondance SKOS ne permet pas. L'ontologie a été jugée cohérente,
 sans classe insatisfiable, par le raisonneur HermiT, et documentée avec WIDOCO~\cite{garijo2017}.
 Les mots-clés sont modélisés comme des \texttt{skos:Concept} d'un schéma propre au corpus, ce qui
-conserve leur libellé et leur langue.
+permet de conserver leur libellé et leur langue.
 
-Un thésaurus SKOS de 27 concepts regroupe, sous six concepts de tête, les notions propres au
+Un thésaurus SKOS de 26 concepts regroupe, sous six concepts de tête, les notions propres au
 contexte burkinabè absentes des référentiels : pratiques de conservation des eaux et des sols
 (zaï, cordons pierreux, haies mortes, bois raméal fragmenté, régénération naturelle assistée),
 aliments traditionnels (soumbala, bikalga, dolo, zamnè), milieux (bas-fond, parc agroforestier,
 forêt classée), cercosporioses et notions hydrologiques (paradoxe sahélien). Skosify n'y a signalé
-aucun défaut structurel.
+aucun défaut structurel. Le thésaurus est géré dans VocBench~3~\cite{stellato2020}, dans un projet
+SKOS dont l'URI de base est celle du thésaurus et où l'historique et le circuit de validation sont
+activés : toute modification proposée par un membre doit être validée par un autre. Il est publié
+dans Skosmos~\cite{suominen2015}, adossé au triplestore Fuseki, selon la chaîne édition, export,
+chargement et consultation.
 
 \subsection{Alignement automatique et validation}
-Chacun des 963 mots-clés non toponymiques a été recherché dans AGROVOC et NALT (API Skosmos) et
-dans NCBI Taxonomy (API OLS4), dans la langue du mot-clé. Le script cherche d'abord le libellé exact,
+Chacun des 963 mots-clés distincts non toponymiques (les 977 moins 14 noms de lieux) a été recherché dans AGROVOC et NALT (API Skosmos) et
+dans NCBI Taxonomy (API OLS4), dans la langue du mot-clé. Le script recherche d'abord le libellé exact,
 puis des variantes normalisées (singulier/pluriel, suppression de l'autorité botanique « L. », de
-« s.l. » ou de « spp. »), puis une correspondance par préfixe. Pour mesurer la précision, un
-échantillon de 200 propositions, stratifié par langue, est jugé indépendamment par deux annotateurs
+« s.l. » ou de « spp. »), et enfin une correspondance par préfixe. Pour mesurer la précision, un
+échantillon de 200 propositions, stratifié par langue, est évalué indépendamment par deux annotateurs
 selon cinq catégories correspondant aux propriétés \texttt{skos:exactMatch}, \texttt{closeMatch},
-\texttt{broadMatch}, \texttt{narrowMatch} ou au rejet ; l'accord est mesuré par le kappa de
+\texttt{broadMatch}, \texttt{narrowMatch} ou au rejet ; l'accord inter-annotateurs est mesuré par le kappa de
 Cohen~\cite{cohen1960}.
 
 \subsection{Graphe de connaissances et validation}
 Le graphe (19\,700 triplets de données) relie chaque publication à sa discipline, à ses mots-clés
 (\texttt{dcterms:subject}), et, via ceux-ci, aux concepts AGROVOC, NALT, NCBI Taxonomy et au
-thésaurus. Les hiérarchies des concepts alignés ont été extraites (5\,088 triplets), sur le principe
+thésaurus. Les hiérarchies des concepts alignés ont été extraites (5\,088 triplets), selon le principe
 de MIREOT~\cite{courtot2011}, plutôt que d'importer les référentiels en entier. Des formes SHACL
 imposent notamment un titre, une discipline issue du schéma, une année valide, l'absence de nom
 d'auteur et une provenance complète pour chaque alignement.
@@ -211,12 +218,44 @@ Les noms latins d'espèces sont les mieux couverts (73,7\,\%), grâce à NCBI Ta
 nomenclature scientifique, internationale par nature, échappe à l'effet de la langue.
 
 \subsection{Précision de l'alignement automatique}
-Sur l'échantillon de 200 propositions, la précision globale est de \afaire{XX}\,\% ; elle atteint
-\afaire{XX}\,\% pour les correspondances exactes et \afaire{XX}\,\% pour les correspondances
-partielles. L'accord entre annotateurs donne un kappa de \afaire{0,XX} (accord
-\afaire{qualificatif} selon~\cite{landis1977}). Les erreurs typiques sont des homonymes entre
-règnes : « drosophila sp » est rattaché à un genre homonyme de champignon, et « age » à un genre
-d'insecte.
+Les 200 propositions de l'échantillon ont été jugées indépendamment par deux annotateurs. La
+proportion de propositions acceptables (toute relation SKOS sauf le rejet) est de 96,0\,\% pour
+le premier et de 95,5\,\% pour le second ; 83,5\,\% sont des équivalences exactes pour le premier
+annotateur. La précision dépend fortement du niveau de recherche (Tableau~\ref{tab:precision}) :
+parfaite pour les libellés exacts, elle chute pour les correspondances par préfixe. En pondérant
+la couverture de chaque niveau par sa précision observée, la couverture validée est estimée à
+55,4\,\% (46,2\,\% en français, 56,6\,\% en anglais, 75,2\,\% en latin) : l'écart dû à la langue
+se maintient.
+
+\begin{table}[t]
+\centering
+\caption{Précision de l'alignement automatique (premier annotateur, 200 propositions).}
+\label{tab:precision}
+\begin{tabular}{lcc}
+\toprule
+Sous-ensemble & Acceptable & Exact \\
+\midrule
+Niveau exact      & 100,0\,\% & -- \\
+Niveau variante   & 93,8\,\%  & -- \\
+Niveau partiel    & 61,1\,\%  & -- \\
+\midrule
+AGROVOC           & 98,0\,\%  & -- \\
+NALT              & 87,8\,\%  & -- \\
+\midrule
+Ensemble          & 96,0\,\%  & 83,5\,\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+L'accord entre les deux annotateurs est de 97,5\,\% sur la décision « acceptable ou rejeté »,
+soit un kappa de Cohen de 0,69, accord substantiel selon~\cite{landis1977}. Sur les cinq catégories,
+l'accord observé est de 77,5\,\% mais le kappa tombe à 0,30 (accord passable) : les désaccords
+portent presque tous sur la nuance de la relation (équivalence exacte ou proche, relation plus
+large ou plus étroite), et la forte prédominance de la catégorie « exact » élève l'accord attendu
+par hasard. Seuls cinq des 45 désaccords concernent la validité même de la proposition. Les erreurs
+typiques sont des homonymes : « dolo » (bière de sorgho) rattaché à la dolomite, « réo » (ville)
+au réovirus, « hpv » à un virus du blé portant le même sigle, ou « lamp » (technique
+d'amplification de l'ADN) aux lampes.
 
 \subsection{Questions de compétence et qualité}
 Les dix requêtes SPARQL renvoient toutes une réponse. Trois exploitent la hiérarchie d'un
@@ -226,14 +265,17 @@ mil pearl sans que le mot « céréale » figure dans leurs mots-clés, via \tex
 insectes vecteurs classent les organismes par groupe taxonomique. Le thésaurus local permet de
 retrouver les publications sur le zaï, les cordons pierreux ou la régénération naturelle assistée.
 \emph{Burkina Faso} est cité comme terrain d'étude dans 79 publications. Les 291 publications
-paraissent dans 213 revues différentes.
+sont publiées dans 213 revues différentes.
 
 La validation SHACL a détecté quatre violations, toutes corrigées : trois mots-clés ne différant que
 par la ponctuation (« stone rows » et « stone-rows »), fusionnés avec un libellé alternatif, et une
 année saisie « 0202 » dans \progres, corrigée en 2022 d'après le volume de la revue, par une table
 de corrections documentée. Le graphe est conforme ; restent deux avertissements, qui sont des
 indicateurs de couverture : 25 publications sans mot-clé, et 45 publications (17\,\% de celles qui
-ont des mots-clés) dont aucun mot-clé n'est aligné, donc introuvables par les référentiels. Les
+ont des mots-clés) dont aucun mot-clé n'est aligné, donc introuvables par les référentiels.
+L'évaluation FAIR de l'ontologie, faite test par test à partir du catalogue de FOOPS!, le service
+en ligne n'ayant pas abouti, donne 14 tests satisfaits, 3 partiellement et 7 non satisfaits sur 24 :
+les échecs portent sur la publication (adresse persistante, registre), non sur le contenu. Les
 cinq exemples de balisage JSON-LD schema.org produits pour les pages \progres sont validés sans
 erreur par le validateur schema.org.
 
@@ -259,10 +301,12 @@ classement disciplinaire de \progres mêle des publications de santé humaine à
 « Sciences biologiques ».
 
 \paragraph{Limites.} L'alignement est lexical et ne tient pas compte du sens, d'où des homonymes ;
-la précision n'est mesurée que sur 200 propositions ; le corpus est un échantillon de 291
-publications ; l'évaluation FAIR en ligne (FOOPS!) n'a pu aboutir sur l'ontologie importée et
-devra être refaite après publication. La comparaison avec les trois autres domaines du projet
-reste à faire.
+la précision n'est mesurée que sur 200 propositions, et les annotateurs, non spécialistes, ne
+s'accordent que modérément sur la nuance des relations SKOS, ce qui appelle un guide d'annotation
+plus précis ; le corpus est un échantillon de 291 publications ; l'évaluation FAIR a été faite à la
+main et devra être confirmée par l'outil après publication ; aucun libellé en langue nationale n'a
+encore été ajouté au thésaurus. La comparaison avec les trois autres domaines du projet reste à
+faire.
 
 % -----------------------------------------------------------------------------
 \section{Conclusion}
@@ -272,9 +316,10 @@ fondé sur une ontologie de réutilisation, un thésaurus local et un alignement
 NCBI Taxonomy. Environ la moitié des mots-clés de la recherche agricole et environnementale de
 l'UJKZ trouve un équivalent dans ces référentiels ; la couverture est plus faible en français, du
 fait des ressources monolingues, et les lacunes réelles portent sur les notions propres au contexte
-sahélien. Les perspectives sont la validation des alignements dans VocBench, la publication du
-thésaurus dans Skosmos, l'extension à l'ensemble du corpus, et la comparaison avec les autres
-domaines du projet ÉLIORA. Les données, scripts et résultats sont disponibles dans le dépôt du
+sahélien. Les perspectives sont l'attribution d'adresses persistantes (w3id) à l'ontologie et au
+thésaurus, l'ajout de libellés en langues nationales (dioula, mooré), un guide d'annotation plus
+précis pour les relations SKOS, l'extension à l'ensemble du corpus, et la comparaison avec les
+autres domaines du projet ÉLIORA. Les données, scripts et résultats sont disponibles dans le dépôt du
 projet\footnote{\url{https://github.com/bance772/eliora-g2}}.
 
 \begin{thebibliography}{99}
@@ -337,6 +382,17 @@ Knublauch, H., Kontokostas, D. (eds.): Shapes Constraint Language (SHACL). W3C R
 \bibitem{skos2009}
 Miles, A., Bechhofer, S. (eds.): SKOS Simple Knowledge Organization System Reference. W3C
 Recommendation (2009), \url{https://www.w3.org/TR/skos-reference/}
+
+\bibitem{stellato2020}
+Stellato, A., Fiorelli, M., Turbati, A., Lorenzetti, T., van Gemert, W., Dechandon, D.,
+Laaboudi-Spoiden, C., Gerencsér, A., Waniart, A., Costetchi, E., Keizer, J.: VocBench 3: A
+collaborative Semantic Web editor for ontologies, thesauri and lexicons. Semantic Web
+\textbf{11}(5), 855--881 (2020)
+
+\bibitem{suominen2015}
+Suominen, O., Ylikotila, H.: Publish your SKOS vocabulary with Skosmos. Semantic Web in
+Libraries Conference (SWIB14), Bonn (2014),
+\url{http://swib.org/swib14/slides/ylikotila_swib14_12.pdf}
 
 \bibitem{suominen2012}
 Suominen, O., Hyvönen, E.: Improving the quality of SKOS vocabularies with Skosify. In:
